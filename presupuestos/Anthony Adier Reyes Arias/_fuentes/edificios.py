@@ -175,9 +175,9 @@ X5 = dict(
     aseos=9,
     zettler=dict(fuentes=2, m_4x2=300, m_2x2=180, m_tubo=400, cajas=25, h=30),
     semaforos=[P('09', '2.9.6.1', '3d3tt22.07.01', 'ud', 'Semaforización de la rampa del aparcamiento', 1,
-                 [('T24', 4), ('T25', 1), ('T26', 2), ('SUB01', 2), ('E19', 120), ('E21', 20), ('MO01', 16), ('MO02', 16)],
+                 [('T24', 4), ('T25', 2), ('T26', 2), ('T26B', 2), ('SUB01', 2), ('E19', 120), ('E21', 20), ('MO01', 16), ('MO02', 16)],
                  motivo='Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte.',
-                 long_desc='4 semáforos LED rojo/verde IP65 con viseras y soportes, cuadro de maniobra programable en armario estanco, 2 detectores de lazo magnético con corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.')],
+                 long_desc='4 semáforos LED rojo/verde de 230 V con soportes, 2 cuadros de control (cada uno gobierna 2 semáforos), 2 detectores de lazo magnético con su espira, corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.')],
     equipo=dict(tecnicos=4, auxiliares=3, furgonetas=3),
     portes=20,
 )
@@ -222,7 +222,7 @@ def notas_para(bid, E, plazo, dataCoste):
         {'titulo': 'Tiempos muertos', 'texto': 'El plazo calculado supone trabajo continuo. Si hay que esperar a otros gremios o volver por fases, sube el coste de furgonetas y desplazamientos (partidas del capítulo 10) y las horas improductivas.'},
         {'titulo': 'Partidas medidas de menos', 'texto': f"Al corregir la medición, algunas partidas suben (NVR, discos, licencias, switches PoE, empalmes y latiguillos). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."},
         {'titulo': 'Garantía y postventa', 'texto': 'Durante el año de garantía habrá visitas (ajuste de cámaras, discos, configuraciones de TV). Reserva entre un 1 % y un 2 % para ello; no está en el precio.'},
-        {'titulo': 'Herramienta propia', 'texto': 'La fusionadora y el certificador están incluidos como alquiler. El resto (crimpadoras, comprobadores, escaleras, taladros) se supone propio.'},
+        {'titulo': 'Herramienta propia', 'texto': 'No se incluye alquiler de fusionadora de fibra ni de certificador de cableado: se suponen propios, como el resto de herramienta (crimpadoras, comprobadores, escaleras, taladros). Si no los tienes, el alquiler ronda 90-100 €/día la fusionadora y 150-170 €/día el certificador, y el certificador debe tener la calibración en vigor para que el certificado valga.'},
         {'titulo': 'Coordinación con el otro edificio', 'texto': f"Este presupuesto ({bid.upper()}) y el de {otro} comparten obra: si te adjudican los dos, el plazo y las furgonetas se pueden compartir y bajar algo el precio. Aquí se calculan por separado."},
     ]
 

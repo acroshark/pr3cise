@@ -45,47 +45,47 @@
    "desc": "Puesta a tierra de la instalación de comunicaciones",
    "cant": 1,
    "mo": 392.48,
-   "mat": 290.3,
+   "mat": 302.83,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E01",
-     "desc": "Cable de cobre desnudo 50 mm²",
+     "desc": "Cable de cobre desnudo 50 mm² General Cable CCU50",
      "ud": "m",
      "rend": 25,
-     "precio": 6.84
+     "precio": 6.31
     },
     {
      "tipo": "mat",
      "codigo": "E02",
-     "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² libre de halógenos",
+     "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² General Cable",
      "ud": "m",
      "rend": 20,
-     "precio": 2.96
+     "precio": 2.68
     },
     {
      "tipo": "mat",
      "codigo": "E03A",
-     "desc": "Pica de toma de tierra de cobre 2 m",
+     "desc": "Pica de tierra Sofamel T101420 Ø14 2 m",
      "ud": "ud",
      "rend": 2,
-     "precio": 7.69
+     "precio": 17.53
     },
     {
      "tipo": "mat",
      "codigo": "E03G",
-     "desc": "Grapa para pica de toma de tierra",
+     "desc": "Grapa para pica KLK KU-1616",
      "ud": "ud",
      "rend": 2,
-     "precio": 1.11
+     "precio": 1.87
     },
     {
      "tipo": "mat",
      "codigo": "E03B",
-     "desc": "Caja de puente de prueba de tierra Famatel 3092",
+     "desc": "Caja de puente de seccionamiento Famatel 3092",
      "ud": "ud",
      "rend": 2,
-     "precio": 16.25
+     "precio": 21.34
     },
     {
      "tipo": "mat",
@@ -124,7 +124,7 @@
    "desc": "Bandeja de rejilla Rejiband 100x100",
    "cant": 82,
    "mo": 7.36,
-   "mat": 16.96,
+   "mat": 17.01,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -153,10 +153,10 @@
     {
      "tipo": "mat",
      "codigo": "E10",
-     "desc": "Cable de cobre desnudo 6 mm² (tierra de bandeja)",
+     "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
      "rend": 1.05,
-     "precio": 0.83
+     "precio": 0.87
     },
     {
      "tipo": "mat",
@@ -195,7 +195,7 @@
    "desc": "Bandeja de rejilla Rejiband 200x100",
    "cant": 125,
    "mo": 8.83,
-   "mat": 20.8,
+   "mat": 20.84,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -224,10 +224,10 @@
     {
      "tipo": "mat",
      "codigo": "E10",
-     "desc": "Cable de cobre desnudo 6 mm² (tierra de bandeja)",
+     "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
      "rend": 1.05,
-     "precio": 0.83
+     "precio": 0.87
     },
     {
      "tipo": "mat",
@@ -266,7 +266,7 @@
    "desc": "Bandeja de rejilla Rejiband 300x100",
    "cant": 206,
    "mo": 9.81,
-   "mat": 25.95,
+   "mat": 25.99,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -295,10 +295,10 @@
     {
      "tipo": "mat",
      "codigo": "E10",
-     "desc": "Cable de cobre desnudo 6 mm² (tierra de bandeja)",
+     "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
      "rend": 1.05,
-     "precio": 0.83
+     "precio": 0.87
     },
     {
      "tipo": "mat",
@@ -337,7 +337,7 @@
    "desc": "Punto de canalización de comunicaciones",
    "cant": 288,
    "mo": 14.72,
-   "mat": 9.3,
+   "mat": 9.5,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -350,10 +350,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mat",
@@ -447,15 +447,15 @@
    "desc": "Cable de fibra OM4 8 fibras de interior",
    "cant": 34,
    "mo": 2.94,
-   "mat": 3.99,
+   "mat": 6.52,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B03",
-     "desc": "Cable de fibra OM4 8 fibras armado dieléctrico Excel 204-008",
+     "desc": "Cable de fibra OM4 8 fibras exterior armado LSZH Legrand 032547",
      "ud": "m",
      "rend": 1.05,
-     "precio": 3.75
+     "precio": 6.16
     },
     {
      "tipo": "mat",
@@ -494,15 +494,15 @@
    "desc": "Cable Cat.6A U/UTP LSZH 4 pares",
    "cant": 9802.4,
    "mo": 0.98,
-   "mat": 1.36,
+   "mat": 0.84,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E20",
-     "desc": "Cable Cat.6A U/UTP LSZH Excel 100-219 (bobina 500 m)",
+     "desc": "Cable Cat.6A U/UTP LSFH Cca Televés 219312 (bobina 500 m)",
      "ud": "m",
      "rend": 1.05,
-     "precio": 1.28
+     "precio": 0.78
     },
     {
      "tipo": "mat",
@@ -706,19 +706,27 @@
    "id": "02.007",
    "cap": "02",
    "ud": "ud",
-   "titulo": "Toma RJ45 Cat.6A en mecanismo NEW UNICA (habitaciones)",
-   "desc": "Toma RJ45 Cat.6A en mecanismo NEW UNICA (habitaciones)",
+   "titulo": "Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)",
+   "desc": "Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)",
    "cant": 146,
    "mo": 7.66,
-   "mat": 14.31,
+   "mat": 16.46,
    "descompuesto": [
     {
      "tipo": "mat",
-     "codigo": "E13A",
-     "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA 1 módulo antracita",
+     "codigo": "B04",
+     "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
      "ud": "ud",
      "rend": 1,
-     "precio": 9.88
+     "precio": 5.57
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E13A",
+     "desc": "Carátula RJ45 1 módulo keystone NEW UNICA antracita Schneider NU946054",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 6.26
     },
     {
      "tipo": "mat",
@@ -739,10 +747,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mat",
@@ -761,12 +769,9 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Toma RJ45 Cat.6A en mecanismo empotrable NEW UNICA (conector incluido), con caja de empotrar, bastidor de zamak, marco y embellecedor libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.",
+   "longDesc": "Toma con keystone RJ45 Cat.6A UTP en carátula keystone NEW UNICA, con caja de empotrar, bastidor y marco libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.",
    "old_id": "2.3.2.7 · 3d3tt16.02.07",
-   "cant_original": 146,
-   "motivo": "Schneider no vende con precio público una toma Cat.6A UTP para NEW UNICA: la toma Cat.6A de la serie es FTP. Funciona igual con el cable UTP de la medición.",
-   "cambio_modelo": true,
-   "titulo_original": "Toma PAR RJ45 UTP Cat.6A Mecanismo en Habitaciones (NEW ÚNICA)"
+   "cant_original": 146
   },
   {
    "id": "02.008",
@@ -918,15 +923,15 @@
    "desc": "Pigtail OM4 50/125 LC/UPC 1 m",
    "cant": 32,
    "mo": 0.51,
-   "mat": 3.44,
+   "mat": 1.38,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B12",
-     "desc": "Pigtail OM4 LC 1 m Excel 200-647-12 (pack de 12)",
+     "desc": "Pigtail OM4 LC/UPC 1,5 m Safire",
      "ud": "ud",
      "rend": 1,
-     "precio": 3.44
+     "precio": 1.38
     },
     {
      "tipo": "mo",
@@ -1092,7 +1097,7 @@
    "desc": "Router MikroTik CCR2116-12G-4S+",
    "cant": 1,
    "mo": 102.08,
-   "mat": 706.53,
+   "mat": 809.09,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1100,7 +1105,7 @@
      "desc": "Router MikroTik CCR2116-12G-4S+",
      "ud": "ud",
      "rend": 1,
-     "precio": 706.53
+     "precio": 809.09
     },
     {
      "tipo": "mo",
@@ -1123,7 +1128,7 @@
    "desc": "Módulo MikroTik S+85DLC03D (10G SR)",
    "cant": 2,
    "mo": 2.55,
-   "mat": 43.65,
+   "mat": 51.64,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1131,7 +1136,7 @@
      "desc": "Módulo MikroTik S+85DLC03D (10G SR multimodo)",
      "ud": "ud",
      "rend": 1,
-     "precio": 43.65
+     "precio": 51.64
     },
     {
      "tipo": "mo",
@@ -1200,19 +1205,19 @@
    "id": "03.008",
    "cap": "03",
    "ud": "ud",
-   "titulo": "SAI Salicru SLC-10000-TWIN PRO2 (10 kVA)",
-   "desc": "SAI Salicru SLC-10000-TWIN PRO2 (10 kVA)",
+   "titulo": "SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)",
+   "desc": "SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)",
    "cant": 1,
    "mo": 196.24,
-   "mat": 1880.29,
+   "mat": 2177.73,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "D08",
-     "desc": "SAI Salicru SLC-10000-TWIN PRO2 (10 kVA, FP 1)",
+     "desc": "SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)",
      "ud": "ud",
      "rend": 1,
-     "precio": 1875.29
+     "precio": 2172.73
     },
     {
      "tipo": "mat",
@@ -1239,10 +1244,12 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "SAI on-line doble conversión Salicru SLC-10000-TWIN PRO2, 10 kVA, FP 1, monofásico, autonomía 9 min, by-pass automático y manual; instalado y funcionando.",
+   "longDesc": "SAI on-line doble conversión Salicru SLC-10000-TWIN PRO3, 10 kVA / 10 kW, FP 1, monofásico, by-pass automático y manual, Ethernet de serie y slot para tarjeta SNMP; instalado y funcionando.",
    "old_id": "2.3.3.7 · 3d3tt16.03.08",
    "cant_original": 1,
-   "nota_cliente": "La serie PRO2 de 10 kVA está descatalogada y quedan pocas unidades; si no hay stock, su sustituto es el SLC-10000-TWIN PRO3 (precio similar)."
+   "motivo": "La serie PRO2 de 4 a 10 kVA está descatalogada. Se presupuesta su sucesor, el SLC-10000-TWIN PRO3: 10 kVA / 10 kW, FP 1, con Ethernet de serie.",
+   "cambio_modelo": true,
+   "titulo_original": "SAI SCL10000-TWIN PRO2 (Salicru SLC-10000-TWIN PRO2)"
   },
   {
    "id": "03.009",
@@ -1485,15 +1492,15 @@
    "desc": "Bandeja de fibra 19\" 1U para LC dúplex (OM4)",
    "cant": 3,
    "mo": 12.76,
-   "mat": 51.69,
+   "mat": 42.8,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B15",
-     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
+     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Televés 533152",
      "ud": "ud",
      "rend": 1,
-     "precio": 51.69
+     "precio": 42.8
     },
     {
      "tipo": "mo",
@@ -1517,15 +1524,15 @@
    "desc": "Bandeja de fibra 19\" 1U para LC dúplex (monomodo OS2)",
    "cant": 2,
    "mo": 12.76,
-   "mat": 51.69,
+   "mat": 42.8,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B15",
-     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
+     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Televés 533152",
      "ud": "ud",
      "rend": 1,
-     "precio": 51.69
+     "precio": 42.8
     },
     {
      "tipo": "mo",
@@ -1582,7 +1589,7 @@
    "titulo": "Conexión de fibra OM4 en panel (empalme por fusión)",
    "desc": "Conexión de fibra OM4 en panel (empalme por fusión)",
    "cant": 32,
-   "mo": 7.41,
+   "mo": 5.1,
    "mat": 0.33,
    "descompuesto": [
     {
@@ -1594,14 +1601,6 @@
      "precio": 0.33
     },
     {
-     "tipo": "maq",
-     "codigo": "MQ01",
-     "desc": "Alquiler de fusionadora de fibra óptica",
-     "ud": "día",
-     "rend": 0.025,
-     "precio": 92.11
-    },
-    {
      "tipo": "mo",
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
@@ -1610,7 +1609,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Empalme por fusión de pigtail LC en fibra multimodo OM4, con protector de empalme y organización en bandeja; probado.",
+   "longDesc": "Empalme por fusión de pigtail LC en fibra multimodo OM4, con protector de empalme y organización en bandeja; probado. Con fusionadora propia del instalador.",
    "old_id": "2.3.4.7 · 3d3tt16.04.07",
    "cant_original": 16,
    "motivo": "Hay 32 pigtails OM4 (uno por fibra y extremo): hacen falta 32 empalmes, no 16."
@@ -1622,7 +1621,7 @@
    "titulo": "Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)",
    "desc": "Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)",
    "cant": 48,
-   "mo": 7.41,
+   "mo": 5.1,
    "mat": 0.33,
    "descompuesto": [
     {
@@ -1634,14 +1633,6 @@
      "precio": 0.33
     },
     {
-     "tipo": "maq",
-     "codigo": "MQ01",
-     "desc": "Alquiler de fusionadora de fibra óptica",
-     "ud": "día",
-     "rend": 0.025,
-     "precio": 92.11
-    },
-    {
      "tipo": "mo",
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
@@ -1650,7 +1641,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Empalme por fusión de pigtail LC en fibra monomodo OS2, con protector de empalme y organización en bandeja; probado.",
+   "longDesc": "Empalme por fusión de pigtail LC en fibra monomodo OS2, con protector de empalme y organización en bandeja; probado. Con fusionadora propia del instalador.",
    "old_id": "2.3.4.8 · 3d3tt16.04.08",
    "cant_original": 16,
    "motivo": "Pasa de SC a LC, igual que los paneles. Con 48 pigtails monomodo hacen falta 48 empalmes, no 16.",
@@ -1728,15 +1719,15 @@
    "desc": "Sistema de autocierre 13 mm negro, rollo 25 m",
    "cant": 12,
    "mo": 2.55,
-   "mat": 25.79,
+   "mat": 12.19,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B23",
-     "desc": "Cinta VELCRO One-Wrap negra 25 m",
+     "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
      "ud": "ud",
      "rend": 1,
-     "precio": 25.79
+     "precio": 12.19
     },
     {
      "tipo": "mo",
@@ -1885,15 +1876,15 @@
    "desc": "Kit de unión en batería de armarios rack",
    "cant": 1,
    "mo": 49.06,
-   "mat": 15.75,
+   "mat": 9.24,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B26",
-     "desc": "Kit de unión de racks Digitus DN-19 BGL-1",
+     "desc": "Kit de unión de racks Gaestopas GCR4",
      "ud": "ud",
      "rend": 1,
-     "precio": 15.75
+     "precio": 9.24
     },
     {
      "tipo": "mo",
@@ -1957,17 +1948,9 @@
    "titulo": "Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra",
    "desc": "Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra",
    "cant": 1,
-   "mo": 2251.56,
+   "mo": 1569.92,
    "mat": 0.0,
    "descompuesto": [
-    {
-     "tipo": "maq",
-     "codigo": "MQ02",
-     "desc": "Alquiler de certificador de cableado Cat.6A y fibra (tipo Fluke Versiv)",
-     "ud": "día",
-     "rend": 4,
-     "precio": 170.41
-    },
     {
      "tipo": "mo",
      "codigo": "MO01",
@@ -1985,8 +1968,8 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con entrega de informes y del certificado de calibración del equipo.",
-   "motivo": "Se calculan 347 enlaces de cobre y 80 fibras: 4 días de certificador con un técnico y un auxiliar.",
+   "longDesc": "Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.",
+   "motivo": "Se calculan 347 enlaces de cobre y 80 fibras: 4 días de certificación con un técnico y un auxiliar, con certificador propio del instalador.",
    "nueva": true
   },
   {
@@ -2736,7 +2719,7 @@
    "desc": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "cant": 4,
    "mo": 36.8,
-   "mat": 168.35,
+   "mat": 160.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2749,10 +2732,10 @@
     {
      "tipo": "mat",
      "codigo": "E23",
-     "desc": "Soporte de pared VESA para monitor de 32\"",
+     "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
      "ud": "ud",
      "rend": 1,
-     "precio": 13.8
+     "precio": 5.45
     },
     {
      "tipo": "mo",
@@ -3092,7 +3075,7 @@
    "desc": "Sistema de captación RTV (UHF, FM y DAB) con mástil y torreta",
    "cant": 1,
    "mo": 490.6,
-   "mat": 634.06,
+   "mat": 653.46,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3116,7 +3099,7 @@
      "desc": "Mástil Televés 3010 de 3 m Ø45",
      "ud": "ud",
      "rend": 1,
-     "precio": 26.92
+     "precio": 43.8
     },
     {
      "tipo": "mat",
@@ -3153,7 +3136,7 @@
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
+     "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
      "ud": "m",
      "rend": 40,
      "precio": 0.89
@@ -3161,10 +3144,10 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 6,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mat",
@@ -3203,7 +3186,7 @@
    "desc": "Equipo de cabecera terrestre Televés T12",
    "cant": 1,
    "mo": 153.12,
-   "mat": 976.77,
+   "mat": 988.35,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3240,18 +3223,18 @@
     {
      "tipo": "mat",
      "codigo": "T18",
-     "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
+     "desc": "Carga F 75 ohm Tecatel",
      "ud": "ud",
      "rend": 6,
-     "precio": 0.36
+     "precio": 0.19
     },
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 30,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mat",
@@ -3285,12 +3268,12 @@
    "desc": "Punto de distribución a toma de TV",
    "cant": 1,
    "mo": 49.06,
-   "mat": 49.22,
+   "mat": 50.06,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
+     "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
      "ud": "m",
      "rend": 25,
      "precio": 0.89
@@ -3306,10 +3289,10 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 2,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mo",
@@ -3340,7 +3323,7 @@
    "desc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
    "cant": 1,
    "mo": 10.21,
-   "mat": 8.53,
+   "mat": 8.39,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3348,7 +3331,7 @@
      "desc": "Toma separadora TV+FM/SAT Televés 5226",
      "ud": "ud",
      "rend": 1,
-     "precio": 5.1
+     "precio": 4.76
     },
     {
      "tipo": "mat",
@@ -3361,10 +3344,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mo",
@@ -3387,12 +3370,12 @@
    "desc": "Red de distribución vertical de TV (todo el edificio)",
    "cant": 1,
    "mo": 294.36,
-   "mat": 116.28,
+   "mat": 123.66,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
+     "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
      "ud": "m",
      "rend": 60,
      "precio": 0.89
@@ -3408,18 +3391,18 @@
     {
      "tipo": "mat",
      "codigo": "T18",
-     "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
+     "desc": "Carga F 75 ohm Tecatel",
      "ud": "ud",
      "rend": 6,
-     "precio": 0.36
+     "precio": 0.19
     },
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 20,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mat",
@@ -3460,7 +3443,7 @@
    "desc": "Sistema de captación de satélite (parabólica 82 cm y LNB quattro)",
    "cant": 1,
    "mo": 196.24,
-   "mat": 150.14,
+   "mat": 151.99,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3473,23 +3456,23 @@
     {
      "tipo": "mat",
      "codigo": "T20B",
-     "desc": "Soporte de pared Ekselans SP 40F",
+     "desc": "Soporte de pared Ø40 FTE PG-40",
      "ud": "ud",
      "rend": 1,
-     "precio": 18.8
+     "precio": 12.6
     },
     {
      "tipo": "mat",
      "codigo": "T20C",
-     "desc": "LNB quattro Ekselans DRO 44 G",
+     "desc": "LNB quattro Televés 747701",
      "ud": "ud",
      "rend": 1,
-     "precio": 22.27
+     "precio": 27.8
     },
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
+     "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
      "ud": "m",
      "rend": 30,
      "precio": 0.89
@@ -3497,10 +3480,10 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 6,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mat",
@@ -3539,7 +3522,7 @@
    "desc": "Cabecera IPTV Ekselans (satélite y TDT a IP)",
    "cant": 1,
    "mo": 204.16,
-   "mat": 4785.94,
+   "mat": 4460.3,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3547,7 +3530,7 @@
      "desc": "Chasis rack Ekselans CHR TR",
      "ud": "ud",
      "rend": 1,
-     "precio": 146.3
+     "precio": 107.8
     },
     {
      "tipo": "mat",
@@ -3555,7 +3538,7 @@
      "desc": "Fuente modular Ekselans FA 524 KEY",
      "ud": "ud",
      "rend": 1,
-     "precio": 419.24
+     "precio": 373.8
     },
     {
      "tipo": "mat",
@@ -3571,15 +3554,15 @@
      "desc": "Transmodulador Ekselans CM 8TC-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 2266.8
+     "precio": 2020.9
     },
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 10,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mat",
@@ -3611,7 +3594,7 @@
    "desc": "Fuente de alimentación Ekselans FA 2600P 12 V",
    "cant": 1,
    "mo": 6.38,
-   "mat": 41.7,
+   "mat": 30.73,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3619,7 +3602,7 @@
      "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
      "ud": "ud",
      "rend": 1,
-     "precio": 41.7
+     "precio": 30.73
     },
     {
      "tipo": "mo",
@@ -3643,7 +3626,7 @@
    "desc": "Multiswitch Ekselans MS QCF 916 (9 entradas, 16 salidas)",
    "cant": 1,
    "mo": 25.52,
-   "mat": 262.08,
+   "mat": 269.64,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3656,10 +3639,10 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión Televés 4104 para T100",
+     "desc": "Conector F de compresión Televés 4104",
      "ud": "ud",
      "rend": 18,
-     "precio": 0.61
+     "precio": 1.03
     },
     {
      "tipo": "mo",
@@ -3759,7 +3742,7 @@
    "desc": "Display de supervisión para puesto de recepción de llamadas",
    "cant": 1,
    "mo": 51.04,
-   "mat": 510.15,
+   "mat": 510.35,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3772,10 +3755,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mo",
@@ -3860,7 +3843,7 @@
    "desc": "Cuadro de pasillo 4 LED con electrónica",
    "cant": 3,
    "mo": 25.52,
-   "mat": 172.65,
+   "mat": 172.85,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3873,10 +3856,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mo",
@@ -3899,7 +3882,7 @@
    "desc": "Pulsador de llamada de tirón desde WC",
    "cant": 3,
    "mo": 19.14,
-   "mat": 86.4,
+   "mat": 86.6,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3912,10 +3895,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mo",
@@ -3938,7 +3921,7 @@
    "desc": "Dispositivo empotrable de presencia y anulación",
    "cant": 3,
    "mo": 19.14,
-   "mat": 75.15,
+   "mat": 75.35,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3951,10 +3934,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mo",
@@ -3977,7 +3960,7 @@
    "desc": "Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834",
    "cant": 1,
    "mo": 147.18,
-   "mat": 426.1,
+   "mat": 422.7,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3990,10 +3973,10 @@
     {
      "tipo": "mat",
      "codigo": "E19",
-     "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm²",
+     "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm² General Cable",
      "ud": "m",
      "rend": 20,
-     "precio": 1.65
+     "precio": 1.48
     },
     {
      "tipo": "mat",
@@ -4041,15 +4024,15 @@
    "desc": "Batería plomo-ácido 12 V 12 Ah VDE 0834",
    "cant": 2,
    "mo": 6.38,
-   "mat": 49.4,
+   "mat": 25.2,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T23",
-     "desc": "Batería Power Sonic PS-12120 12 V 12 Ah",
+     "desc": "Batería AGM 12 V 12 Ah Upower",
      "ud": "ud",
      "rend": 1,
-     "precio": 49.4
+     "precio": 25.2
     },
     {
      "tipo": "mo",
@@ -4073,7 +4056,7 @@
    "desc": "Distribución para llamadas normales (red completa del edificio)",
    "cant": 1,
    "mo": 588.72,
-   "mat": 428.2,
+   "mat": 429.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4086,10 +4069,10 @@
     {
      "tipo": "mat",
      "codigo": "E18",
-     "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX)",
+     "desc": "Cable bus KNX apantallado 2x2x0,8 FRLSZH LAZSA 9215 (rollo 100 m)",
      "ud": "m",
      "rend": 60,
-     "precio": 0.71
+     "precio": 0.69
     },
     {
      "tipo": "mat",
@@ -4102,10 +4085,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal enlazable Solera 6625",
+     "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 10,
-     "precio": 0.15
+     "precio": 0.35
     },
     {
      "tipo": "mat",
@@ -4246,63 +4229,63 @@
   },
   {
    "id": "E01",
-   "desc": "Cable de cobre desnudo 50 mm²",
+   "desc": "Cable de cobre desnudo 50 mm² General Cable CCU50",
    "ud": "m",
    "cant": 25,
-   "precio": 6.84,
-   "pvp": 7.2,
+   "precio": 6.31,
+   "pvp": 6.31,
    "tipo": "mat",
-   "url": "https://www.portalelectricidad.es/cable-desnudo-de-cobre-50mm.html",
-   "proveedor": "Portal Electricidad",
-   "ref_proveedor": "CONDESN50"
+   "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/50mm/cable-cobre-desnudo-50-m-m-general-cable-ccu50.html",
+   "proveedor": "Luxtock",
+   "ref_proveedor": "CCU50"
   },
   {
    "id": "E02",
-   "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² libre de halógenos",
+   "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² General Cable",
    "ud": "m",
    "cant": 20,
-   "precio": 2.96,
-   "pvp": 3.12,
+   "precio": 2.68,
+   "pvp": 2.68,
    "tipo": "mat",
-   "url": "https://www.ilumitec.es/cable-unipolar-libre-halogenos-16-mm2-rz1k",
-   "proveedor": "Ilumitec",
-   "ref_proveedor": "RZ1-K 1X16 mm2 (General Cable Exzhellent Class 1000V)"
+   "url": "https://www.luxtock.com/cable/cable-flexible-de-energia-y-control/unipolar/libre-halogeno/1x16mm/verde/cbllibre-halog-cpr-rz1-k-06-1kv-1x16-bob-general-cable-20302881.html",
+   "proveedor": "Luxtock",
+   "ref_proveedor": "20302881"
   },
   {
    "id": "E03A",
-   "desc": "Pica de toma de tierra de cobre 2 m",
+   "desc": "Pica de tierra Sofamel T101420 Ø14 2 m",
    "ud": "ud",
    "cant": 2,
-   "precio": 7.69,
-   "pvp": 8.1,
+   "precio": 17.53,
+   "pvp": 29.21,
    "tipo": "mat",
-   "url": "https://www.portalelectricidad.es/pica-toma-de-tierra-2-mts.html",
-   "proveedor": "Portal Electricidad",
-   "ref_proveedor": "KLK2014 (fabricante: EC-1514 SERIE 100)"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/119872/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Sofamel T101420 (cód. Elektra 0119872)"
   },
   {
    "id": "E03G",
-   "desc": "Grapa para pica de toma de tierra",
+   "desc": "Grapa para pica KLK KU-1616",
    "ud": "ud",
    "cant": 2,
-   "precio": 1.11,
-   "pvp": 1.17,
+   "precio": 1.87,
+   "pvp": 3.12,
    "tipo": "mat",
-   "url": "https://www.portalelectricidad.es/grapa-para-pica-de-toma-de-tierra-.html",
-   "proveedor": "Portal Electricidad",
-   "ref_proveedor": "KLKKU1616 (modelo GM-63-P)"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/003951/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "KLK KU-1616 GALV (cód. Elektra 0003951)"
   },
   {
    "id": "E03B",
-   "desc": "Caja de puente de prueba de tierra Famatel 3092",
+   "desc": "Caja de puente de seccionamiento Famatel 3092",
    "ud": "ud",
    "cant": 2,
-   "precio": 16.25,
-   "pvp": 17.1,
+   "precio": 21.34,
+   "pvp": 35.57,
    "tipo": "mat",
-   "url": "https://www.mercantilelectrico.com/caja-puente-prueba-tierra-153x110x63-famatel-3092.html",
-   "proveedor": "Mercantil Eléctrico",
-   "ref_proveedor": "3092"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/118325/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Famatel 3092 (cód. Elektra 0118325)"
   },
   {
    "id": "E04",
@@ -4375,15 +4358,15 @@
   },
   {
    "id": "E10",
-   "desc": "Cable de cobre desnudo 6 mm² (tierra de bandeja)",
+   "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
    "ud": "m",
    "cant": 433.65,
-   "precio": 0.83,
+   "precio": 0.87,
    "pvp": 0.87,
    "tipo": "mat",
    "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/6mm/cable-cobre-desnudo-6-m-m-general-cable-ccu6.html",
    "proveedor": "Luxtock",
-   "ref_proveedor": "General Cable CCU6"
+   "ref_proveedor": "CCU6"
   },
   {
    "id": "E11",
@@ -4399,33 +4382,27 @@
   },
   {
    "id": "E12",
-   "desc": "Caja de empotrar universal enlazable Solera 6625",
+   "desc": "Caja universal enlazable Solera 6625",
    "ud": "ud",
    "cant": 455,
-   "precio": 0.15,
-   "pvp": 0.15,
+   "precio": 0.35,
+   "pvp": 0.63,
    "tipo": "mat",
-   "url": "https://www.ilumitec.es/caja-empotrar-universal-enlazable-1-elemento",
-   "proveedor": "Ilumitec",
-   "ref_proveedor": "SOLERA 6625",
-   "cambio": true,
-   "nombre_original": "Caja universal Solera 625",
-   "motivo_cambio": "La 625 no se vende con precio público; la 6625 es la misma caja universal enlazable."
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/046520/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Solera 6625 (cód. Elektra 0046520)"
   },
   {
    "id": "E13A",
-   "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA 1 módulo antracita",
+   "desc": "Carátula RJ45 1 módulo keystone NEW UNICA antracita Schneider NU946054",
    "ud": "ud",
    "cant": 146,
-   "precio": 9.88,
-   "pvp": 10.4,
+   "precio": 6.26,
+   "pvp": 11.38,
    "tipo": "mat",
-   "url": "https://www.habitamat.com/prises-rj45/5723-prise-rj45-unica-cat-6a-ftp-1-module-anthracite.html",
-   "proveedor": "Habitamat",
-   "ref_proveedor": "Schneider NU344854",
-   "cambio": true,
-   "nombre_original": "Base RJ45 UTP Cat.6A 45x45 para mecanismo NEW UNICA",
-   "motivo_cambio": "Schneider no tiene con precio público una toma Cat.6A UTP para NEW UNICA; la Cat.6A que vende es FTP, que funciona igual con cable UTP."
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648368/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Schneider NU946054 + keystone Cat.6A (cód. Elektra 0648368)"
   },
   {
    "id": "E13B",
@@ -4456,12 +4433,12 @@
    "desc": "Toma separadora TV+FM/SAT Televés 5226",
    "ud": "ud",
    "cant": 1,
-   "precio": 5.1,
-   "pvp": 8.5,
+   "precio": 4.76,
+   "pvp": 4.76,
    "tipo": "mat",
-   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/102965/1",
-   "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Televés 5226 (Cód. Elektra 0102965)"
+   "url": "https://www.tdtprofesional.com/en/take-tv-fm-sat-final-1-5-db.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "TEL5226 (Televés 5226)"
   },
   {
    "id": "E14B",
@@ -4477,27 +4454,27 @@
   },
   {
    "id": "E15",
-   "desc": "Cable coaxial Televés T-100plus LSFH 214122",
+   "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
    "ud": "m",
    "cant": 155,
    "precio": 0.89,
-   "pvp": 1.49,
+   "pvp": 0.89,
    "tipo": "mat",
-   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/686846/1",
-   "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Televés 214122 (Cód. Elektra 0686846)"
+   "url": "https://www.tdtprofesional.com/en/coaxial-cable-t100plus-class-a-cu-cu-214122-bovine-250m-televes.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "TEL214122C (Televés 214122)"
   },
   {
    "id": "E16",
-   "desc": "Conector F de compresión Televés 4104 para T100",
+   "desc": "Conector F de compresión Televés 4104",
    "ud": "ud",
    "cant": 92,
-   "precio": 0.61,
-   "pvp": 1.02,
+   "precio": 1.03,
+   "pvp": 1.03,
    "tipo": "mat",
-   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/276962/1",
-   "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Televés 4104 (Cód. Elektra 0276962)"
+   "url": "https://www.tdtprofesional.com/en/compression-connector-rg6-t100-televes.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "TEL4104"
   },
   {
    "id": "E17",
@@ -4513,42 +4490,45 @@
   },
   {
    "id": "E18",
-   "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX)",
+   "desc": "Cable bus KNX apantallado 2x2x0,8 FRLSZH LAZSA 9215 (rollo 100 m)",
    "ud": "m",
    "cant": 60,
-   "precio": 0.71,
-   "pvp": 0.74,
+   "precio": 0.69,
+   "pvp": 0.69,
    "tipo": "mat",
-   "url": "https://www.cablecel.com/productos/cables-coaxiales-electricidad-seguridad-y-bus/cables-de-bus/cable-eib-2x2x08-lh-2/",
-   "proveedor": "Cablecel",
-   "ref_proveedor": "CC-EIB2"
+   "url": "https://www.luxtock.com/cable/cables-especiales/cable-bus/cable-bus-knx-apantallado-2x2x08-cubierta-frlszh-verde-rollos-100-metros.html",
+   "proveedor": "Luxtock",
+   "ref_proveedor": "LAZSA 9215",
+   "cambio": true,
+   "nombre_original": "Manguera apantallada J-H(St)H 2x2x0,6",
+   "motivo_cambio": "Cable bus apantallado 2x2x0,8 libre de halógenos, disponible en Luxtock junto con el resto de cables."
   },
   {
    "id": "E19",
-   "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm²",
+   "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm² General Cable",
    "ud": "m",
    "cant": 20,
-   "precio": 1.65,
-   "pvp": 1.74,
+   "precio": 1.48,
+   "pvp": 1.48,
    "tipo": "mat",
-   "url": "https://www.ilumitec.es/cable-unipolar-libre-halogenos-3x2-5-mm2-rz1k",
-   "proveedor": "Ilumitec",
+   "url": "https://www.luxtock.com/cable/cbllibre-halog-cpr-rz1-k-06-1kv-3g25-bob-general-cable-20302900.html",
+   "proveedor": "Luxtock",
    "ref_proveedor": "20302900"
   },
   {
    "id": "E20",
-   "desc": "Cable Cat.6A U/UTP LSZH Excel 100-219 (bobina 500 m)",
+   "desc": "Cable Cat.6A U/UTP LSFH Cca Televés 219312 (bobina 500 m)",
    "ud": "m",
    "cant": 10292.52,
-   "precio": 1.28,
-   "pvp": 1.42,
+   "precio": 0.78,
+   "pvp": 0.78,
    "tipo": "mat",
-   "url": "https://www.lantec.es/cables-cat6a-utp/928-bobina-cable-cat6a-utp-lszh-color-azul-cpr-dca-500-mts-excel.html",
-   "proveedor": "Lantec",
-   "ref_proveedor": "Excel 100-219",
+   "url": "https://www.tdtprofesional.com/en/data-cable-u-utp-interior-violet-cat-6a-cpr-cca-lsfh-coil-500m-dk6000a-219312-from-televes.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "TEL219312C (Televés 219312)",
    "cambio": true,
-   "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP Openetics 0850C",
-   "motivo_cambio": "El Openetics 0850C no se vende con precio público; el Excel 100-219 es Cat.6A U/UTP LSZH en bobina de 500 m."
+   "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP (Openetics 0850C)",
+   "motivo_cambio": "Es el único con clase Cca, la que exige la medición (los anteriores eran Dca), y está en TDT Profesional."
   },
   {
    "id": "E21",
@@ -4559,7 +4539,7 @@
    "pvp": 1.0,
    "tipo": "mat",
    "url": "",
-   "proveedor": "Saltoki",
+   "proveedor": "",
    "estimado": true,
    "sin_ficha": "Partida alzada: no es un producto concreto."
   },
@@ -4580,15 +4560,15 @@
   },
   {
    "id": "E23",
-   "desc": "Soporte de pared VESA para monitor de 32\"",
+   "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
    "ud": "ud",
    "cant": 4,
-   "precio": 13.8,
-   "pvp": 23.0,
+   "precio": 5.45,
+   "pvp": 5.45,
    "tipo": "mat",
-   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/637985/1",
-   "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Fonestar STV-639N (Cód. Elektra 0637985)"
+   "url": "https://www.pccomponentes.com/tooq-soporte-de-pared-para-monitor-tv-32-70-vesa-400x400-max-45kg",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "LP1070F-B (cód. 10491063)"
   },
   {
    "id": "TIT-1",
@@ -4607,33 +4587,33 @@
    "precio": 3.87,
    "pvp": 5.53,
    "tipo": "mat",
-   "url": "https://www.legrand.es/es/productos/cable-fibra-optica-monomodo-os2-exteriora-rmado-lszh-24-fibras-holgada-032525",
-   "proveedor": "legrand.es",
-   "ref_proveedor": "Legrand 032525",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653496/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Legrand 032525 (cód. Elektra 0653496)",
    "cambio": true,
    "nombre_original": "Manguera 24 fibras monomodo armado OS2 (Openetics 05245)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público. Ojo: pedir la versión LSZH."
   },
   {
    "id": "B03",
-   "desc": "Cable de fibra OM4 8 fibras armado dieléctrico Excel 204-008",
+   "desc": "Cable de fibra OM4 8 fibras exterior armado LSZH Legrand 032547",
    "ud": "m",
    "cant": 35.7,
-   "precio": 3.75,
-   "pvp": 3.95,
+   "precio": 6.16,
+   "pvp": 10.27,
    "tipo": "mat",
-   "url": "https://www.lantec.es/fibra-optica-multimodo/775-1023-cable-fibra-optica-intext-multimodo-armadura-dielectrica-cubierta-lszh-color-negro.html",
-   "proveedor": "Lantec",
-   "ref_proveedor": "Excel 204-008 (Lantec EXC204-008)",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653507/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Legrand 032547 (cód. Elektra 0653507)",
    "cambio": true,
    "nombre_original": "Cable 8 f.o. OM4 interior (Openetics 05152 / 05222)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra (más caro que el de Lantec)."
   },
   {
    "id": "B04",
    "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
    "ud": "ud",
-   "cant": 472,
+   "cant": 618,
    "precio": 5.57,
    "pvp": 5.86,
    "tipo": "mat",
@@ -4787,18 +4767,18 @@
   },
   {
    "id": "B12",
-   "desc": "Pigtail OM4 LC 1 m Excel 200-647-12 (pack de 12)",
+   "desc": "Pigtail OM4 LC/UPC 1,5 m Safire",
    "ud": "ud",
    "cant": 32,
-   "precio": 3.44,
-   "pvp": 3.44,
+   "precio": 1.38,
+   "pvp": 1.38,
    "tipo": "mat",
-   "url": "https://www.lantec.es/fibra-optica-multimodo/532-230-pigtail-de-fibra-optica-multimodo.html",
-   "proveedor": "Lantec",
-   "ref_proveedor": "Excel 200-647-12 (Lantec EXC200-647-12)",
+   "url": "https://www.orbitadigital.com/es/accesorios-cctv/85642-safire-sf-lc-upc-om4-0015m-d09-a-pigtail-de-fibra-optica-simplex-fibra-multimodo-om4.html",
+   "proveedor": "Orbita Digital",
+   "ref_proveedor": "SF-LC-UPC-OM4-0015M-D09-A",
    "cambio": true,
    "nombre_original": "Pigtail OM4 LC/UPC 1 m (Openetics 50575)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital (1,5 m en lugar de 1 m)."
   },
   {
    "id": "B13",
@@ -4832,18 +4812,18 @@
   },
   {
    "id": "B15",
-   "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
+   "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Televés 533152",
    "ud": "ud",
    "cant": 5,
-   "precio": 51.69,
-   "pvp": 51.69,
+   "precio": 42.8,
+   "pvp": 42.8,
    "tipo": "mat",
-   "url": "https://www.lantec.es/cajas-de-empalme-y-distribucion-fibra-optica-19/578-caja-empalme-fo-rack-19-1ua-vacia-para-24-adaptadores-sc-s-simplex-lc-s-duplex-excel.html",
-   "proveedor": "Lantec",
-   "ref_proveedor": "Excel 200-952-HB",
+   "url": "https://www.tdtprofesional.com/es/bandeja-para-instalacion-rack-19-1u-hasta-24-sc.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "TEL533152",
    "cambio": true,
    "nombre_original": "Panel fibra óptica 19\" 1U (Openetics 50402)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex."
   },
   {
    "id": "B16",
@@ -4890,7 +4870,7 @@
    "pvp": 788.64,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/rack-suelo-19-42u-800x1000-puertas-perforadas-de-powergreen-rac-42810-mst.html",
-   "proveedor": "tdtprofesional.com",
+   "proveedor": "TDT Profesional",
    "ref_proveedor": "RAC-42810-MST (EAN 8436539919162)",
    "cambio": true,
    "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP",
@@ -4905,7 +4885,7 @@
    "pvp": 1230.25,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/armario-rack-de-suelo-19-42u-2000x800x800-puerta-vidrio-metalica-ciega-smart-rack-plus-de-openetics-ope4288vdc.html",
-   "proveedor": "tdtprofesional.com",
+   "proveedor": "TDT Profesional",
    "ref_proveedor": "OPE4288VDC (Openetics 4288VDC, EAN 8436597790925)",
    "cambio": true,
    "nombre_original": "Rack 19\" 42U 2000x800x800 (medición: ref. 4281DPDP)",
@@ -4932,7 +4912,7 @@
    "pvp": 0.26,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/kit-de-montaje-lanberg-ak-1302-s-negro-acero-inoxidable-50-piezas",
-   "proveedor": "pccomponentes.com",
+   "proveedor": "PcComponentes",
    "ref_proveedor": "Lanberg AK-1302-S (cód. artículo PcComponentes 10902478)",
    "cambio": true,
    "nombre_original": "Conjunto de fijación Openetics 2352",
@@ -4940,18 +4920,18 @@
   },
   {
    "id": "B23",
-   "desc": "Cinta VELCRO One-Wrap negra 25 m",
+   "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
    "ud": "ud",
    "cant": 12,
-   "precio": 25.79,
-   "pvp": 25.79,
+   "precio": 12.19,
+   "pvp": 20.31,
    "tipo": "mat",
-   "url": "https://solbi-mural.com/es/velcro-dual-lock/667-velcro-one-wrap-doble-macho-hembra-hookloop-vel-ow64114-negro-rollo-de-25m-x-13mm-0051111922927.html",
-   "proveedor": "solbi-mural.com",
-   "ref_proveedor": "VEL-OW64114 (SKU tienda VEHM16613-NG-OW, EAN 0051111922927)",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/705360/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Televés 200101 (cód. Elektra 0705360)",
    "cambio": true,
    "nombre_original": "Sistema de autocierre 13 mm rollo 25 m (Openetics 8400)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra."
   },
   {
    "id": "B24",
@@ -4962,7 +4942,7 @@
    "pvp": 33.88,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/bandeja-fija-lanberg-ak-1010-b-1u-19-metal-negro-para-rack-800-1000mm-25kg",
-   "proveedor": "pccomponentes.com",
+   "proveedor": "PcComponentes",
    "ref_proveedor": "Lanberg AK-1010-B (cód. artículo PcComponentes 10898769)",
    "cambio": true,
    "nombre_original": "Bandeja fija 1U para rack de 800 mm (Openetics 2555)",
@@ -4977,7 +4957,7 @@
    "pvp": 49.38,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/bandeja-19-deslizante-1u-800x1000mm-de-televes-tel533169.html",
-   "proveedor": "tdtprofesional.com",
+   "proveedor": "TDT Profesional",
    "ref_proveedor": "Televés 533169 (SKU TEL533169, EAN 8424450271933)",
    "cambio": true,
    "nombre_original": "Bandeja regulable para rack de 1000 mm (Openetics 2553)",
@@ -4985,18 +4965,18 @@
   },
   {
    "id": "B26",
-   "desc": "Kit de unión de racks Digitus DN-19 BGL-1",
+   "desc": "Kit de unión de racks Gaestopas GCR4",
    "ud": "ud",
    "cant": 1,
-   "precio": 15.75,
-   "pvp": 15.75,
+   "precio": 9.24,
+   "pvp": 15.4,
    "tipo": "mat",
-   "url": "https://industry-electronics.com/digitus/dn-19-bgl-bay-connection-set-unique-dynamic-basic-lieske_1251915.htm",
-   "proveedor": "industry-electronics.com",
-   "ref_proveedor": "Digitus DN-19 BGL-1 (EAN 4016032332688; ref. Lieske 1251915)",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/726597/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Gaestopas GCR4 (cód. Elektra 0726597)",
    "cambio": true,
    "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
-   "motivo_cambio": "La referencia 2560 no existe; es el único kit de unión con precio público encontrado (pensado para racks Digitus: confirmar que encaja)."
+   "motivo_cambio": "La referencia 2560 no existe. Kit de Grupo Elektra pensado para racks Gaestopas: confirmar que encaja."
   },
   {
    "id": "B27",
@@ -5072,24 +5052,24 @@
    "desc": "Router MikroTik CCR2116-12G-4S+",
    "ud": "ud",
    "cant": 1,
-   "precio": 706.53,
-   "pvp": 785.03,
+   "precio": 809.09,
+   "pvp": 809.09,
    "tipo": "mat",
-   "url": "https://www.pcbox.com/ccr2116-12g-4s--mikrotik-ccr2116-12g-4s--router-12xgbe-4xsfp-10gb/p",
-   "proveedor": "PCBox",
-   "ref_proveedor": "CCR2116-12G-4S+"
+   "url": "https://www.pccomponentes.com/router-mikrotik-ccr2116-12g-4s-plus-gigabit-ethernet-10-100-1000mbps-4-sfp-plus-ddr4-2000mhz-blanco",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "CCR2116-12G-4S+ (cód. 10883999)"
   },
   {
    "id": "D06",
    "desc": "Módulo MikroTik S+85DLC03D (10G SR multimodo)",
    "ud": "ud",
    "cant": 2,
-   "precio": 43.65,
-   "pvp": 48.5,
+   "precio": 51.64,
+   "pvp": 51.64,
    "tipo": "mat",
-   "url": "https://www.pcbox.com/s-85dlc03d-mikrotik-s-85dlc03d-modulo-sfp--multi-modo-300m/p",
-   "proveedor": "PCBox",
-   "ref_proveedor": "S+85DLC03D"
+   "url": "https://www.pccomponentes.com/mikrotik-s-85dlc03d-red-modulo-transceptor-fibra-optica-10000-mbit-s-sfp-850-nm",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "S+85DLC03D (cód. 10854068)"
   },
   {
    "id": "D07",
@@ -5108,15 +5088,18 @@
   },
   {
    "id": "D08",
-   "desc": "SAI Salicru SLC-10000-TWIN PRO2 (10 kVA, FP 1)",
+   "desc": "SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)",
    "ud": "ud",
    "cant": 1,
-   "precio": 1875.29,
-   "pvp": 2206.22,
+   "precio": 2172.73,
+   "pvp": 2172.73,
    "tipo": "mat",
-   "url": "https://www.probyte.com/en/salicru-slc-10000-twin-pro2-en-78697",
-   "proveedor": "Probyte",
-   "ref_proveedor": "SLC-10000-TWIN PRO2 (699CB000005)"
+   "url": "https://www.pccomponentes.com/salicru-slc-10000-twin-pro3-sai-doble-conversion-10000va-10000w",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "6B5AB000005 (cód. 10740459)",
+   "cambio": true,
+   "nombre_original": "SAI Salicru SLC-10000-TWIN PRO2",
+   "motivo_cambio": "La serie PRO2 está descatalogada; el PRO3 es su sucesor y está en PcComponentes."
   },
   {
    "id": "D09",
@@ -5573,12 +5556,12 @@
    "desc": "Mástil Televés 3010 de 3 m Ø45",
    "ud": "ud",
    "cant": 1,
-   "precio": 26.92,
-   "pvp": 28.34,
+   "precio": 43.8,
+   "pvp": 43.8,
    "tipo": "mat",
-   "url": "https://madridramossierra.es/material-de-instalacion/antenas-y-accesorios/mastil-45x3000x2mm",
-   "proveedor": "Madrid Ramos Sierra",
-   "ref_proveedor": "Televés 3010"
+   "url": "https://www.orbitadigital.com/es/satelite-terrestre/antenas/antenas-soportes/5722-mastil-rpr-3m-o45mm-espesor-2mm-televes.html",
+   "proveedor": "Orbita Digital",
+   "ref_proveedor": "televes-3010"
   },
   {
    "id": "T04B",
@@ -5696,48 +5679,48 @@
    "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
    "ud": "ud",
    "cant": 1,
-   "precio": 41.7,
+   "precio": 30.73,
    "pvp": 43.9,
    "tipo": "mat",
-   "url": "https://www.mercasat.es/amplificadores-de-satelite/1002132-fa-2600p.html",
-   "proveedor": "Mercasat",
-   "ref_proveedor": "FA-2600P (cód. EK 071010)"
+   "url": "https://b2b.maximmiranda.com/shop/071010-fa-2600p-fuente-de-alim-12-vdc-2600-ma-67080",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "071010"
   },
   {
    "id": "T10",
    "desc": "Chasis rack Ekselans CHR TR",
    "ud": "ud",
    "cant": 1,
-   "precio": 146.3,
+   "precio": 107.8,
    "pvp": 154.0,
    "tipo": "mat",
-   "url": "https://www.mercasat.es/transmoduladores-de-satelite/1002949-chasis-para-rack-19-6-unidades-8436548991845.html",
-   "proveedor": "Mercasat",
-   "ref_proveedor": "CHR-TR (cód. EK 080006)"
+   "url": "https://b2b.maximmiranda.com/shop/080006-chr-tr-chasis-para-rack-6-unidades-67375",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "080006"
   },
   {
    "id": "T11",
    "desc": "Fuente modular Ekselans FA 524 KEY",
    "ud": "ud",
    "cant": 1,
-   "precio": 419.24,
-   "pvp": 441.3,
+   "precio": 373.8,
+   "pvp": 534.0,
    "tipo": "mat",
-   "url": "https://www.todotelecom.com/ek-transmoduladores/9544-fa-524-key-fuente-de-alimentacion-5v-20a-con-control-remoto-para-cabeceras-profoesionales-ek-ek.html",
-   "proveedor": "Todotelecom",
-   "ref_proveedor": "FA 524 KEY (cód. 082045)"
+   "url": "https://b2b.maximmiranda.com/shop/082045-fa-524-key-fuente-alim-modular-5v24a-cm-key-67400",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "082045"
   },
   {
    "id": "T13",
    "desc": "Transmodulador Ekselans CM 8TC-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 2266.8,
-   "pvp": 2386.11,
+   "precio": 2020.9,
+   "pvp": 2887.0,
    "tipo": "mat",
-   "url": "https://www.todotelecom.com/ek-transmoduladores/9542-cm-8-tc-ip-transmodulador-8x-dvb-t-t2-c-a-ip-hasta-64-streams-ek.html",
-   "proveedor": "Todotelecom",
-   "ref_proveedor": "CM 8TC-IP (cód. 082293, EAN 8436597791465)"
+   "url": "https://b2b.maximmiranda.com/shop/082293-cm-8tc-ip-transmodulador-2-in-4-tuners-por-entrada-o-1-in-8-tuners-loop-tt2c-salida-ip-67393",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "082293"
   },
   {
    "id": "T15",
@@ -5747,21 +5730,24 @@
    "precio": 1942.5,
    "pvp": 2775.0,
    "tipo": "mat",
-   "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-y-streamers-con-salida-ip-3158/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
+   "url": "https://b2b.maximmiranda.com/shop/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
    "proveedor": "Maxim Miranda B2B",
-   "ref_proveedor": "CM 8SH-IP (cód. 082262, EAN 8436548999919)"
+   "ref_proveedor": "082262"
   },
   {
    "id": "T18",
-   "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
+   "desc": "Carga F 75 ohm Tecatel",
    "ud": "ud",
    "cant": 12,
-   "precio": 0.36,
-   "pvp": 0.36,
+   "precio": 0.19,
+   "pvp": 0.19,
    "tipo": "mat",
-   "url": "https://antelsat.es/carga-terminal-f-75-ohm-163001-ekselans-4139.html",
-   "proveedor": "Antelsat",
-   "ref_proveedor": "CF 2150 (cód. 163001)"
+   "url": "https://www.tdtprofesional.com/en/load-f-75-ohm.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "CARF75 (Tecatel ref. 50891.00)",
+   "cambio": true,
+   "nombre_original": "Carga terminal F 75 ohm Ekselans CF 2150",
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
   },
   {
    "id": "T20A",
@@ -5777,27 +5763,33 @@
   },
   {
    "id": "T20B",
-   "desc": "Soporte de pared Ekselans SP 40F",
+   "desc": "Soporte de pared Ø40 FTE PG-40",
    "ud": "ud",
    "cant": 1,
-   "precio": 18.8,
-   "pvp": 18.8,
+   "precio": 12.6,
+   "pvp": 12.6,
    "tipo": "mat",
-   "url": "https://www.mercasat.es/soportes-antenas/18917-sp-40f-8436548995270.html",
-   "proveedor": "Mercasat",
-   "ref_proveedor": "SP-40F (cód. EK 025011)"
+   "url": "https://www.tdtprofesional.com/en/support-for-wall-or-mast-antenna-o-40-mm-80-and-100-cm.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "FTEPG40",
+   "cambio": true,
+   "nombre_original": "Soporte de pared Ekselans SP 40F",
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
   },
   {
    "id": "T20C",
-   "desc": "LNB quattro Ekselans DRO 44 G",
+   "desc": "LNB quattro Televés 747701",
    "ud": "ud",
    "cant": 1,
-   "precio": 22.27,
-   "pvp": 22.27,
+   "precio": 27.8,
+   "pvp": 27.8,
    "tipo": "mat",
-   "url": "https://www.elrafel.com/tienda/producto/dro44g/1/lnb-universal-quattro-tecnologia-dro-anti-lte-0-2db",
-   "proveedor": "El Rafel",
-   "ref_proveedor": "DRO 44G (cód. 022015)"
+   "url": "https://www.tdtprofesional.com/en/quattro-lnb-converter-televes-747701.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "TEL747701",
+   "cambio": true,
+   "nombre_original": "LNB quattro Ekselans DRO 44 G",
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
   },
   {
    "id": "T21",
@@ -5904,15 +5896,18 @@
   },
   {
    "id": "T23",
-   "desc": "Batería Power Sonic PS-12120 12 V 12 Ah",
+   "desc": "Batería AGM 12 V 12 Ah Upower",
    "ud": "ud",
    "cant": 2,
-   "precio": 49.4,
-   "pvp": 54.89,
+   "precio": 25.2,
+   "pvp": 25.2,
    "tipo": "mat",
-   "url": "https://www.digikey.es/en/products/detail/power-sonic-corporation/PS-12120-F2/13577487",
-   "proveedor": "DigiKey",
-   "ref_proveedor": "PS-12120 F2"
+   "url": "https://www.tdtprofesional.com/en/bateria-recargable-12v-12ah-para-respaldo-o-uso-directo-de-upower-batt-1212-u.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "BATT-1212-U",
+   "cambio": true,
+   "nombre_original": "Batería Power Sonic PS-12120 12 V 12 Ah",
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
   },
   {
    "id": "TIT-5",
@@ -5922,30 +5917,6 @@
    "precio": 0,
    "pvp": 0,
    "tipo": "titulo"
-  },
-  {
-   "id": "MQ01",
-   "desc": "Alquiler de fusionadora de fibra óptica",
-   "ud": "día",
-   "cant": 2.0,
-   "precio": 92.11,
-   "pvp": 92.11,
-   "tipo": "maq",
-   "url": "https://www.fiberinstrumentsales.com/fusion-splicer-rentals",
-   "proveedor": "Fiber Instrument Sales",
-   "ref_proveedor": "FSM-90S o equivalente"
-  },
-  {
-   "id": "MQ02",
-   "desc": "Alquiler de certificador de cableado Cat.6A y fibra (tipo Fluke Versiv)",
-   "ud": "día",
-   "cant": 4,
-   "precio": 170.41,
-   "pvp": 170.41,
-   "tipo": "maq",
-   "url": "https://www.fiberinstrumentsales.com/test-equipment-rentals",
-   "proveedor": "Fiber Instrument Sales",
-   "ref_proveedor": "Fluke DSX-8000"
   },
   {
    "id": "S03",
@@ -6079,7 +6050,7 @@
   },
   {
    "titulo": "Herramienta propia",
-   "texto": "La fusionadora y el certificador están incluidos como alquiler. El resto (crimpadoras, comprobadores, escaleras, taladros) se supone propio."
+   "texto": "No se incluye alquiler de fusionadora de fibra ni de certificador de cableado: se suponen propios, como el resto de herramienta (crimpadoras, comprobadores, escaleras, taladros). Si no los tienes, el alquiler ronda 90-100 €/día la fusionadora y 150-170 €/día el certificador, y el certificador debe tener la calibración en vigor para que el certificado valga."
   },
   {
    "titulo": "Coordinación con el otro edificio",

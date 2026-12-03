@@ -66,7 +66,7 @@ CAT = {
     'E18': ('Cable apantallado J-H(St)H 2x2x0,6 libre de halógenos', 'm', 1.2, 0.40, 'Saltoki'),
     'E19': ('Cable RZ1-K 0,6/1 kV 3x2,5 mm²', 'm', 2.4, 0.40, 'Saltoki'),
     'E20': ('Cable Cat.6A U/UTP LSZH 4 pares (Openetics 0850C o equivalente)', 'm', 1.6, 0.35, 'Saltoki'),
-    'E21': ('Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)', 'ud', 1.0, 0, 'Saltoki'),
+    'E21': ('Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)', 'ud', 1.0, 0, ''),
     'E22': ('Masilla intumescente para sellado cortafuegos de pasos de forjado (cartucho 310 ml)', 'ud', 22.0, 0.30, 'Saltoki'),
     'E23': ('Soporte de pared VESA para monitor de 32"', 'ud', 35.0, 0.15, ''),
     # --- Cableado estructurado Openetics ---
@@ -184,7 +184,8 @@ CAT = {
     # --- Semaforización ---
     'T24': ('Semáforo LED rojo/verde IP65 para aparcamiento', 'ud', 160.0, 0.15, ''),
     'T25': ('Cuadro de maniobra programable para semáforos de rampa', 'ud', 950.0, 0.15, ''),
-    'T26': ('Detector de lazo magnético con lazo inductivo', 'ud', 230.0, 0.15, ''),
+    'T26': ('Detector de lazo magnético', 'ud', 120.0, 0.0, ''),
+    'T26B': ('Espira inductiva precableada para detector de lazo', 'ud', 30.0, 0.0, ''),
     'SUB01': ('Corte de pavimento, colocación y sellado de lazo inductivo (subcontrata)', 'ud', 190.0, 0, ''),
     # --- Medios auxiliares, alquileres y servicios ---
     'MQ01': ('Alquiler de fusionadora de fibra óptica', 'día', 95.0, 0, ''),
@@ -262,6 +263,7 @@ def material(clave):
     # ficha, el artículo va sin enlace y con el motivo.
     url = p.get('url', '')
     proveedor = p.get('proveedor') or prov
+    proveedor = {'tdtprofesional.com': 'TDT Profesional', 'pccomponentes.com': 'PcComponentes'}.get(proveedor, proveedor)
     busqueda = False
     return {
         'desc': p.get('desc', desc),
@@ -340,11 +342,9 @@ def partidas_comunes(E):
         titulo_original='Toma PAR RJ45 FTP Cat.6A en Caja Mural IP66',
         motivo='Todo el cable medido es U/UTP, así que la pantalla de una base FTP no se puede conectar a tierra y no aporta nada. El único conector Cat.6A IP67 con precio público es apantallado (STP): funciona igual con cable UTP. No hay caja IP66 para RJ45 con precio público; se usa una caja estanca IP65/IK08, y la estanqueidad la da el conector IP67 con su tapa.' + E.get('motivo_ip66_extra', ''),
         long_desc='Toma con conector RJ45 Cat.6A industrial IP67 con tapa, en caja estanca de superficie IP65/IK08; instalada, conexionada, etiquetada, verificada y certificada.'))
-    a(P('02', E['o']['toma_hab'], '3d3tt16.02.07', 'ud', 'Toma RJ45 Cat.6A en mecanismo NEW UNICA (habitaciones)', E['toma_hab'],
-        [('E13A', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('E21', 0.2), ('MO01', 0.3)],
-        titulo_original='Toma PAR RJ45 UTP Cat.6A Mecanismo en Habitaciones (NEW ÚNICA)',
-        motivo='Schneider no vende con precio público una toma Cat.6A UTP para NEW UNICA: la toma Cat.6A de la serie es FTP. Funciona igual con el cable UTP de la medición.',
-        long_desc='Toma RJ45 Cat.6A en mecanismo empotrable NEW UNICA (conector incluido), con caja de empotrar, bastidor de zamak, marco y embellecedor libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.'))
+    a(P('02', E['o']['toma_hab'], '3d3tt16.02.07', 'ud', 'Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)', E['toma_hab'],
+        [('B04', 1), ('E13A', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('E21', 0.2), ('MO01', 0.3)],
+        long_desc='Toma con keystone RJ45 Cat.6A UTP en carátula keystone NEW UNICA, con caja de empotrar, bastidor y marco libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.'))
     a(P('02', E['o']['lat2'], '3d3tt16.02.08', 'ud', 'Latiguillo Cat.6A U/UTP LSZH 2 m (lado usuario, tomas interiores)', E['tomas_total'],
         [('B08', 1), ('MO01', 0.03)], cant=E['tomas_total'] - E['toma_ip66'],
         motivo=f"El texto de la constructora pide latiguillos «para tomas en exteriores, IP20-IP67» para las {E['tomas_total']} tomas del edificio, pero la referencia que da (Openetics 67202) es un latiguillo normal de interior y Openetics no fabrica latiguillos IP67. Se presupuesta el de interior para las {E['tomas_total'] - E['toma_ip66']} tomas interiores y uno IP67 para las {E['toma_ip66']} tomas IP66 de exterior (partida siguiente).",
@@ -380,10 +380,10 @@ def partidas_comunes(E):
         titulo_original='SAI II / II 3 kW - 10min 50 Hz (Salicru SLC 3000 TWIN RT2)',
         motivo='La descripción original dice a la vez «3 kW de potencia activa» y «factor de potencia en salida 0,9», que no casan (con FP 0,9 serían 2,7 kW). La ficha de Salicru da al RT2 3000 VA / 3000 W (FP 1): el «0,9» es un error del texto. Además el RT2 está descatalogado: se presupuesta su sustituto, el SLC-3000-TWIN RT3, con las mismas prestaciones.',
         long_desc='SAI on-line doble conversión VFI Salicru SLC-3000-TWIN RT3 (3000 VA / 3000 W, FP 1), rack 2U convertible a torre, entrada y salida monofásica 230 V, baterías AGM, Ethernet de serie y slot para tarjeta SNMP; instalado y funcionando.'))
-    a(P('03', E['o']['sai10'], '3d3tt16.03.08', 'ud', 'SAI Salicru SLC-10000-TWIN PRO2 (10 kVA)', 1,
-        [('D08', 1), ('E21', 5), ('MO01', 4), ('MO02', 4)],
-        long_desc='SAI on-line doble conversión Salicru SLC-10000-TWIN PRO2, 10 kVA, FP 1, monofásico, autonomía 9 min, by-pass automático y manual; instalado y funcionando.',
-        nota='La serie PRO2 de 10 kVA está descatalogada y quedan pocas unidades; si no hay stock, su sustituto es el SLC-10000-TWIN PRO3 (precio similar).'))
+    a(P('03', E['o']['sai10'], '3d3tt16.03.08', 'ud', 'SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)', 1,
+        [('D08', 1), ('E21', 5), ('MO01', 4), ('MO02', 4)], titulo_original='SAI SCL10000-TWIN PRO2 (Salicru SLC-10000-TWIN PRO2)',
+        motivo='La serie PRO2 de 4 a 10 kVA está descatalogada. Se presupuesta su sucesor, el SLC-10000-TWIN PRO3: 10 kVA / 10 kW, FP 1, con Ethernet de serie.',
+        long_desc='SAI on-line doble conversión Salicru SLC-10000-TWIN PRO3, 10 kVA / 10 kW, FP 1, monofásico, by-pass automático y manual, Ethernet de serie y slot para tarjeta SNMP; instalado y funcionando.'))
     a(P('03', E['o']['snmp'], '3d3tt16.03.09', 'ud', 'Tarjeta SNMP para SAI', E['snmp_orig'],
         [('D09', 1), ('MO01', 0.5)], cant=E['sai3'] + 1,
         motivo=E['motivo_snmp'],
@@ -421,13 +421,13 @@ def partidas_comunes(E):
         [('B04', 1), ('MO01', 0.12)], cant=E['con_cat6'], motivo=E['motivo_con_cat6'],
         long_desc='Suministro e instalación de conector RJ45 hembra Cat.6A (keystone) en el panel de parcheo; sin incluir cable. El conector del lado de la toma ya está incluido en cada toma.'))
     a(P('04', E['o']['con_lc'], '3d3tt16.04.07', 'ud', 'Conexión de fibra OM4 en panel (empalme por fusión)', E['con_lc_orig'],
-        [('B18', 1), ('MQ01', 0.025), ('MO01', 0.2)], cant=E['con_lc'], motivo=E['motivo_con_lc'],
-        long_desc='Empalme por fusión de pigtail LC en fibra multimodo OM4, con protector de empalme y organización en bandeja; probado.'))
+        [('B18', 1), ('MO01', 0.2)], cant=E['con_lc'], motivo=E['motivo_con_lc'],
+        long_desc='Empalme por fusión de pigtail LC en fibra multimodo OM4, con protector de empalme y organización en bandeja; probado. Con fusionadora propia del instalador.'))
     a(P('04', E['o']['con_sc'], '3d3tt16.04.08', 'ud', 'Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)', E['con_sc_orig'],
-        [('B18', 1), ('MQ01', 0.025), ('MO01', 0.2)], cant=E['con_sc'],
+        [('B18', 1), ('MO01', 0.2)], cant=E['con_sc'],
         titulo_original='CONEXIÓN FO SC',
         motivo='Pasa de SC a LC, igual que los paneles. ' + E['motivo_con_sc'],
-        long_desc='Empalme por fusión de pigtail LC en fibra monomodo OS2, con protector de empalme y organización en bandeja; probado.'))
+        long_desc='Empalme por fusión de pigtail LC en fibra monomodo OS2, con protector de empalme y organización en bandeja; probado. Con fusionadora propia del instalador.'))
     a(P('04', E['o']['pdu'], '3d3tt16.04.09', 'ud', 'PDU regleta 19" 8 schuko con interruptor', E['pdu'],
         [('B21', 1), ('MO01', 0.25)]))
     a(P('04', E['o']['fijacion'], '3d3tt16.04.10', 'ud', 'Conjunto de fijación para rack (tuerca, tornillo y arandela)', E['fijacion'],
@@ -679,11 +679,11 @@ def legal(nueva, cobre, fibras, orden_leg=None, orden_cert=None, cert_orig_txt=F
           motivo=('L5 no incluye la legalización ni la certificación, que X5 sí mide (2.3.5.2 y 2.3.5.3). La instalación hay que legalizarla y certificarla igual: se añaden.' if nueva else None),
           long_desc='Proyecto, visado colegial, presentación y seguimiento ante Industria y entidades colaboradoras, tasas, pruebas reglamentarias y documentación final de obra (planos as-built, protocolos, certificados y garantías).'),
         P('05', orden_cert, '3d3tt16.05.03' if orden_cert else None, 'ud', 'Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra', None if nueva else 1,
-          [('MQ02', dias), ('MO01', dias * 8), ('MO02', dias * 8)], cant=1, nueva=nueva,
+          [('MO01', dias * 8), ('MO02', dias * 8)], cant=1, nueva=nueva,
           titulo_original=('Certificación clase E según 2ª revisión ISO/IEC 11801' if cert_orig_txt else None),
           motivo=(f"La medición pide certificar en clase E (Cat.6, 250 MHz) y toda la red es Cat.6A: hay que certificar en clase EA (500 MHz). " if cert_orig_txt else '') +
-                 f"Se calculan {cobre} enlaces de cobre y {fibras} fibras: {dias} días de certificador con un técnico y un auxiliar.",
-          long_desc='Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con entrega de informes y del certificado de calibración del equipo.'),
+                 f"Se calculan {cobre} enlaces de cobre y {fibras} fibras: {dias} días de certificación con un técnico y un auxiliar, con certificador propio del instalador.",
+          long_desc='Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.'),
     ]
     return L
 

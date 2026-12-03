@@ -1,26 +1,26 @@
 {
  "E01": {
-  "pvp": 7.2,
-  "descuento": 0.05,
-  "url": "https://www.portalelectricidad.es/cable-desnudo-de-cobre-50mm.html",
-  "proveedor": "Portal Electricidad",
-  "ref": "CONDESN50",
+  "pvp": 6.31,
+  "descuento": 0.0,
+  "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/50mm/cable-cobre-desnudo-50-m-m-general-cable-ccu50.html",
+  "proveedor": "Luxtock",
+  "ref": "CCU50",
   "unidad_precio": "m",
-  "fuente": "Ficha comprobada el 03/12/2026: Portal Electricidad, 8.71 con IVA (m)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 7.64 con IVA (m)",
   "producto": "Cable cobre desnudo 50 mm² (CCU50)",
-  "desc": "Cable de cobre desnudo 50 mm²",
+  "desc": "Cable de cobre desnudo 50 mm² General Cable CCU50",
   "estimado": false
  },
  "E02": {
-  "pvp": 3.12,
-  "descuento": 0.05,
-  "url": "https://www.ilumitec.es/cable-unipolar-libre-halogenos-16-mm2-rz1k",
-  "proveedor": "Ilumitec",
-  "ref": "RZ1-K 1X16 mm2 (General Cable Exzhellent Class 1000V)",
+  "pvp": 2.68,
+  "descuento": 0.0,
+  "url": "https://www.luxtock.com/cable/cable-flexible-de-energia-y-control/unipolar/libre-halogeno/1x16mm/verde/cbllibre-halog-cpr-rz1-k-06-1kv-1x16-bob-general-cable-20302881.html",
+  "proveedor": "Luxtock",
+  "ref": "20302881",
   "unidad_precio": "m",
-  "fuente": "Ficha comprobada el 03/12/2026: Ilumitec, 3.78 con IVA (m)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 3.24 con IVA (m)",
   "producto": "Cable flexible RZ1-K 0,6/1 kV 1x16 mm² EXZHELLENT (equivalente libre de halógenos al RV-K 1x16)",
-  "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² libre de halógenos",
+  "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² General Cable",
   "estimado": false
  },
  "E03": {
@@ -115,14 +115,14 @@
  },
  "E10": {
   "pvp": 0.87,
-  "descuento": 0.05,
+  "descuento": 0.0,
   "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/6mm/cable-cobre-desnudo-6-m-m-general-cable-ccu6.html",
   "proveedor": "Luxtock",
-  "ref": "General Cable CCU6",
+  "ref": "CCU6",
   "unidad_precio": "m",
-  "fuente": "Ficha comprobada el 03/12/2026: Luxtock, 1,05 € con IVA por metro",
+  "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 1.05 con IVA (m)",
   "producto": "Cable cobre desnudo 6 mm² (CCU6)",
-  "desc": "Cable de cobre desnudo 6 mm² (tierra de bandeja)",
+  "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
   "estimado": false
  },
  "E11": {
@@ -138,18 +138,16 @@
   "estimado": false
  },
  "E12": {
-  "pvp": 0.15,
-  "descuento": 0.0,
-  "url": "https://www.ilumitec.es/caja-empotrar-universal-enlazable-1-elemento",
-  "proveedor": "Ilumitec",
-  "ref": "SOLERA 6625",
+  "pvp": 0.63,
+  "descuento": 0.45,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/046520/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Solera 6625 (cód. Elektra 0046520)",
   "unidad_precio": "ud",
-  "fuente": "Ficha comprobada el 03/12/2026: Ilumitec, 0.18 con IVA (ud)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 0.63 sin IVA (€/ud)",
   "producto": "Caja universal enlazable de empotrar para mecanismos, 1 elemento, 5 entradas Ø25, libre de halógenos",
-  "desc": "Caja de empotrar universal enlazable Solera 6625",
-  "estimado": false,
-  "nombre_original": "Caja universal Solera 625",
-  "motivo_cambio": "La 625 no se vende con precio público; la 6625 es la misma caja universal enlazable."
+  "desc": "Caja universal enlazable Solera 6625",
+  "estimado": false
  },
  "E13": {
   "pvp": 17.41,
@@ -172,66 +170,68 @@
   "producto": "Toma separadora TV+FM/SAT Televés 5226 + carátula R-TV/SAT NEW UNICA antracita + marco Studio 1 elemento antracita"
  },
  "E15": {
-  "pvp": 1.49,
-  "descuento": 0.4,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/686846/1",
-  "proveedor": "Grupo Elektra",
-  "ref": "Televés 214122 (Cód. Elektra 0686846)",
+  "pvp": 0.8883,
+  "descuento": 0.0,
+  "url": "https://www.tdtprofesional.com/en/coaxial-cable-t100plus-class-a-cu-cu-214122-bovine-250m-televes.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL214122C (Televés 214122)",
   "unidad_precio": "m (bobina de 250 m = 372,50 €)",
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 1.49 sin IVA (m (bobina 250 m))",
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 268.72 con IVA (bobina de 250 m)",
   "producto": "Cable coaxial T-100plus LSFH Dca, blanco (Cu 1,13 mm, clase A, 6,6 mm)",
-  "desc": "Cable coaxial Televés T-100plus LSFH 214122",
+  "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
   "estimado": false
  },
  "E16": {
-  "pvp": 1.02,
-  "descuento": 0.4,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/276962/1",
-  "proveedor": "Grupo Elektra",
-  "ref": "Televés 4104 (Cód. Elektra 0276962)",
+  "pvp": 1.03,
+  "descuento": 0.0,
+  "url": "https://www.tdtprofesional.com/en/compression-connector-rg6-t100-televes.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL4104",
   "unidad_precio": "ud",
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 1.02 sin IVA (ud)",
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 1.25 con IVA (ud)",
   "producto": "Conector F de compresión para cable T100",
-  "desc": "Conector F de compresión Televés 4104 para T100",
+  "desc": "Conector F de compresión Televés 4104",
   "estimado": false
  },
  "E18": {
-  "pvp": 0.743,
-  "descuento": 0.05,
-  "url": "https://www.cablecel.com/productos/cables-coaxiales-electricidad-seguridad-y-bus/cables-de-bus/cable-eib-2x2x08-lh-2/",
-  "proveedor": "Cablecel",
-  "ref": "CC-EIB2",
+  "pvp": 0.69,
+  "descuento": 0.0,
+  "url": "https://www.luxtock.com/cable/cables-especiales/cable-bus/cable-bus-knx-apantallado-2x2x08-cubierta-frlszh-verde-rollos-100-metros.html",
+  "proveedor": "Luxtock",
+  "ref": "LAZSA 9215",
   "unidad_precio": "m (pedido mínimo: rollo de 100 m ≈ 68,60 €)",
-  "fuente": "Ficha comprobada el 03/12/2026: Cablecel, 0.899 con IVA (m (rollo 100 m))",
+  "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 0.83 con IVA (m)",
   "producto": "Cable bus KNX apantallado 2x2x0,8 con cubierta FRLSZH verde, rollo de 100 m (equivalente a J-H(St)H 2x2x0,8)",
-  "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX)",
-  "estimado": false
+  "desc": "Cable bus KNX apantallado 2x2x0,8 FRLSZH LAZSA 9215 (rollo 100 m)",
+  "estimado": false,
+  "nombre_original": "Manguera apantallada J-H(St)H 2x2x0,6",
+  "motivo_cambio": "Cable bus apantallado 2x2x0,8 libre de halógenos, disponible en Luxtock junto con el resto de cables."
  },
  "E19": {
-  "pvp": 1.74,
-  "descuento": 0.05,
-  "url": "https://www.ilumitec.es/cable-unipolar-libre-halogenos-3x2-5-mm2-rz1k",
-  "proveedor": "Ilumitec",
+  "pvp": 1.48,
+  "descuento": 0.0,
+  "url": "https://www.luxtock.com/cable/cbllibre-halog-cpr-rz1-k-06-1kv-3g25-bob-general-cable-20302900.html",
+  "proveedor": "Luxtock",
   "ref": "20302900",
   "unidad_precio": "m",
-  "fuente": "Ficha comprobada el 03/12/2026: Ilumitec, 2.11 con IVA (m)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 1.79 con IVA (m)",
   "producto": "Cable manguera flexible RZ1-K 0,6/1 kV 3x2,5 mm² EXZHELLENT",
-  "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm²",
+  "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm² General Cable",
   "estimado": false
  },
  "E20": {
-  "pvp": 1.4244,
-  "descuento": 0.1,
-  "url": "https://www.lantec.es/cables-cat6a-utp/928-bobina-cable-cat6a-utp-lszh-color-azul-cpr-dca-500-mts-excel.html",
-  "proveedor": "Lantec",
-  "ref": "Excel 100-219",
+  "pvp": 0.7816,
+  "descuento": 0.0,
+  "url": "https://www.tdtprofesional.com/en/data-cable-u-utp-interior-violet-cat-6a-cpr-cca-lsfh-coil-500m-dk6000a-219312-from-televes.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL219312C (Televés 219312)",
   "unidad_precio": "m (bobina de 500 m = 695,00 €)",
-  "fuente": "Ficha comprobada el 03/12/2026: Lantec, 712.22 sin IVA (bobina 500 m). 712,22 € la bobina de 500 m",
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 472.87 con IVA (bobina de 500 m)",
   "producto": "Cable Cat.6A U/UTP rígido LSZH Cca s1a,d1,a1, blanco, bobina de 500 m",
-  "desc": "Cable Cat.6A U/UTP LSZH Excel 100-219 (bobina 500 m)",
+  "desc": "Cable Cat.6A U/UTP LSFH Cca Televés 219312 (bobina 500 m)",
   "estimado": false,
-  "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP Openetics 0850C",
-  "motivo_cambio": "El Openetics 0850C no se vende con precio público; el Excel 100-219 es Cat.6A U/UTP LSZH en bobina de 500 m."
+  "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP (Openetics 0850C)",
+  "motivo_cambio": "Es el único con clase Cca, la que exige la medición (los anteriores eran Dca), y está en TDT Profesional."
  },
  "B08": {
   "pvp": 3.74,
@@ -580,24 +580,28 @@
   "producto": "Kit de montaje en rack 19\" para switches compactos Cisco C1000/C1200/C1300"
  },
  "D05": {
-  "pvp": 785.03,
-  "descuento": 0.1,
-  "url": "https://www.pcbox.com/ccr2116-12g-4s--mikrotik-ccr2116-12g-4s--router-12xgbe-4xsfp-10gb/p",
-  "proveedor": "PCBox",
-  "ref": "CCR2116-12G-4S+",
+  "pvp": 809.09,
+  "descuento": 0.0,
+  "url": "https://www.pccomponentes.com/router-mikrotik-ccr2116-12g-4s-plus-gigabit-ethernet-10-100-1000mbps-4-sfp-plus-ddr4-2000mhz-blanco",
+  "proveedor": "PcComponentes",
+  "ref": "CCR2116-12G-4S+ (cód. 10883999)",
   "unidad_precio": "ud",
-  "fuente": "PCBox 03/12/2026: 949,89 € (tienda de consumo, IVA incl.) / 1,21; en stock, entrega 24 h. PcComponentes: 979,00 € IVA incl. (809,09 € sin IVA), otros vendedores desde 971,22 € (https://www.pccomponentes.com/router-mikrotik-ccr2116-12g-4s-plus-gigabit-ethernet-10-100-1000mbps-4-sfp-plus-ddr4-2000mhz-blanco).",
-  "producto": "Router MikroTik Cloud Core Router 2116 (12x GbE, 4x SFP+ 10G)"
+  "fuente": "Ficha comprobada el 03/12/2026 en PcComponentes: 979.0 con IVA (ud)",
+  "producto": "Router MikroTik Cloud Core Router 2116 (12x GbE, 4x SFP+ 10G)",
+  "desc": "Router MikroTik CCR2116-12G-4S+",
+  "estimado": false
  },
  "D06": {
-  "pvp": 48.5,
-  "descuento": 0.1,
-  "url": "https://www.pcbox.com/s-85dlc03d-mikrotik-s-85dlc03d-modulo-sfp--multi-modo-300m/p",
-  "proveedor": "PCBox",
-  "ref": "S+85DLC03D",
+  "pvp": 51.64,
+  "descuento": 0.0,
+  "url": "https://www.pccomponentes.com/mikrotik-s-85dlc03d-red-modulo-transceptor-fibra-optica-10000-mbit-s-sfp-850-nm",
+  "proveedor": "PcComponentes",
+  "ref": "S+85DLC03D (cód. 10854068)",
   "unidad_precio": "ud",
-  "fuente": "PCBox 03/12/2026: 58,69 € (IVA incl.) / 1,21; en stock, entrega 24 h.",
-  "producto": "Módulo SFP+ MikroTik 10G multimodo 850 nm 300 m LC dúplex"
+  "fuente": "Ficha comprobada el 03/12/2026 en PcComponentes: 62.48 con IVA (ud)",
+  "producto": "Módulo SFP+ MikroTik 10G multimodo 850 nm 300 m LC dúplex",
+  "desc": "Módulo MikroTik S+85DLC03D (10G SR multimodo)",
+  "estimado": false
  },
  "D07": {
   "pvp": 1076.55,
@@ -610,14 +614,18 @@
   "producto": "SAI Salicru SLC-3000-TWIN RT3 (sustituto actual del SLC-3000-TWIN RT2), on-line doble conversión, rack 2U/torre"
  },
  "D08": {
-  "pvp": 2206.22,
-  "descuento": 0.15,
-  "url": "https://www.probyte.com/en/salicru-slc-10000-twin-pro2-en-78697",
-  "proveedor": "Probyte",
-  "ref": "SLC-10000-TWIN PRO2 (699CB000005)",
+  "pvp": 2172.73,
+  "descuento": 0.0,
+  "url": "https://www.pccomponentes.com/salicru-slc-10000-twin-pro3-sai-doble-conversion-10000va-10000w",
+  "proveedor": "PcComponentes",
+  "ref": "6B5AB000005 (cód. 10740459)",
   "unidad_precio": "ud",
-  "fuente": "Probyte 03/12/2026: 2.206,22 € sin IVA (2.669,52 € con 21 % IVA); 2 unidades en stock (\"pocas unidades\"). Sustituto actual: SLC-10000-TWIN PRO3 (6B5AB000005) en PcComponentes a 2.593,90 € IVA incl. = 2.143,72 € sin IVA (https://www.pccomponentes.com/salicru-slc-10000-twin-pro3-sai-doble-conversion-10000va-10000w).",
-  "producto": "SAI Salicru SLC-10000-TWIN PRO2 10 kVA monofásico, on-line doble conversión, torre"
+  "fuente": "Ficha comprobada el 03/12/2026 en PcComponentes: 2629.0 con IVA (ud)",
+  "producto": "SAI Salicru SLC-10000-TWIN PRO2 10 kVA monofásico, on-line doble conversión, torre",
+  "desc": "SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)",
+  "estimado": false,
+  "nombre_original": "SAI Salicru SLC-10000-TWIN PRO2",
+  "motivo_cambio": "La serie PRO2 está descatalogada; el PRO3 es su sucesor y está en PcComponentes."
  },
  "D09": {
   "pvp": 258.67,
@@ -722,38 +730,38 @@
  "B01": {
   "pvp": 5.53,
   "descuento": 0.3,
-  "url": "https://www.legrand.es/es/productos/cable-fibra-optica-monomodo-os2-exteriora-rmado-lszh-24-fibras-holgada-032525",
-  "proveedor": "legrand.es",
-  "ref": "Legrand 032525",
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653496/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Legrand 032525 (cód. Elektra 0653496)",
   "desc": "Cable de fibra OS2 24 fibras monomodo armado Legrand 032525",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: legrand.es (web del fabricante con precio recomendado público), 5.53 sin IVA (m). Precio de tarifa de Legrand. Su ficha indica cubierta no libre de halógenos: hay que pedir al distribuidor la versión LSZH",
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 5.53 sin IVA (€/m)",
   "nombre_original": "Manguera 24 fibras monomodo armado OS2 (Openetics 05245)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público. Ojo: pedir la versión LSZH."
  },
  "B02": {
-  "pvp": 3.72,
-  "descuento": 0.05,
-  "url": "https://www.lantec.es/fibra-optica-monomodo/776-1040-cable-fibra-optica-exterior-monomodo-armadura-metalica-cst-cubierta-lszh-color-azul.html",
-  "proveedor": "Lantec",
-  "ref": "Excel 205-306 (Lantec EXC205-306)",
-  "desc": "Cable de fibra OS2 8 fibras monomodo armado Excel 205-306",
+  "pvp": 0.813,
+  "descuento": 0.0,
+  "url": "https://www.tdtprofesional.com/en/cable-12-f-o-singlemode-with-metal-armor-cut-500m.html",
+  "proveedor": "TDT Profesional",
+  "ref": "BIT12FOSMEXT",
+  "desc": "Cable de fibra 12 fibras monomodo armado Bitel (corte)",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Lantec (lantec.es, Barcelona), 3.72 sin IVA (m)",
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 491.87 con IVA (corte de 500 m)",
   "nombre_original": "Manguera 8 fibras monomodo armado OS2 (Openetics 05212 / 05242)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional, con 12 fibras en lugar de 8."
  },
  "B03": {
-  "pvp": 3.95,
-  "descuento": 0.05,
-  "url": "https://www.lantec.es/fibra-optica-multimodo/775-1023-cable-fibra-optica-intext-multimodo-armadura-dielectrica-cubierta-lszh-color-negro.html",
-  "proveedor": "Lantec",
-  "ref": "Excel 204-008 (Lantec EXC204-008)",
-  "desc": "Cable de fibra OM4 8 fibras armado dieléctrico Excel 204-008",
+  "pvp": 10.27,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653507/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Legrand 032547 (cód. Elektra 0653507)",
+  "desc": "Cable de fibra OM4 8 fibras exterior armado LSZH Legrand 032547",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Lantec (lantec.es, Barcelona), 3.95 sin IVA (m)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 10.27 sin IVA (€/m)",
   "nombre_original": "Cable 8 f.o. OM4 interior (Openetics 05152 / 05222)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra (más caro que el de Lantec)."
  },
  "B04": {
   "pvp": 5.86,
@@ -816,16 +824,16 @@
   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
  },
  "B12": {
-  "pvp": 3.4442,
+  "pvp": 1.38,
   "descuento": 0.0,
-  "url": "https://www.lantec.es/fibra-optica-multimodo/532-230-pigtail-de-fibra-optica-multimodo.html",
-  "proveedor": "Lantec",
-  "ref": "Excel 200-647-12 (Lantec EXC200-647-12)",
-  "desc": "Pigtail OM4 LC 1 m Excel 200-647-12 (pack de 12)",
+  "url": "https://www.orbitadigital.com/es/accesorios-cctv/85642-safire-sf-lc-upc-om4-0015m-d09-a-pigtail-de-fibra-optica-simplex-fibra-multimodo-om4.html",
+  "proveedor": "Orbita Digital",
+  "ref": "SF-LC-UPC-OM4-0015M-D09-A",
+  "desc": "Pigtail OM4 LC/UPC 1,5 m Safire",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Lantec (lantec.es, Barcelona), 41.33 sin IVA (envase 12). 41,33 € el pack de 12",
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 1.68 con IVA (ud)",
   "nombre_original": "Pigtail OM4 LC/UPC 1 m (Openetics 50575)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital (1,5 m en lugar de 1 m)."
  },
  "B13": {
   "pvp": 0.4,
@@ -852,16 +860,16 @@
   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
  },
  "B15": {
-  "pvp": 51.69,
+  "pvp": 42.8,
   "descuento": 0.0,
-  "url": "https://www.lantec.es/cajas-de-empalme-y-distribucion-fibra-optica-19/578-caja-empalme-fo-rack-19-1ua-vacia-para-24-adaptadores-sc-s-simplex-lc-s-duplex-excel.html",
-  "proveedor": "Lantec",
-  "ref": "Excel 200-952-HB",
-  "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
+  "url": "https://www.tdtprofesional.com/es/bandeja-para-instalacion-rack-19-1u-hasta-24-sc.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL533152",
+  "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Televés 533152",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Lantec (lantec.es, Barcelona), 51.69 sin IVA (ud)",
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 51.79 con IVA (ud)",
   "nombre_original": "Panel fibra óptica 19\" 1U (Openetics 50402)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex."
  },
  "B19": {
   "pvp": 788.64,
@@ -888,16 +896,16 @@
   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
  },
  "B23": {
-  "pvp": 25.79,
-  "descuento": 0.0,
-  "url": "https://solbi-mural.com/es/velcro-dual-lock/667-velcro-one-wrap-doble-macho-hembra-hookloop-vel-ow64114-negro-rollo-de-25m-x-13mm-0051111922927.html",
-  "proveedor": "solbi-mural.com",
-  "ref": "VEL-OW64114 (SKU tienda VEHM16613-NG-OW, EAN 0051111922927)",
-  "desc": "Cinta VELCRO One-Wrap negra 25 m",
+  "pvp": 20.3125,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/705360/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Televés 200101 (cód. Elektra 0705360)",
+  "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: solbi-mural.com (San Ginés, Murcia), 31.2 con IVA (rollo 25 m)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 13.0 sin IVA (€/bolsa de 2 rollos de 8 m)",
   "nombre_original": "Sistema de autocierre 13 mm rollo 25 m (Openetics 8400)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra."
  },
  "B24": {
   "pvp": 33.88,
@@ -924,16 +932,16 @@
   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
  },
  "B26": {
-  "pvp": 15.75,
-  "descuento": 0.0,
-  "url": "https://industry-electronics.com/digitus/dn-19-bgl-bay-connection-set-unique-dynamic-basic-lieske_1251915.htm",
-  "proveedor": "industry-electronics.com",
-  "ref": "Digitus DN-19 BGL-1 (EAN 4016032332688; ref. Lieske 1251915)",
-  "desc": "Kit de unión de racks Digitus DN-19 BGL-1",
+  "pvp": 15.402,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/726597/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Gaestopas GCR4 (cód. Elektra 0726597)",
+  "desc": "Kit de unión de racks Gaestopas GCR4",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: industry-electronics.com (Lieske-Elektronik e.K., Alemania), 15.75 sin IVA (ud)",
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 1540.2 sin IVA (€/ud (convertido de €/C = 100 uds))",
   "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
-  "motivo_cambio": "La referencia 2560 no existe; es el único kit de unión con precio público encontrado (pensado para racks Digitus: confirmar que encaja)."
+  "motivo_cambio": "La referencia 2560 no existe. Kit de Grupo Elektra pensado para racks Gaestopas: confirmar que encaja."
  },
  "E17": {
   "pvp": 1.9267,
@@ -1006,83 +1014,83 @@
  },
  "T08": {
   "pvp": 43.9,
-  "descuento": 0.05,
-  "url": "https://www.mercasat.es/amplificadores-de-satelite/1002132-fa-2600p.html",
-  "proveedor": "Mercasat",
-  "ref": "FA-2600P (cód. EK 071010)",
+  "descuento": 0.3,
+  "url": "https://b2b.maximmiranda.com/shop/071010-fa-2600p-fuente-de-alim-12-vdc-2600-ma-67080",
+  "proveedor": "Maxim Miranda B2B",
+  "ref": "071010",
   "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Mercasat (España), 53.12 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 43.9 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T10": {
   "pvp": 154.0,
-  "descuento": 0.05,
-  "url": "https://www.mercasat.es/transmoduladores-de-satelite/1002949-chasis-para-rack-19-6-unidades-8436548991845.html",
-  "proveedor": "Mercasat",
-  "ref": "CHR-TR (cód. EK 080006)",
+  "descuento": 0.3,
+  "url": "https://b2b.maximmiranda.com/shop/080006-chr-tr-chasis-para-rack-6-unidades-67375",
+  "proveedor": "Maxim Miranda B2B",
+  "ref": "080006",
   "desc": "Chasis rack Ekselans CHR TR",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Mercasat (España), 186.34 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 154.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T11": {
-  "pvp": 441.3,
-  "descuento": 0.05,
-  "url": "https://www.todotelecom.com/ek-transmoduladores/9544-fa-524-key-fuente-de-alimentacion-5v-20a-con-control-remoto-para-cabeceras-profoesionales-ek-ek.html",
-  "proveedor": "Todotelecom",
-  "ref": "FA 524 KEY (cód. 082045)",
+  "pvp": 534.0,
+  "descuento": 0.3,
+  "url": "https://b2b.maximmiranda.com/shop/082045-fa-524-key-fuente-alim-modular-5v24a-cm-key-67400",
+  "proveedor": "Maxim Miranda B2B",
+  "ref": "082045",
   "desc": "Fuente modular Ekselans FA 524 KEY",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Todotelecom (España), 533.97 con IVA (ud). Precio de campaña hasta el 06/12/2026: puede subir"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 534.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T12": {
   "pvp": 2553.0,
   "descuento": 0.3,
-  "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-compactas-transmoduladores-dvb-t-dvb-c-3156/082255-cm-8sh-tc-transmodulador-8-tuners-s2-4xcofdmqam-flex-67368",
+  "url": "https://b2b.maximmiranda.com/shop/082255-cm-8sh-tc-transmodulador-8-tuners-s2-4xcofdmqam-flex-67368",
   "proveedor": "Maxim Miranda B2B",
-  "ref": "CM 8SH-TC (cód. 082255, EAN 8436548999841)",
+  "ref": "082255",
   "desc": "Transmodulador Ekselans CM 8SH-TC",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Maxim Miranda B2B (distribuidor oficial EK, España), 2553.0 sin IVA (ud). Precio de tarifa sin IVA (PVP); a profesionales se aplica descuento"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2553.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T13": {
-  "pvp": 2386.11,
-  "descuento": 0.05,
-  "url": "https://www.todotelecom.com/ek-transmoduladores/9542-cm-8-tc-ip-transmodulador-8x-dvb-t-t2-c-a-ip-hasta-64-streams-ek.html",
-  "proveedor": "Todotelecom",
-  "ref": "CM 8TC-IP (cód. 082293, EAN 8436597791465)",
+  "pvp": 2887.0,
+  "descuento": 0.3,
+  "url": "https://b2b.maximmiranda.com/shop/082293-cm-8tc-ip-transmodulador-2-in-4-tuners-por-entrada-o-1-in-8-tuners-loop-tt2c-salida-ip-67393",
+  "proveedor": "Maxim Miranda B2B",
+  "ref": "082293",
   "desc": "Transmodulador Ekselans CM 8TC-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Todotelecom (España), 2887.19 con IVA (ud). Precio de campaña hasta el 06/12/2026: puede subir"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2887.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T14": {
   "pvp": 2281.0,
   "descuento": 0.3,
-  "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-y-streamers-con-salida-ip-3158/082261-cm-4t-ci-ip-transmodulador-4-tuners-tt2c-salida-ip-2ci-67392",
+  "url": "https://b2b.maximmiranda.com/shop/082261-cm-4t-ci-ip-transmodulador-4-tuners-tt2c-salida-ip-2ci-67392",
   "proveedor": "Maxim Miranda B2B",
-  "ref": "CM 4T-CI-IP (cód. 082261, EAN 8436548999902)",
+  "ref": "082261",
   "desc": "Transmodulador Ekselans CM 4T CI-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Maxim Miranda B2B (distribuidor oficial EK, España), 2281.0 sin IVA (ud). Precio de tarifa sin IVA (PVP); a profesionales se aplica descuento"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2281.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T15": {
   "pvp": 2775.0,
   "descuento": 0.3,
-  "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-y-streamers-con-salida-ip-3158/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
+  "url": "https://b2b.maximmiranda.com/shop/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
   "proveedor": "Maxim Miranda B2B",
-  "ref": "CM 8SH-IP (cód. 082262, EAN 8436548999919)",
+  "ref": "082262",
   "desc": "Transmodulador Ekselans CM 8SH-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Maxim Miranda B2B (distribuidor oficial EK, España), 2775.0 sin IVA (ud). Precio de tarifa sin IVA (PVP); a profesionales se aplica descuento"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2775.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T16": {
-  "pvp": 2293.54,
-  "descuento": 0.05,
-  "url": "https://www.todotelecom.com/ek-transmoduladores/9543-cm-8s-2ci-ip-transmodulador-8x-dvb-s-s2s2x-a-ip-hasta-64-streams-2x-ci-ek.html",
-  "proveedor": "Todotelecom",
-  "ref": "CM 8S-2CI-IP (cód. 082295, EAN 8436597791793)",
+  "pvp": 2775.0,
+  "descuento": 0.3,
+  "url": "https://b2b.maximmiranda.com/shop/082295-cm-8s-2ci-ip-transmodulador-8-tuners-s2-salida-ip-2ci-64-streams-67389",
+  "proveedor": "Maxim Miranda B2B",
+  "ref": "082295",
   "desc": "Transmodulador Ekselans CM 8S 2CI-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Todotelecom (España), 2775.18 con IVA (ud). Precio de campaña hasta el 06/12/2026: puede subir"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2775.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
  },
  "T17": {
   "pvp": 0.47,
@@ -1093,24 +1101,28 @@
   "fuente": "Precio web sin IVA consultado el 03/12/2026"
  },
  "T18": {
-  "pvp": 0.36,
+  "pvp": 0.19,
   "descuento": 0.0,
-  "url": "https://antelsat.es/carga-terminal-f-75-ohm-163001-ekselans-4139.html",
-  "proveedor": "Antelsat",
-  "ref": "CF 2150 (cód. 163001)",
-  "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
+  "url": "https://www.tdtprofesional.com/en/load-f-75-ohm.html",
+  "proveedor": "TDT Profesional",
+  "ref": "CARF75 (Tecatel ref. 50891.00)",
+  "desc": "Carga F 75 ohm Tecatel",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Antelsat (España), 0.44 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 0.23 con IVA (ud)",
+  "nombre_original": "Carga terminal F 75 ohm Ekselans CF 2150",
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
  },
  "T19": {
-  "pvp": 4.01,
+  "pvp": 4.21,
   "descuento": 0.0,
-  "url": "https://www.elrafel.com/tienda/producto/rf12/1/repartido-clase-a-de-2-salidas",
-  "proveedor": "El Rafel",
-  "ref": "RF 12 (cód. 141001)",
-  "desc": "Repartidor 2 salidas Ekselans RF 12",
+  "url": "https://www.tdtprofesional.com/en/inside-splitter-with-f-connector-2-outputs.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL519502",
+  "desc": "Repartidor 2 salidas Televés 519502",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: El Rafel (España), 4.85 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 5.09 con IVA (ud)",
+  "nombre_original": "Repartidor 2 salidas Ekselans RF 12",
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
  },
  "T20A": {
   "pvp": 81.9,
@@ -1121,24 +1133,28 @@
   "fuente": "Precio web sin IVA consultado el 03/12/2026"
  },
  "T20B": {
-  "pvp": 18.8,
+  "pvp": 12.6,
   "descuento": 0.0,
-  "url": "https://www.mercasat.es/soportes-antenas/18917-sp-40f-8436548995270.html",
-  "proveedor": "Mercasat",
-  "ref": "SP-40F (cód. EK 025011)",
-  "desc": "Soporte de pared Ekselans SP 40F",
+  "url": "https://www.tdtprofesional.com/en/support-for-wall-or-mast-antenna-o-40-mm-80-and-100-cm.html",
+  "proveedor": "TDT Profesional",
+  "ref": "FTEPG40",
+  "desc": "Soporte de pared Ø40 FTE PG-40",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Mercasat (España), 22.75 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 15.25 con IVA (ud)",
+  "nombre_original": "Soporte de pared Ekselans SP 40F",
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
  },
  "T20C": {
-  "pvp": 22.27,
+  "pvp": 27.8,
   "descuento": 0.0,
-  "url": "https://www.elrafel.com/tienda/producto/dro44g/1/lnb-universal-quattro-tecnologia-dro-anti-lte-0-2db",
-  "proveedor": "El Rafel",
-  "ref": "DRO 44G (cód. 022015)",
-  "desc": "LNB quattro Ekselans DRO 44 G",
+  "url": "https://www.tdtprofesional.com/en/quattro-lnb-converter-televes-747701.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL747701",
+  "desc": "LNB quattro Televés 747701",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: El Rafel (España), 26.95 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 33.64 con IVA (ud)",
+  "nombre_original": "LNB quattro Ekselans DRO 44 G",
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
  },
  "T21": {
   "pvp": 7.13,
@@ -1150,39 +1166,52 @@
   "fuente": "Precio web sin IVA consultado el 03/12/2026"
  },
  "T23": {
-  "pvp": 54.89,
-  "descuento": 0.1,
-  "url": "https://www.digikey.es/en/products/detail/power-sonic-corporation/PS-12120-F2/13577487",
-  "proveedor": "DigiKey",
-  "ref": "PS-12120 F2",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "pvp": 25.2,
+  "descuento": 0.0,
+  "url": "https://www.tdtprofesional.com/en/bateria-recargable-12v-12ah-para-respaldo-o-uso-directo-de-upower-batt-1212-u.html",
+  "proveedor": "TDT Profesional",
+  "ref": "BATT-1212-U",
+  "desc": "Batería AGM 12 V 12 Ah Upower",
+  "estimado": false,
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 30.49 con IVA (ud)",
+  "nombre_original": "Batería Power Sonic PS-12120 12 V 12 Ah",
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
  },
  "T24": {
-  "pvp": 133.0,
-  "descuento": 0.1,
-  "url": "https://www.webdosb.com/luces-y-semaforos/7913-semaforo-led-vds-rojo-verde-a-230v.html",
-  "proveedor": "Webdosb",
-  "ref": "VDS C0000710.2",
-  "desc": "Semáforo LED rojo/verde VDS 230 V (lente 120 mm)",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "pvp": 177.02,
+  "descuento": 0.0,
+  "url": "https://www.orbitadigital.com/es/cctv-ip/camaras-ip/parking/53929-aprimatic-apri-acc-sem-rv-230v-aprimatic.html",
+  "proveedor": "Orbita Digital",
+  "ref": "APRI-ACC-SEM-RV-230V",
+  "desc": "Semáforo LED rojo/verde 230 V Aprimatic",
+  "estimado": false,
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 214.2 con IVA (ud)",
+  "nombre_original": "Semáforo LED rojo/verde IP65 (medición X5 2.9.6.1)",
+  "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital."
  },
  "T25": {
-  "pvp": 108.0,
-  "descuento": 0.15,
-  "url": "https://tecnoparking.com/tienda/accesorios-de-seguridad/595-modulo-de-gestion-de-semaforos-clemsa-tsm-2-u-para-el-control-de-paso-de-vehiculos.html",
-  "proveedor": "Tecnoparking",
-  "ref": "Clemsa TSM 2 U",
-  "desc": "Módulo de gestión de semáforos Clemsa TSM 2 U (paso alternativo)",
-  "fuente": "Precio de resultados de búsqueda (la ficha devolvió error): confirmar"
+  "pvp": 173.9,
+  "descuento": 0.0,
+  "url": "https://www.orbitadigital.com/es/cctv-ip/camaras-ip/parking/78395-aprimatic-apri-acc-sem-placa-aprimatic.html",
+  "proveedor": "Orbita Digital",
+  "ref": "APRI-ACC-SEM-PLACA",
+  "desc": "Cuadro de control Aprimatic para 2 semáforos",
+  "estimado": false,
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 210.42 con IVA (ud)",
+  "nombre_original": "Cuadro de maniobra y control de semáforos (medición X5 2.9.6.1)",
+  "motivo_cambio": "Para reducir proveedores: cuadro de Orbita Digital; gobierna 2 semáforos, así que se ponen 2 para los 4 semáforos."
  },
  "T26": {
-  "pvp": 145.69,
-  "descuento": 0.1,
-  "url": "https://puertasymandos.com/detector-magnetico-detec-1-dp/",
-  "proveedor": "Puertas y Mandos + Tecnoparking",
-  "ref": "JCM DETEC 1/DP + espira",
-  "desc": "Detector de lazo magnético JCM DETEC 1/DP con espira inductiva",
-  "fuente": "Detector 115,69 € (Puertas y Mandos) + espira 30 € (Tecnoparking, confirmar)"
+  "pvp": 115.04,
+  "descuento": 0.0,
+  "url": "https://www.orbitadigital.com/es/control-de-accesos/barreras/83532-jcm-dms-jcm.html",
+  "proveedor": "Orbita Digital",
+  "ref": "DMS",
+  "desc": "Detector magnético de espira JCM DMS",
+  "estimado": false,
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 139.19 con IVA (ud)",
+  "nombre_original": "Detector de lazo magnético (medición X5 2.9.6.1)",
+  "motivo_cambio": "Para reducir proveedores: detector JCM disponible en Orbita Digital; la espira va aparte."
  },
  "MO01": {
   "pvp": 25.52,
@@ -1292,34 +1321,34 @@
   "fuente": "Sin precio público: estimación de mercado"
  },
  "E03A": {
-  "pvp": 8.1,
-  "descuento": 0.05,
-  "url": "https://www.portalelectricidad.es/pica-toma-de-tierra-2-mts.html",
-  "proveedor": "Portal Electricidad",
-  "ref": "KLK2014 (fabricante: EC-1514 SERIE 100)",
-  "desc": "Pica de toma de tierra de cobre 2 m",
+  "pvp": 29.21,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/119872/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Sofamel T101420 (cód. Elektra 0119872)",
+  "desc": "Pica de tierra Sofamel T101420 Ø14 2 m",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Portal Electricidad, 9.8 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 29.21 sin IVA (€/ud)"
  },
  "E03G": {
-  "pvp": 1.17,
-  "descuento": 0.05,
-  "url": "https://www.portalelectricidad.es/grapa-para-pica-de-toma-de-tierra-.html",
-  "proveedor": "Portal Electricidad",
-  "ref": "KLKKU1616 (modelo GM-63-P)",
-  "desc": "Grapa para pica de toma de tierra",
+  "pvp": 3.12,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/003951/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "KLK KU-1616 GALV (cód. Elektra 0003951)",
+  "desc": "Grapa para pica KLK KU-1616",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Portal Electricidad, 1.42 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 3.12 sin IVA (€/ud)"
  },
  "E03B": {
-  "pvp": 17.1,
-  "descuento": 0.05,
-  "url": "https://www.mercantilelectrico.com/caja-puente-prueba-tierra-153x110x63-famatel-3092.html",
-  "proveedor": "Mercantil Eléctrico",
-  "ref": "3092",
-  "desc": "Caja de puente de prueba de tierra Famatel 3092",
+  "pvp": 35.57,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/118325/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Famatel 3092 (cód. Elektra 0118325)",
+  "desc": "Caja de puente de seccionamiento Famatel 3092",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Mercantil Eléctrico, 17.1 sin IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 35.57 sin IVA (€/ud)"
  },
  "E09B": {
   "pvp": 6.2,
@@ -1332,16 +1361,14 @@
   "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 6.2 sin IVA (ud (varilla de 1 m))"
  },
  "E13A": {
-  "pvp": 10.4,
-  "descuento": 0.05,
-  "url": "https://www.habitamat.com/prises-rj45/5723-prise-rj45-unica-cat-6a-ftp-1-module-anthracite.html",
-  "proveedor": "Habitamat",
-  "ref": "Schneider NU344854",
-  "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA 1 módulo antracita",
+  "pvp": 11.38,
+  "descuento": 0.45,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648368/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Schneider NU946054 + keystone Cat.6A (cód. Elektra 0648368)",
+  "desc": "Carátula RJ45 1 módulo keystone NEW UNICA antracita Schneider NU946054",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Habitamat (Francia, UE), 12.48 con IVA (ud)",
-  "nombre_original": "Base RJ45 UTP Cat.6A 45x45 para mecanismo NEW UNICA",
-  "motivo_cambio": "Schneider no tiene con precio público una toma Cat.6A UTP para NEW UNICA; la Cat.6A que vende es FTP, que funciona igual con cable UTP."
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 11.38 sin IVA (€/ud)"
  },
  "E13B": {
   "pvp": 1.71,
@@ -1364,14 +1391,14 @@
   "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 5.7 sin IVA (ud)"
  },
  "E14A": {
-  "pvp": 8.5,
-  "descuento": 0.4,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/102965/1",
-  "proveedor": "Grupo Elektra",
-  "ref": "Televés 5226 (Cód. Elektra 0102965)",
+  "pvp": 4.76,
+  "descuento": 0.0,
+  "url": "https://www.tdtprofesional.com/en/take-tv-fm-sat-final-1-5-db.html",
+  "proveedor": "TDT Profesional",
+  "ref": "TEL5226 (Televés 5226)",
   "desc": "Toma separadora TV+FM/SAT Televés 5226",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 8.5 sin IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 5.76 con IVA (ud)"
  },
  "E14B": {
   "pvp": 5.96,
@@ -1396,14 +1423,14 @@
   "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado."
  },
  "E23": {
-  "pvp": 23.0,
-  "descuento": 0.4,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/637985/1",
-  "proveedor": "Grupo Elektra",
-  "ref": "Fonestar STV-639N (Cód. Elektra 0637985)",
-  "desc": "Soporte de pared VESA para monitor de 32\"",
+  "pvp": 5.45,
+  "descuento": 0.0,
+  "url": "https://www.pccomponentes.com/tooq-soporte-de-pared-para-monitor-tv-32-70-vesa-400x400-max-45kg",
+  "proveedor": "PcComponentes",
+  "ref": "LP1070F-B (cód. 10491063)",
+  "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 23.0 sin IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en PcComponentes: 6.59 con IVA (ud)"
  },
  "B05A": {
   "pvp": 0.59,
@@ -1452,14 +1479,14 @@
   "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 2,18 € sin IVA"
  },
  "T04A": {
-  "pvp": 28.34,
-  "descuento": 0.05,
-  "url": "https://madridramossierra.es/material-de-instalacion/antenas-y-accesorios/mastil-45x3000x2mm",
-  "proveedor": "Madrid Ramos Sierra",
-  "ref": "Televés 3010",
+  "pvp": 43.8,
+  "descuento": 0.0,
+  "url": "https://www.orbitadigital.com/es/satelite-terrestre/antenas/antenas-soportes/5722-mastil-rpr-3m-o45mm-espesor-2mm-televes.html",
+  "proveedor": "Orbita Digital",
+  "ref": "televes-3010",
   "desc": "Mástil Televés 3010 de 3 m Ø45",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Madrid Ramos Sierra (España), 34.29 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 53.0 con IVA (ud)"
  },
  "T04B": {
   "pvp": 35.27,
@@ -1510,5 +1537,15 @@
   "desc": "Licencia Windows Server 2022 Standard 16 núcleos",
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: PcComponentes (España); vendido y enviado por PcLicencias, 849.99 con IVA (ud)"
+ },
+ "T26B": {
+  "pvp": 29.66,
+  "descuento": 0,
+  "url": "https://www.orbitadigital.com/es/control-de-accesos/barreras/83533-jcm-dms-w10-jcm.html",
+  "proveedor": "Orbita Digital",
+  "ref": "JCM DMS-W10",
+  "desc": "Espira JCM DMS-W10 precableada de hasta 10 m",
+  "estimado": false,
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 35,89 € con IVA"
  }
 }
