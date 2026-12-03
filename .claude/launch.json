@@ -4,14 +4,32 @@
     {
       "name": "pr3cise-static",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "4173"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4173"
+      ],
       "port": 4173
     },
     {
       "name": "pr3cise-php",
       "runtimeExecutable": "php",
-      "runtimeArgs": ["-S", "127.0.0.1:8081", "-t", "."],
+      "runtimeArgs": [
+        "-S",
+        "127.0.0.1:8081",
+        "-t",
+        "."
+      ],
       "port": 8081
+    },
+    {
+      "name": "presupuestos-local",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "tools/servidor_presupuestos_local.py",
+        "8090"
+      ],
+      "port": 8090
     }
   ]
 }

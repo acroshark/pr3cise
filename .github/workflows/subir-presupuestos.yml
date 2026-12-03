@@ -84,8 +84,9 @@ jobs:
           fi
 
           # Lo que no hace falta en el servidor: notas, pruebas, planos del
-          # cliente, dependencias de desarrollo y copias.
-          grep -Ev '/(node_modules|scratch|\.claude|mediciones|Resultados)/|\.md$|/package(-lock)?\.json$|/router\.php$| - copia\.[^/]*$' /tmp/todos.txt > /tmp/lista.txt || true
+          # cliente, dependencias de desarrollo, copias y _fuentes/ (scripts y
+          # catálogo de costes con los que se generan los presupuestos).
+          grep -Ev '/(node_modules|scratch|\.claude|mediciones|Resultados|_fuentes)/|\.md$|/package(-lock)?\.json$|/router\.php$| - copia\.[^/]*$' /tmp/todos.txt > /tmp/lista.txt || true
           echo "Archivos a subir: $(wc -l < /tmp/lista.txt)"
           cat /tmp/lista.txt
 
@@ -97,6 +98,7 @@ jobs:
           CLAVE_REFORMASDIAZAGUADOSL: ${{ secrets.CLAVE_REFORMASDIAZAGUADOSL }}
           CLAVE_INELMASL: ${{ secrets.CLAVE_INELMASL }}
           CLAVE_DEMO: ${{ secrets.CLAVE_DEMO }}
+          CLAVE_ANTHONY_ADIER_REYES_ARIAS: ${{ secrets.CLAVE_ANTHONY_ADIER_REYES_ARIAS }}
         run: |
           set -euo pipefail
           : > /tmp/avisos.txt

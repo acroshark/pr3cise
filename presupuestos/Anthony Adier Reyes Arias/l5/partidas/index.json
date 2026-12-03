@@ -1,0 +1,16 @@
+{
+ "presupuestos": [
+  {
+   "id": "l5",
+   "carpeta": "l5",
+   "nombre": "L5 · Hotel Labastida 5 — Instalaciones especiales",
+   "descripcion": "Telecomunicaciones, CCTV, seguridad, TV/IPTV y llamada de aseos. 73 habitaciones."
+  },
+  {
+   "id": "x5",
+   "carpeta": "x5",
+   "nombre": "X5 · Residencia Xaudaró 5 — Instalaciones especiales",
+   "descripcion": "Telecomunicaciones, CCTV, seguridad, TV/IPTV, llamada de aseos y semáforos de garaje."
+  }
+ ]
+}
