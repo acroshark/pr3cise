@@ -262,11 +262,10 @@ function enlaceMaterial(mat, texto) {
     const nombre = texto !== undefined ? texto : iL(mat, 'desc');
     const ayuda = mat.cambio
         ? `Modelo cambiado. En la medición original: ${mat.nombre_original || '—'}${mat.motivo_cambio ? ' · Motivo: ' + mat.motivo_cambio : ''}`
-        : (mat.busqueda ? 'Sin ficha de producto verificada: el enlace abre una búsqueda del artículo'
-            : (mat.proveedor ? `Ver en ${mat.proveedor}` : ''));
+        : (mat.proveedor ? `Ficha y precio en ${mat.proveedor}` : '');
     const asterisco = mat.cambio ? '<sup class="text-amber-600 font-bold ml-0.5">*</sup>' : '';
     if (!mat.url) {
-        return `<span title="${escHtml(ayuda)}">${escHtml(nombre)}${asterisco}</span>`;
+        return `<span title="${escHtml(mat.sin_ficha || ayuda)}">${escHtml(nombre)}${asterisco}</span>`;
     }
     return `<a href="${escHtml(mat.url)}" target="_blank" rel="noopener noreferrer" title="${escHtml(ayuda)}"
         class="text-blue-700 hover:text-blue-900 hover:underline">${escHtml(nombre)}${asterisco}</a>`;
@@ -1020,7 +1019,7 @@ function renderMateriales() {
                 <td class="p-3 font-medium text-gray-800">
                     ${enlaceMaterial(item)}
                     ${item.estimado ? `<div class="text-[10px] text-orange-600 mt-0.5" title="No se ha encontrado tarifa pública: precio estimado de mercado">≈ precio estimado</div>` : ''}
-                    ${item.busqueda ? `<div class="text-[10px] text-gray-400 mt-0.5">🔎 enlace a búsqueda (sin ficha verificada)</div>` : ''}
+                    ${item.sin_ficha ? `<div class="text-[10px] text-gray-500 mt-0.5">Sin enlace: ${escHtml(item.sin_ficha)}</div>` : ''}
                     ${(item.ref_proveedor || item.proveedor) ? `<div class="text-[10px] text-gray-500 mt-1 font-mono">${item.proveedor ? escHtml(item.proveedor) : ''}${item.ref_proveedor ? ' · ' + window.t('item.refProv') + ' ' + escHtml(item.ref_proveedor) : ''}</div>` : ''}
                 </td>
                 <td class="p-3 text-center text-xs text-gray-500">${item.ud || '-'}</td>

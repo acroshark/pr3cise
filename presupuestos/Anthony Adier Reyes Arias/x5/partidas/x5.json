@@ -46,7 +46,7 @@
    "desc": "Puesta a tierra de la instalación de comunicaciones",
    "cant": 1,
    "mo": 392.48,
-   "mat": 293.51,
+   "mat": 290.3,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -54,7 +54,7 @@
      "desc": "Cable de cobre desnudo 50 mm²",
      "ud": "m",
      "rend": 25,
-     "precio": 5.99
+     "precio": 6.84
     },
     {
      "tipo": "mat",
@@ -66,11 +66,27 @@
     },
     {
      "tipo": "mat",
-     "codigo": "E03",
-     "desc": "Kit de toma de tierra: pica de cobre 2 m, grapa y caja de seccionamiento con puente de comprobación",
+     "codigo": "E03A",
+     "desc": "Pica de toma de tierra de cobre 2 m",
      "ud": "ud",
      "rend": 2,
-     "precio": 37.28
+     "precio": 7.69
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E03G",
+     "desc": "Grapa para pica de toma de tierra",
+     "ud": "ud",
+     "rend": 2,
+     "precio": 1.11
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E03B",
+     "desc": "Caja de puente de prueba de tierra Famatel 3092",
+     "ud": "ud",
+     "rend": 2,
+     "precio": 16.25
     },
     {
      "tipo": "mat",
@@ -109,23 +125,31 @@
    "desc": "Bandeja de rejilla Rejiband 100x100",
    "cant": 204,
    "mo": 7.36,
-   "mat": 18.16,
+   "mat": 16.96,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E04",
-     "desc": "Bandeja de rejilla PEMSA Rejiband 100x100 electrocincada (EZ)",
+     "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
      "ud": "m",
      "rend": 1.03,
-     "precio": 11.04
+     "precio": 12.35
     },
     {
      "tipo": "mat",
      "codigo": "E09",
-     "desc": "Kit de soporte a techo para Rejiband: suspensión, varilla roscada M10 y unión Click (PEMSA)",
+     "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 8.1
+     "precio": 0.74
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E09B",
+     "desc": "Varilla roscada M10 de 1 m",
+     "ud": "ud",
+     "rend": 0.7,
+     "precio": 3.72
     },
     {
      "tipo": "mat",
@@ -172,23 +196,31 @@
    "desc": "Bandeja de rejilla Rejiband 200x100",
    "cant": 680,
    "mo": 8.83,
-   "mat": 21.59,
+   "mat": 20.8,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E05",
-     "desc": "Bandeja de rejilla PEMSA Rejiband 200x100 electrocincada (EZ)",
+     "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
      "ud": "m",
      "rend": 1.03,
-     "precio": 14.37
+     "precio": 16.07
     },
     {
      "tipo": "mat",
      "codigo": "E09",
-     "desc": "Kit de soporte a techo para Rejiband: suspensión, varilla roscada M10 y unión Click (PEMSA)",
+     "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 8.1
+     "precio": 0.74
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E09B",
+     "desc": "Varilla roscada M10 de 1 m",
+     "ud": "ud",
+     "rend": 0.7,
+     "precio": 3.72
     },
     {
      "tipo": "mat",
@@ -235,23 +267,31 @@
    "desc": "Bandeja de rejilla Rejiband 300x100",
    "cant": 340,
    "mo": 9.81,
-   "mat": 27.78,
+   "mat": 25.95,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E06",
-     "desc": "Bandeja de rejilla PEMSA Rejiband 300x100 electrocincada (EZ)",
+     "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
      "ud": "m",
      "rend": 1.03,
-     "precio": 20.38
+     "precio": 21.07
     },
     {
      "tipo": "mat",
      "codigo": "E09",
-     "desc": "Kit de soporte a techo para Rejiband: suspensión, varilla roscada M10 y unión Click (PEMSA)",
+     "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 8.1
+     "precio": 0.74
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E09B",
+     "desc": "Varilla roscada M10 de 1 m",
+     "ud": "ud",
+     "rend": 0.7,
+     "precio": 3.72
     },
     {
      "tipo": "mat",
@@ -298,12 +338,12 @@
    "desc": "Bandeja de rejilla Rejiband 400x100",
    "cant": 136,
    "mo": 10.79,
-   "mat": 35.74,
+   "mat": 33.2,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E07",
-     "desc": "Bandeja de rejilla PEMSA Rejiband 400x100 electrocincada (EZ)",
+     "desc": "Bandeja de rejilla PEMSA Rejiband 100x400 EZ",
      "ud": "m",
      "rend": 1.03,
      "precio": 28.11
@@ -311,10 +351,18 @@
     {
      "tipo": "mat",
      "codigo": "E09",
-     "desc": "Kit de soporte a techo para Rejiband: suspensión, varilla roscada M10 y unión Click (PEMSA)",
+     "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 8.1
+     "precio": 0.74
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E09B",
+     "desc": "Varilla roscada M10 de 1 m",
+     "ud": "ud",
+     "rend": 0.7,
+     "precio": 3.72
     },
     {
      "tipo": "mat",
@@ -361,23 +409,31 @@
    "desc": "Bandeja de rejilla Rejiband 500x100",
    "cant": 68,
    "mo": 12.27,
-   "mat": 37.42,
+   "mat": 39.16,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E08",
-     "desc": "Bandeja de rejilla PEMSA Rejiband 500x100 electrocincada (EZ)",
+     "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x500 EZ",
      "ud": "m",
      "rend": 1.03,
-     "precio": 29.74
+     "precio": 33.9
     },
     {
      "tipo": "mat",
      "codigo": "E09",
-     "desc": "Kit de soporte a techo para Rejiband: suspensión, varilla roscada M10 y unión Click (PEMSA)",
+     "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 8.1
+     "precio": 0.74
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E09B",
+     "desc": "Varilla roscada M10 de 1 m",
+     "ud": "ud",
+     "rend": 0.7,
+     "precio": 3.72
     },
     {
      "tipo": "mat",
@@ -424,12 +480,12 @@
    "desc": "Punto de canalización de comunicaciones",
    "cant": 843,
    "mo": 14.72,
-   "mat": 9.65,
+   "mat": 9.3,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E11",
-     "desc": "Tubo corrugado reforzado libre de halógenos M25",
+     "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 8.4,
      "precio": 1.03
@@ -437,10 +493,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mat",
@@ -479,23 +535,23 @@
    "desc": "Cable de fibra OS2 8 fibras monomodo armado",
    "cant": 27,
    "mo": 3.92,
-   "mat": 2.71,
+   "mat": 6.27,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B02",
-     "desc": "Cable de fibra OS2 8 fibras monomodo armado metálico LSZH B2ca (Openetics 05242)",
+     "desc": "Cable de fibra OS2 8 fibras monomodo armado Excel 205-306",
      "ud": "m",
      "rend": 1.05,
-     "precio": 1.8
+     "precio": 3.53
     },
     {
      "tipo": "mat",
      "codigo": "E22",
-     "desc": "Masilla intumescente para sellado cortafuegos de pasos de forjado (cartucho 310 ml)",
+     "desc": "Masilla ignífuga OBO FBA-SP 310 ml para sellado de pasos",
      "ud": "ud",
      "rend": 0.05,
-     "precio": 15.4
+     "precio": 50.27
     },
     {
      "tipo": "mat",
@@ -534,15 +590,15 @@
    "desc": "Cable de fibra OM4 8 fibras de interior",
    "cant": 332,
    "mo": 2.94,
-   "mat": 2.36,
+   "mat": 3.99,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B03",
-     "desc": "Cable de fibra OM4 8 fibras interior LSZH B2ca (Openetics 05222)",
+     "desc": "Cable de fibra OM4 8 fibras armado dieléctrico Excel 204-008",
      "ud": "m",
      "rend": 1.05,
-     "precio": 2.2
+     "precio": 3.75
     },
     {
      "tipo": "mat",
@@ -581,15 +637,15 @@
    "desc": "Cable Cat.6A U/UTP LSZH 4 pares",
    "cant": 32453.2,
    "mo": 0.98,
-   "mat": 1.04,
+   "mat": 1.36,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E20",
-     "desc": "Cable Cat.6A U/UTP LSZH 4 pares (Openetics 0850C o equivalente)",
+     "desc": "Cable Cat.6A U/UTP LSZH Excel 100-219 (bobina 500 m)",
      "ud": "m",
      "rend": 1.05,
-     "precio": 0.97
+     "precio": 1.28
     },
     {
      "tipo": "mat",
@@ -629,23 +685,31 @@
    "desc": "Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos",
    "cant": 23,
    "mo": 6.38,
-   "mat": 6.9,
+   "mat": 7.99,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B04",
-     "desc": "Conector keystone RJ45 Cat.6A UTP tool-less (Openetics 5854)",
+     "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
      "ud": "ud",
      "rend": 1,
-     "precio": 4.5
+     "precio": 5.57
     },
     {
      "tipo": "mat",
-     "codigo": "B05",
-     "desc": "Frontal 45x45 para 1 keystone con marco y bastidor (Openetics 12006 + 12005)",
+     "codigo": "B05A",
+     "desc": "Placa 45x45 para 1 keystone Klives 0661.M451KB",
      "ud": "ud",
      "rend": 1,
-     "precio": 2.2
+     "precio": 0.59
+    },
+    {
+     "tipo": "mat",
+     "codigo": "B05B",
+     "desc": "Marco 80x80 para módulos de 45 mm Klives 0661.MS4545",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 1.63
     },
     {
      "tipo": "mat",
@@ -676,31 +740,39 @@
    "desc": "Toma RJ45 Cat.6A UTP en caja independiente",
    "cant": 396,
    "mo": 7.66,
-   "mat": 9.7,
+   "mat": 9.49,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B04",
-     "desc": "Conector keystone RJ45 Cat.6A UTP tool-less (Openetics 5854)",
+     "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
      "ud": "ud",
      "rend": 1,
-     "precio": 4.5
+     "precio": 5.57
     },
     {
      "tipo": "mat",
-     "codigo": "B05",
-     "desc": "Frontal 45x45 para 1 keystone con marco y bastidor (Openetics 12006 + 12005)",
+     "codigo": "B05A",
+     "desc": "Placa 45x45 para 1 keystone Klives 0661.M451KB",
      "ud": "ud",
      "rend": 1,
-     "precio": 2.2
+     "precio": 0.59
+    },
+    {
+     "tipo": "mat",
+     "codigo": "B05B",
+     "desc": "Marco 80x80 para módulos de 45 mm Klives 0661.MS4545",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 1.63
     },
     {
      "tipo": "mat",
      "codigo": "B06",
-     "desc": "Cajetín de superficie para 1 módulo 45x45 (Openetics 12003)",
+     "desc": "Caja de superficie 80x80x40 Klives 0661.A8080B",
      "ud": "ud",
      "rend": 1,
-     "precio": 2.8
+     "precio": 1.5
     },
     {
      "tipo": "mat",
@@ -727,27 +799,27 @@
    "id": "02.006",
    "cap": "02",
    "ud": "ud",
-   "titulo": "Toma RJ45 Cat.6A UTP en caja mural IP66",
-   "desc": "Toma RJ45 Cat.6A UTP en caja mural IP66",
+   "titulo": "Toma RJ45 Cat.6A con conector IP67 en caja estanca",
+   "desc": "Toma RJ45 Cat.6A con conector IP67 en caja estanca",
    "cant": 113,
    "mo": 11.48,
-   "mat": 26.8,
+   "mat": 8.24,
    "descompuesto": [
     {
      "tipo": "mat",
-     "codigo": "B04",
-     "desc": "Conector keystone RJ45 Cat.6A UTP tool-less (Openetics 5854)",
+     "codigo": "B07",
+     "desc": "Conector RJ45 Cat.6A industrial IP67 con tapa 0880.INDCAC",
      "ud": "ud",
      "rend": 1,
-     "precio": 4.5
+     "precio": 7.15
     },
     {
      "tipo": "mat",
-     "codigo": "B07",
-     "desc": "Caja estanca de superficie IP66-IK08 con conector RJ45 IP67 (otra marca: Openetics no la fabrica)",
+     "codigo": "B07B",
+     "desc": "Caja estanca JSL J80B 83x83x50 mm IP65/IK08",
      "ud": "ud",
      "rend": 1,
-     "precio": 22.0
+     "precio": 0.79
     },
     {
      "tipo": "mat",
@@ -766,10 +838,10 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Toma PAR con 1 base RJ45 UTP Cat.6A (keystone tool-less) en caja mural de superficie IP66-IK08 con placa de montaje y tapón IP67; instalada, conexionada, etiquetada, verificada y certificada.",
+   "longDesc": "Toma con conector RJ45 Cat.6A industrial IP67 con tapa, en caja estanca de superficie IP65/IK08; instalada, conexionada, etiquetada, verificada y certificada.",
    "old_id": "2.3.2.6 · 3d3tt16.02.06",
    "cant_original": 113,
-   "motivo": "Se cambia la base FTP (apantallada) por UTP: todo el cable medido es U/UTP y una base apantallada sin cable apantallado no aporta nada. Además, la propia descripción de X5 se contradice: pide base FTP y al final incluye un conector «Cat. 6A UTP ref. 5854».",
+   "motivo": "Todo el cable medido es U/UTP, así que la pantalla de una base FTP no se puede conectar a tierra y no aporta nada. El único conector Cat.6A IP67 con precio público es apantallado (STP): funciona igual con cable UTP. No hay caja IP66 para RJ45 con precio público; se usa una caja estanca IP65/IK08, y la estanqueidad la da el conector IP67 con su tapa. Además, la propia descripción de X5 se contradice: pide base FTP y al final incluye un conector «Cat. 6A UTP ref. 5854».",
    "cambio_modelo": true,
    "titulo_original": "Toma PAR RJ45 FTP Cat.6A en Caja Mural IP66"
   },
@@ -777,27 +849,43 @@
    "id": "02.007",
    "cap": "02",
    "ud": "ud",
-   "titulo": "Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)",
-   "desc": "Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)",
+   "titulo": "Toma RJ45 Cat.6A en mecanismo NEW UNICA (habitaciones)",
+   "desc": "Toma RJ45 Cat.6A en mecanismo NEW UNICA (habitaciones)",
    "cant": 312,
    "mo": 7.66,
-   "mat": 10.28,
+   "mat": 14.31,
    "descompuesto": [
     {
      "tipo": "mat",
-     "codigo": "E13",
-     "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA antracita con bastidor y marco",
+     "codigo": "E13A",
+     "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA 1 módulo antracita",
      "ud": "ud",
      "rend": 1,
-     "precio": 9.58
+     "precio": 9.88
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E13B",
+     "desc": "Bastidor NEW UNICA 1 elemento",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 0.94
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E13C",
+     "desc": "Marco NEW UNICA 1 elemento antracita",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 3.14
     },
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mat",
@@ -818,7 +906,10 @@
    ],
    "longDesc": "Toma RJ45 Cat.6A en mecanismo empotrable NEW UNICA (conector incluido), con caja de empotrar, bastidor de zamak, marco y embellecedor libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.",
    "old_id": "2.3.2.7 · 3d3tt16.02.07",
-   "cant_original": 312
+   "cant_original": 312,
+   "motivo": "Schneider no vende con precio público una toma Cat.6A UTP para NEW UNICA: la toma Cat.6A de la serie es FTP. Funciona igual con el cable UTP de la medición.",
+   "cambio_modelo": true,
+   "titulo_original": "Toma PAR RJ45 UTP Cat.6A Mecanismo en Habitaciones (NEW ÚNICA)"
   },
   {
    "id": "02.008",
@@ -828,15 +919,15 @@
    "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m (lado usuario, tomas interiores)",
    "cant": 731,
    "mo": 0.77,
-   "mat": 2.14,
+   "mat": 3.74,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B08",
-     "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m Openetics (67202 / Slim 67602)",
+     "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m Openetics 67202",
      "ud": "ud",
      "rend": 1,
-     "precio": 2.14
+     "precio": 3.74
     },
     {
      "tipo": "mo",
@@ -856,31 +947,47 @@
    "id": "02.009",
    "cap": "02",
    "ud": "ud",
-   "titulo": "Latiguillo Cat.6A con conectores IP67 para exterior, 2 m",
-   "desc": "Latiguillo Cat.6A con conectores IP67 para exterior, 2 m",
+   "titulo": "Conexión de equipo exterior: latiguillo de exterior con conector IP67",
+   "desc": "Conexión de equipo exterior: latiguillo de exterior con conector IP67",
    "cant": 113,
-   "mo": 1.28,
-   "mat": 18.0,
+   "mo": 6.38,
+   "mat": 11.86,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B09",
-     "desc": "Latiguillo Cat.6A con conectores RJ45 IP67 para exterior, 2 m (otra marca: Openetics no lo fabrica)",
+     "desc": "Latiguillo Cat.6A SFTP de exterior 3 m (cubierta TPE anti-UV)",
      "ud": "ud",
      "rend": 1,
-     "precio": 18.0
+     "precio": 4.1
+    },
+    {
+     "tipo": "mat",
+     "codigo": "B27",
+     "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 5.58
+    },
+    {
+     "tipo": "mat",
+     "codigo": "B09K",
+     "desc": "Tapa IP67 roscada para conector RJ45",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 2.18
     },
     {
      "tipo": "mo",
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.05,
+     "rend": 0.25,
      "precio": 25.52
     }
    ],
-   "longDesc": "Latiguillo RJ45 Cat.6A de 2 m con conectores IP67, resistente a la intemperie y a la radiación UV, PoE, para las tomas IP66; instalado.",
-   "motivo": "Las 113 tomas IP66 de exterior necesitan un latiguillo con conector estanco IP67, que la medición describe pero no mide aparte.",
+   "longDesc": "Latiguillo Cat.6A de exterior (cubierta anti-UV) con el extremo de la toma terminado con conector RJ45 de campo y tapa IP67 roscada; instalado.",
+   "motivo": "Las 113 tomas de exterior necesitan una conexión estanca, que la medición describe pero no mide aparte. No hay latiguillos con conectores IP67 a la venta con precio público: se usa un latiguillo de exterior y el extremo de la toma se termina con un conector RJ45 de campo dentro de una tapa IP67 roscada.",
    "nueva": true
   },
   {
@@ -923,15 +1030,15 @@
    "desc": "Pigtail OS2 9/125 LC 1 m",
    "cant": 16,
    "mo": 0.51,
-   "mat": 1.8,
+   "mat": 1.65,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B11",
-     "desc": "Pigtail OS2 9/125 LC 1 m (Openetics 50567)",
+     "desc": "Pigtail LC/UPC monomodo LSFH 1 m Televés 230609",
      "ud": "ud",
      "rend": 1,
-     "precio": 1.8
+     "precio": 1.65
     },
     {
      "tipo": "mo",
@@ -955,15 +1062,15 @@
    "desc": "Pigtail OM4 50/125 LC/UPC 1 m",
    "cant": 336,
    "mo": 0.51,
-   "mat": 2.5,
+   "mat": 3.44,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B12",
-     "desc": "Pigtail OM4 50/125 LC/UPC LSZH 1 m (Openetics 50575)",
+     "desc": "Pigtail OM4 LC 1 m Excel 200-647-12 (pack de 12)",
      "ud": "ud",
      "rend": 1,
-     "precio": 2.5
+     "precio": 3.44
     },
     {
      "tipo": "mo",
@@ -1066,7 +1173,7 @@
    "desc": "Switch Cisco Catalyst C1300-12XS",
    "cant": 1,
    "mo": 51.04,
-   "mat": 1076.15,
+   "mat": 1190.35,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1074,7 +1181,7 @@
      "desc": "Switch Cisco Catalyst C1300-12XS",
      "ud": "ud",
      "rend": 1,
-     "precio": 1076.15
+     "precio": 1190.35
     },
     {
      "tipo": "mo",
@@ -1355,15 +1462,15 @@
    "desc": "Armario rack de suelo 19\" 42U 2000x800x1000",
    "cant": 2,
    "mo": 147.18,
-   "mat": 1355.0,
+   "mat": 793.64,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B19",
-     "desc": "Armario rack de suelo 19\" 42U 800x1000 Smart Rack Plus, puertas perforadas (Openetics 4281DPDP)",
+     "desc": "Armario rack de suelo 19\" 42U 800x1000 puertas perforadas Powergreen RAC-42810-MST",
      "ud": "ud",
      "rend": 1,
-     "precio": 1350.0
+     "precio": 788.64
     },
     {
      "tipo": "mat",
@@ -1408,7 +1515,7 @@
     {
      "tipo": "mat",
      "codigo": "B20",
-     "desc": "Armario rack de suelo 19\" 42U 800x800 Smart Rack Plus, puertas perforadas (Openetics 4288DPDP)",
+     "desc": "Armario rack de suelo 19\" 42U 800x800 Openetics 4288VDC",
      "ud": "ud",
      "rend": 1,
      "precio": 1230.25
@@ -1524,15 +1631,15 @@
    "desc": "Bandeja de fibra 19\" 1U para LC dúplex (OM4)",
    "cant": 12,
    "mo": 12.76,
-   "mat": 45.0,
+   "mat": 51.69,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B15",
-     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 LC dúplex, sin adaptadores (Openetics 50402)",
+     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
      "ud": "ud",
      "rend": 1,
-     "precio": 45.0
+     "precio": 51.69
     },
     {
      "tipo": "mo",
@@ -1556,15 +1663,15 @@
    "desc": "Bandeja de fibra 19\" 1U para LC dúplex (monomodo OS2)",
    "cant": 2,
    "mo": 12.76,
-   "mat": 45.0,
+   "mat": 51.69,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B15",
-     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 LC dúplex, sin adaptadores (Openetics 50402)",
+     "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
      "ud": "ud",
      "rend": 1,
-     "precio": 45.0
+     "precio": 51.69
     },
     {
      "tipo": "mo",
@@ -1590,15 +1697,15 @@
    "desc": "Conexión de cableado Cat.6A en panel (keystone)",
    "cant": 1040,
    "mo": 3.06,
-   "mat": 4.5,
+   "mat": 5.57,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B04",
-     "desc": "Conector keystone RJ45 Cat.6A UTP tool-less (Openetics 5854)",
+     "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
      "ud": "ud",
      "rend": 1,
-     "precio": 4.5
+     "precio": 5.57
     },
     {
      "tipo": "mo",
@@ -1735,15 +1842,15 @@
    "desc": "Conjunto de fijación para rack (tuerca, tornillo y arandela)",
    "cant": 500,
    "mo": 0.26,
-   "mat": 0.18,
+   "mat": 0.26,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B22",
-     "desc": "Conjunto de fijación para rack: tuerca enjaulada, tornillo y arandela (Openetics 2352, envase 50)",
+     "desc": "Tornillería para rack Lanberg AK-1302-S (50 juegos)",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.18
+     "precio": 0.26
     },
     {
      "tipo": "mo",
@@ -1767,15 +1874,15 @@
    "desc": "Sistema de autocierre 13 mm negro, rollo 25 m",
    "cant": 18,
    "mo": 2.55,
-   "mat": 18.0,
+   "mat": 25.79,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B23",
-     "desc": "Sistema de autocierre 13 mm negro, rollo 25 m (Openetics 8400)",
+     "desc": "Cinta VELCRO One-Wrap negra 25 m",
      "ud": "ud",
      "rend": 1,
-     "precio": 18.0
+     "precio": 25.79
     },
     {
      "tipo": "mo",
@@ -1798,15 +1905,15 @@
    "desc": "Adaptador OM4 LC dúplex con aletas",
    "cant": 168,
    "mo": 1.28,
-   "mat": 1.0,
+   "mat": 0.4,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B13",
-     "desc": "Adaptador OM4 LC/PC dúplex con aletas (Openetics 5493)",
+     "desc": "Adaptador LC/UPC dúplex multimodo OM4 Bitel",
      "ud": "ud",
      "rend": 1,
-     "precio": 1.0
+     "precio": 0.4
     },
     {
      "tipo": "mo",
@@ -1829,15 +1936,15 @@
    "desc": "Adaptador OS2 monomodo LC dúplex con aletas",
    "cant": 8,
    "mo": 1.28,
-   "mat": 1.2,
+   "mat": 0.9,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B14",
-     "desc": "Adaptador OS2 LC/UPC dúplex con aletas (Openetics 5086)",
+     "desc": "Adaptador LC/UPC dúplex monomodo Bitel",
      "ud": "ud",
      "rend": 1,
-     "precio": 1.2
+     "precio": 0.9
     },
     {
      "tipo": "mo",
@@ -1860,15 +1967,15 @@
    "desc": "Bandeja fija 1U con 4 soportes para rack de 800 mm",
    "cant": 7,
    "mo": 6.38,
-   "mat": 16.0,
+   "mat": 33.88,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B24",
-     "desc": "Bandeja fija 1U con 4 soportes para rack de 800 mm (Openetics 2555)",
+     "desc": "Bandeja fija Lanberg AK-1010-B 1U para rack de 800/1000 mm",
      "ud": "ud",
      "rend": 1,
-     "precio": 16.0
+     "precio": 33.88
     },
     {
      "tipo": "mo",
@@ -1892,15 +1999,15 @@
    "desc": "Bandeja regulable con 4 soportes para rack de 1000 mm",
    "cant": 2,
    "mo": 6.38,
-   "mat": 30.0,
+   "mat": 49.38,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B25",
-     "desc": "Bandeja regulable extraíble para rack de 1000 mm (Openetics 2565)",
+     "desc": "Bandeja deslizante 19\" 1U Televés 533169 para rack 800x1000",
      "ud": "ud",
      "rend": 1,
-     "precio": 30.0
+     "precio": 49.38
     },
     {
      "tipo": "mo",
@@ -1923,15 +2030,15 @@
    "desc": "Kit de unión en batería de armarios rack",
    "cant": 1,
    "mo": 49.06,
-   "mat": 25.0,
+   "mat": 15.75,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B26",
-     "desc": "Kit de unión en batería para armarios rack (referencia a confirmar con Openetics)",
+     "desc": "Kit de unión de racks Digitus DN-19 BGL-1",
      "ud": "ud",
      "rend": 1,
-     "precio": 25.0
+     "precio": 15.75
     },
     {
      "tipo": "mo",
@@ -2351,19 +2458,19 @@
    "id": "06.009",
    "cap": "06",
    "ud": "ud",
-   "titulo": "Cámara domo Dahua IPC-HDBW5442E-ZE 4 MP",
-   "desc": "Cámara domo Dahua IPC-HDBW5442E-ZE 4 MP",
+   "titulo": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
+   "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "cant": 20,
    "mo": 49.06,
-   "mat": 271.08,
+   "mat": 266.22,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "C11",
-     "desc": "Cámara domo Dahua IPC-HDBW5442E-ZE 4 MP WizMind",
+     "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind 2,7-13,5 mm",
      "ud": "ud",
      "rend": 1,
-     "precio": 263.5
+     "precio": 258.64
     },
     {
      "tipo": "mat",
@@ -2398,9 +2505,12 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara domo Dahua IPC-HDBW5442E-ZE, 4 MP WizMind; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
    "old_id": "2.9.1.9 · 3d3tt22.01.08B",
-   "cant_original": 20
+   "cant_original": 20,
+   "motivo": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.",
+   "cambio_modelo": true,
+   "titulo_original": "Domo IP DAHUA IPC-HDBW5442E-ZE"
   },
   {
    "id": "06.010",
@@ -2664,7 +2774,7 @@
    "desc": "Servidor rack de 12 núcleos para DSS Pro",
    "cant": 1,
    "mo": 153.12,
-   "mat": 7025.11,
+   "mat": 6782.58,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2677,10 +2787,10 @@
     {
      "tipo": "mat",
      "codigo": "C19B",
-     "desc": "Licencia Microsoft Windows Server 2022 Standard (16 núcleos)",
+     "desc": "Licencia Windows Server 2022 Standard 16 núcleos",
      "ud": "ud",
      "rend": 1,
-     "precio": 945.0
+     "precio": 702.47
     },
     {
      "tipo": "mo",
@@ -2774,7 +2884,7 @@
    "desc": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "cant": 4,
    "mo": 36.8,
-   "mat": 184.3,
+   "mat": 168.35,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2790,7 +2900,7 @@
      "desc": "Soporte de pared VESA para monitor de 32\"",
      "ud": "ud",
      "rend": 1,
-     "precio": 29.75
+     "precio": 13.8
     },
     {
      "tipo": "mo",
@@ -3130,7 +3240,7 @@
    "desc": "Sistema de captación RTV (UHF, FM y DAB) con mástil y torreta",
    "cant": 1,
    "mo": 490.6,
-   "mat": 655.93,
+   "mat": 634.06,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3150,16 +3260,48 @@
     },
     {
      "tipo": "mat",
-     "codigo": "T04",
-     "desc": "Mástil 3 m Ø45 y torreta autoestable serie 180 (Televés 3010, 3029/3031/3032/3038)",
+     "codigo": "T04A",
+     "desc": "Mástil Televés 3010 de 3 m Ø45",
      "ud": "ud",
      "rend": 1,
-     "precio": 502.43
+     "precio": 26.92
+    },
+    {
+     "tipo": "mat",
+     "codigo": "T04B",
+     "desc": "Herraje empotrable Televés 3029 para torre 180",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 33.51
+    },
+    {
+     "tipo": "mat",
+     "codigo": "T04C",
+     "desc": "Tramo intermedio 3 m torre 180 Televés 3031",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 189.75
+    },
+    {
+     "tipo": "mat",
+     "codigo": "T04D",
+     "desc": "Tramo superior 3 m torre 180 Televés 3032",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 189.75
+    },
+    {
+     "tipo": "mat",
+     "codigo": "T04E",
+     "desc": "Base fija atornillable torre 180 Televés 3038",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 40.63
     },
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T100 libre de halógenos",
+     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
      "ud": "m",
      "rend": 40,
      "precio": 0.89
@@ -3167,7 +3309,7 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión para cable T100",
+     "desc": "Conector F de compresión Televés 4104 para T100",
      "ud": "ud",
      "rend": 6,
      "precio": 0.61
@@ -3210,23 +3352,23 @@
    "desc": "Equipo de cabecera terrestre (transmodulador CM 8SH-TC en chasis común)",
    "cant": 1,
    "mo": 102.08,
-   "mat": 2361.1,
+   "mat": 2363.74,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T12",
-     "desc": "Transmodulador Ekselans CM 8SH-TC (DVB-S/S2 a COFDM/QAM)",
+     "desc": "Transmodulador Ekselans CM 8SH-TC",
      "ud": "ud",
      "rend": 1,
-     "precio": 1750.0
+     "precio": 1787.1
     },
     {
      "tipo": "mat",
      "codigo": "T10",
-     "desc": "Chasis rack Ekselans CHR TR (5 módulos + fuente)",
+     "desc": "Chasis rack Ekselans CHR TR",
      "ud": "ud",
      "rend": 1,
-     "precio": 180.0
+     "precio": 146.3
     },
     {
      "tipo": "mat",
@@ -3234,12 +3376,12 @@
      "desc": "Fuente modular Ekselans FA 524 KEY",
      "ud": "ud",
      "rend": 1,
-     "precio": 420.0
+     "precio": 419.24
     },
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión para cable T100",
+     "desc": "Conector F de compresión Televés 4104 para T100",
      "ud": "ud",
      "rend": 10,
      "precio": 0.61
@@ -3279,7 +3421,7 @@
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T100 libre de halógenos",
+     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
      "ud": "m",
      "rend": 25,
      "precio": 0.89
@@ -3287,7 +3429,7 @@
     {
      "tipo": "mat",
      "codigo": "E11",
-     "desc": "Tubo corrugado reforzado libre de halógenos M25",
+     "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 25,
      "precio": 1.03
@@ -3295,7 +3437,7 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión para cable T100",
+     "desc": "Conector F de compresión Televés 4104 para T100",
      "ud": "ud",
      "rend": 2,
      "precio": 0.61
@@ -3329,23 +3471,31 @@
    "desc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
    "cant": 1,
    "mo": 10.21,
-   "mat": 12.51,
+   "mat": 8.53,
    "descompuesto": [
     {
      "tipo": "mat",
-     "codigo": "E14",
-     "desc": "Toma TV+FM/SAT separada Televés 5226 con embellecedor NEW UNICA",
+     "codigo": "E14A",
+     "desc": "Toma separadora TV+FM/SAT Televés 5226",
      "ud": "ud",
      "rend": 1,
-     "precio": 12.01
+     "precio": 5.1
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E14B",
+     "desc": "Carátula R-TV/SAT NEW UNICA antracita",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 3.28
     },
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mo",
@@ -3368,12 +3518,12 @@
    "desc": "Red de distribución vertical de TV (todo el edificio)",
    "cant": 1,
    "mo": 392.48,
-   "mat": 164.68,
+   "mat": 162.52,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T100 libre de halógenos",
+     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
      "ud": "m",
      "rend": 80,
      "precio": 0.89
@@ -3392,12 +3542,12 @@
      "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
      "ud": "ud",
      "rend": 9,
-     "precio": 0.6
+     "precio": 0.36
     },
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión para cable T100",
+     "desc": "Conector F de compresión Televés 4104 para T100",
      "ud": "ud",
      "rend": 30,
      "precio": 0.61
@@ -3441,7 +3591,7 @@
    "desc": "Sistema de captación de satélite (parabólica 82 cm y LNB quattro)",
    "cant": 1,
    "mo": 196.24,
-   "mat": 155.07,
+   "mat": 150.14,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3457,7 +3607,7 @@
      "desc": "Soporte de pared Ekselans SP 40F",
      "ud": "ud",
      "rend": 1,
-     "precio": 18.0
+     "precio": 18.8
     },
     {
      "tipo": "mat",
@@ -3465,12 +3615,12 @@
      "desc": "LNB quattro Ekselans DRO 44 G",
      "ud": "ud",
      "rend": 1,
-     "precio": 28.0
+     "precio": 22.27
     },
     {
      "tipo": "mat",
      "codigo": "E15",
-     "desc": "Cable coaxial Televés T100 libre de halógenos",
+     "desc": "Cable coaxial Televés T-100plus LSFH 214122",
      "ud": "m",
      "rend": 30,
      "precio": 0.89
@@ -3478,7 +3628,7 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión para cable T100",
+     "desc": "Conector F de compresión Televés 4104 para T100",
      "ud": "ud",
      "rend": 6,
      "precio": 0.61
@@ -3520,7 +3670,7 @@
    "desc": "Fuente de alimentación Ekselans FA 2600P 12 V",
    "cant": 1,
    "mo": 6.38,
-   "mat": 35.0,
+   "mat": 41.7,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3528,7 +3678,7 @@
      "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
      "ud": "ud",
      "rend": 1,
-     "precio": 35.0
+     "precio": 41.7
     },
     {
      "tipo": "mo",
@@ -3564,7 +3714,7 @@
     {
      "tipo": "mat",
      "codigo": "E16",
-     "desc": "Conector F de compresión para cable T100",
+     "desc": "Conector F de compresión Televés 4104 para T100",
      "ud": "ud",
      "rend": 18,
      "precio": 0.61
@@ -3590,15 +3740,15 @@
    "desc": "Chasis rack Ekselans CHR TR",
    "cant": 1,
    "mo": 12.76,
-   "mat": 180.0,
+   "mat": 146.3,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T10",
-     "desc": "Chasis rack Ekselans CHR TR (5 módulos + fuente)",
+     "desc": "Chasis rack Ekselans CHR TR",
      "ud": "ud",
      "rend": 1,
-     "precio": 180.0
+     "precio": 146.3
     },
     {
      "tipo": "mo",
@@ -3624,7 +3774,7 @@
    "desc": "Fuente modular Ekselans FA 524 KEY",
    "cant": 1,
    "mo": 12.76,
-   "mat": 420.0,
+   "mat": 419.24,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3632,7 +3782,7 @@
      "desc": "Fuente modular Ekselans FA 524 KEY",
      "ud": "ud",
      "rend": 1,
-     "precio": 420.0
+     "precio": 419.24
     },
     {
      "tipo": "mo",
@@ -3658,15 +3808,15 @@
    "desc": "Transmodulador Ekselans CM 8TC-IP (TDT a IP)",
    "cant": 1,
    "mo": 51.04,
-   "mat": 1650.0,
+   "mat": 2266.8,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T13",
-     "desc": "Transmodulador Ekselans CM 8TC-IP (DVB-T/T2/C a IP)",
+     "desc": "Transmodulador Ekselans CM 8TC-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 1650.0
+     "precio": 2266.8
     },
     {
      "tipo": "mo",
@@ -3689,15 +3839,15 @@
    "desc": "Transmodulador Ekselans 1 entrada, 4 sintonizadores TDT con 2 CI, a IP",
    "cant": 1,
    "mo": 51.04,
-   "mat": 1300.0,
+   "mat": 1596.7,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T14",
-     "desc": "Transmodulador Ekselans CM 4T CI-IP (1 entrada, 4 sintonizadores DVB-T/T2/C, CI, salida IP)",
+     "desc": "Transmodulador Ekselans CM 4T CI-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 1300.0
+     "precio": 1596.7
     },
     {
      "tipo": "mo",
@@ -3721,15 +3871,15 @@
    "desc": "Transmodulador Ekselans CM 8SH-IP (satélite a IP)",
    "cant": 1,
    "mo": 51.04,
-   "mat": 1750.0,
+   "mat": 1942.5,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T15",
-     "desc": "Transmodulador Ekselans CM 8SH-IP (DVB-S/S2 a IP)",
+     "desc": "Transmodulador Ekselans CM 8SH-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 1750.0
+     "precio": 1942.5
     },
     {
      "tipo": "mo",
@@ -3752,15 +3902,15 @@
    "desc": "Transmodulador Ekselans CM 8S 2CI-IP (satélite con 2 CI a IP)",
    "cant": 1,
    "mo": 51.04,
-   "mat": 2100.0,
+   "mat": 2178.86,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "T16",
-     "desc": "Transmodulador Ekselans CM 8S 2CI-IP (DVB-S/S2/S2X con 2 CI a IP)",
+     "desc": "Transmodulador Ekselans CM 8S 2CI-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 2100.0
+     "precio": 2178.86
     },
     {
      "tipo": "mo",
@@ -3814,7 +3964,7 @@
    "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
    "cant": 50,
    "mo": 0.51,
-   "mat": 0.6,
+   "mat": 0.36,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3822,7 +3972,7 @@
      "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.6
+     "precio": 0.36
     },
     {
      "tipo": "mo",
@@ -3845,7 +3995,7 @@
    "desc": "Repartidor 2 salidas Ekselans RF 12",
    "cant": 1,
    "mo": 6.38,
-   "mat": 4.0,
+   "mat": 4.01,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3853,7 +4003,7 @@
      "desc": "Repartidor 2 salidas Ekselans RF 12",
      "ud": "ud",
      "rend": 1,
-     "precio": 4.0
+     "precio": 4.01
     },
     {
      "tipo": "mo",
@@ -3953,7 +4103,7 @@
    "desc": "Display de supervisión para puesto de recepción de llamadas",
    "cant": 1,
    "mo": 51.04,
-   "mat": 510.5,
+   "mat": 510.15,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3966,10 +4116,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mo",
@@ -4054,7 +4204,7 @@
    "desc": "Cuadro de pasillo 4 LED con electrónica",
    "cant": 9,
    "mo": 25.52,
-   "mat": 173.0,
+   "mat": 172.65,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4067,10 +4217,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mo",
@@ -4093,7 +4243,7 @@
    "desc": "Pulsador de llamada de tirón desde WC",
    "cant": 9,
    "mo": 19.14,
-   "mat": 86.75,
+   "mat": 86.4,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4106,10 +4256,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mo",
@@ -4132,7 +4282,7 @@
    "desc": "Dispositivo empotrable de presencia y anulación",
    "cant": 9,
    "mo": 19.14,
-   "mat": 75.5,
+   "mat": 75.15,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4145,10 +4295,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mo",
@@ -4184,7 +4334,7 @@
     {
      "tipo": "mat",
      "codigo": "E19",
-     "desc": "Cable RZ1-K 0,6/1 kV 3x2,5 mm²",
+     "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm²",
      "ud": "m",
      "rend": 20,
      "precio": 1.65
@@ -4192,7 +4342,7 @@
     {
      "tipo": "mat",
      "codigo": "E11",
-     "desc": "Tubo corrugado reforzado libre de halógenos M25",
+     "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 20,
      "precio": 1.03
@@ -4267,28 +4417,28 @@
    "desc": "Distribución para llamadas normales (red completa del edificio)",
    "cant": 1,
    "mo": 1471.8,
-   "mat": 988.3,
+   "mat": 1117.55,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E17",
-     "desc": "Cable apantallado J-H(St)H 4x2x0,8 libre de halógenos",
+     "desc": "Cable LAPP Unitronic J-H(St)H 4x2x0,8 libre de halógenos",
      "ud": "m",
      "rend": 300,
-     "precio": 1.4
+     "precio": 1.83
     },
     {
      "tipo": "mat",
      "codigo": "E18",
-     "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX), sustituye al J-H(St)H 2x2x0,6",
+     "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX)",
      "ud": "m",
      "rend": 180,
-     "precio": 0.66
+     "precio": 0.71
     },
     {
      "tipo": "mat",
      "codigo": "E11",
-     "desc": "Tubo corrugado reforzado libre de halógenos M25",
+     "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 400,
      "precio": 1.03
@@ -4296,10 +4446,10 @@
     {
      "tipo": "mat",
      "codigo": "E12",
-     "desc": "Caja de empotrar universal para mecanismo",
+     "desc": "Caja de empotrar universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 25,
-     "precio": 0.5
+     "precio": 0.15
     },
     {
      "tipo": "mat",
@@ -4376,7 +4526,7 @@
     {
      "tipo": "mat",
      "codigo": "E19",
-     "desc": "Cable RZ1-K 0,6/1 kV 3x2,5 mm²",
+     "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm²",
      "ud": "m",
      "rend": 120,
      "precio": 1.65
@@ -4430,7 +4580,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 4.5 meses (13.5 meses-furgoneta). Mano de obra del presupuesto: 2466 h de técnico y 1618 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 3.7 meses de trabajo; se cuentan 4.5 meses con la puesta en marcha y los remates.",
+   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 4.5 meses (13.5 meses-furgoneta). Mano de obra del presupuesto: 2489 h de técnico y 1618 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 3.7 meses de trabajo; se cuentan 4.5 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4523,12 +4673,12 @@
    "desc": "Cable de cobre desnudo 50 mm²",
    "ud": "m",
    "cant": 25,
-   "precio": 5.99,
-   "pvp": 6.31,
+   "precio": 6.84,
+   "pvp": 7.2,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/conductores",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "CCU50"
+   "url": "https://www.portalelectricidad.es/cable-desnudo-de-cobre-50mm.html",
+   "proveedor": "Portal Electricidad",
+   "ref_proveedor": "CONDESN50"
   },
   {
    "id": "E02",
@@ -4538,93 +4688,141 @@
    "precio": 2.96,
    "pvp": 3.12,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/conductores",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "RZ1-K 1x16 mm² Exzhellent"
+   "url": "https://www.ilumitec.es/cable-unipolar-libre-halogenos-16-mm2-rz1k",
+   "proveedor": "Ilumitec",
+   "ref_proveedor": "RZ1-K 1X16 mm2 (General Cable Exzhellent Class 1000V)"
   },
   {
-   "id": "E03",
-   "desc": "Kit de toma de tierra: pica de cobre 2 m, grapa y caja de seccionamiento con puente de comprobación",
+   "id": "E03A",
+   "desc": "Pica de toma de tierra de cobre 2 m",
    "ud": "ud",
    "cant": 2,
-   "precio": 37.28,
-   "pvp": 39.24,
+   "precio": 7.69,
+   "pvp": 8.1,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/material-de-instalacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "Pica T101420 + grapa TGT-142 + puente con caja PCT-C"
+   "url": "https://www.portalelectricidad.es/pica-toma-de-tierra-2-mts.html",
+   "proveedor": "Portal Electricidad",
+   "ref_proveedor": "KLK2014 (fabricante: EC-1514 SERIE 100)"
+  },
+  {
+   "id": "E03G",
+   "desc": "Grapa para pica de toma de tierra",
+   "ud": "ud",
+   "cant": 2,
+   "precio": 1.11,
+   "pvp": 1.17,
+   "tipo": "mat",
+   "url": "https://www.portalelectricidad.es/grapa-para-pica-de-toma-de-tierra-.html",
+   "proveedor": "Portal Electricidad",
+   "ref_proveedor": "KLKKU1616 (modelo GM-63-P)"
+  },
+  {
+   "id": "E03B",
+   "desc": "Caja de puente de prueba de tierra Famatel 3092",
+   "ud": "ud",
+   "cant": 2,
+   "precio": 16.25,
+   "pvp": 17.1,
+   "tipo": "mat",
+   "url": "https://www.mercantilelectrico.com/caja-puente-prueba-tierra-153x110x63-famatel-3092.html",
+   "proveedor": "Mercantil Eléctrico",
+   "ref_proveedor": "3092"
   },
   {
    "id": "E04",
-   "desc": "Bandeja de rejilla PEMSA Rejiband 100x100 electrocincada (EZ)",
+   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
    "ud": "m",
    "cant": 210.12,
-   "precio": 11.04,
-   "pvp": 44.16,
+   "precio": 12.35,
+   "pvp": 49.39,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "60213100"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683560/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 60513100 (Cód. Elektra 0683560)",
+   "cambio": true,
+   "nombre_original": "Rejiband 100x100 EZ (clásica)",
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
   },
   {
    "id": "E05",
-   "desc": "Bandeja de rejilla PEMSA Rejiband 200x100 electrocincada (EZ)",
+   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
    "ud": "m",
    "cant": 700.4,
-   "precio": 14.37,
-   "pvp": 57.47,
+   "precio": 16.07,
+   "pvp": 64.27,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "60213200"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683562/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 60513200 (Cód. Elektra 0683562)",
+   "cambio": true,
+   "nombre_original": "Rejiband 100x200 EZ (clásica)",
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
   },
   {
    "id": "E06",
-   "desc": "Bandeja de rejilla PEMSA Rejiband 300x100 electrocincada (EZ)",
+   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
    "ud": "m",
    "cant": 350.2,
-   "precio": 20.38,
-   "pvp": 81.52,
+   "precio": 21.07,
+   "pvp": 84.3,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "60213300"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683563/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 60513300 (Cód. Elektra 0683563)",
+   "cambio": true,
+   "nombre_original": "Rejiband 100x300 EZ (clásica)",
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
   },
   {
    "id": "E07",
-   "desc": "Bandeja de rejilla PEMSA Rejiband 400x100 electrocincada (EZ)",
+   "desc": "Bandeja de rejilla PEMSA Rejiband 100x400 EZ",
    "ud": "m",
    "cant": 140.08,
    "precio": 28.11,
    "pvp": 112.43,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "60213400"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285013/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 60213400 (Cód. Elektra 0285013)"
   },
   {
    "id": "E08",
-   "desc": "Bandeja de rejilla PEMSA Rejiband 500x100 electrocincada (EZ)",
+   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x500 EZ",
    "ud": "m",
    "cant": 70.04,
-   "precio": 29.74,
-   "pvp": 118.97,
+   "precio": 33.9,
+   "pvp": 135.61,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "60213500"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683566/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 60513500 (Cód. Elektra 0683566)",
+   "cambio": true,
+   "nombre_original": "Rejiband 100x500 EZ (clásica)",
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
   },
   {
    "id": "E09",
-   "desc": "Kit de soporte a techo para Rejiband: suspensión, varilla roscada M10 y unión Click (PEMSA)",
+   "desc": "Soporte de suspensión central PEMSA para Rejiband",
    "ud": "ud",
    "cant": 999.6,
-   "precio": 8.1,
-   "pvp": 32.38,
+   "precio": 0.74,
+   "pvp": 2.97,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "67010046 + 67020145 + 64010020"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/144974/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 67010046 (Cód. Elektra 0144974)"
+  },
+  {
+   "id": "E09B",
+   "desc": "Varilla roscada M10 de 1 m",
+   "ud": "ud",
+   "cant": 999.6,
+   "precio": 3.72,
+   "pvp": 6.2,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/107921/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "CELO 10975 (Cód. Elektra 0107921)"
   },
   {
    "id": "E10",
@@ -4634,130 +4832,174 @@
    "precio": 0.83,
    "pvp": 0.87,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/conductores",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "CCU6"
+   "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/6mm/cable-cobre-desnudo-6-m-m-general-cable-ccu6.html",
+   "proveedor": "Luxtock",
+   "ref_proveedor": "General Cable CCU6"
   },
   {
    "id": "E11",
-   "desc": "Tubo corrugado reforzado libre de halógenos M25",
+   "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
    "ud": "m",
    "cant": 7546.2,
    "precio": 1.03,
    "pvp": 2.29,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/canalizacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "114200025"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/652845/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "TUPERSA 114200025 (Cód. Elektra 0652845)"
   },
   {
    "id": "E12",
-   "desc": "Caja de empotrar universal para mecanismo",
+   "desc": "Caja de empotrar universal enlazable Solera 6625",
    "ud": "ud",
    "cant": 1209,
-   "precio": 0.5,
-   "pvp": 0.9,
+   "precio": 0.15,
+   "pvp": 0.15,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/material-de-instalacion",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "625"
+   "url": "https://www.ilumitec.es/caja-empotrar-universal-enlazable-1-elemento",
+   "proveedor": "Ilumitec",
+   "ref_proveedor": "SOLERA 6625",
+   "cambio": true,
+   "nombre_original": "Caja universal Solera 625",
+   "motivo_cambio": "La 625 no se vende con precio público; la 6625 es la misma caja universal enlazable."
   },
   {
-   "id": "E13",
-   "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA antracita con bastidor y marco",
+   "id": "E13A",
+   "desc": "Toma RJ45 Cat.6A Schneider NEW UNICA 1 módulo antracita",
    "ud": "ud",
    "cant": 312,
-   "precio": 9.58,
-   "pvp": 17.41,
+   "precio": 9.88,
+   "pvp": 10.4,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/mecanismos",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "NU344954 + NU7002 + NU200254"
+   "url": "https://www.habitamat.com/prises-rj45/5723-prise-rj45-unica-cat-6a-ftp-1-module-anthracite.html",
+   "proveedor": "Habitamat",
+   "ref_proveedor": "Schneider NU344854",
+   "cambio": true,
+   "nombre_original": "Base RJ45 UTP Cat.6A 45x45 para mecanismo NEW UNICA",
+   "motivo_cambio": "Schneider no tiene con precio público una toma Cat.6A UTP para NEW UNICA; la Cat.6A que vende es FTP, que funciona igual con cable UTP."
   },
   {
-   "id": "E14",
-   "desc": "Toma TV+FM/SAT separada Televés 5226 con embellecedor NEW UNICA",
+   "id": "E13B",
+   "desc": "Bastidor NEW UNICA 1 elemento",
+   "ud": "ud",
+   "cant": 312,
+   "precio": 0.94,
+   "pvp": 1.71,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648288/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "NU7002 (Cód. Elektra 0648288)"
+  },
+  {
+   "id": "E13C",
+   "desc": "Marco NEW UNICA 1 elemento antracita",
+   "ud": "ud",
+   "cant": 312,
+   "precio": 3.14,
+   "pvp": 5.7,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/718678/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "NU600254 (Cód. Elektra 0718678)"
+  },
+  {
+   "id": "E14A",
+   "desc": "Toma separadora TV+FM/SAT Televés 5226",
    "ud": "ud",
    "cant": 1,
-   "precio": 12.01,
-   "pvp": 20.02,
+   "precio": 5.1,
+   "pvp": 8.5,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/telecomunicaciones",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "5226 + NU944154 + NU200254"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/102965/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Televés 5226 (Cód. Elektra 0102965)"
+  },
+  {
+   "id": "E14B",
+   "desc": "Carátula R-TV/SAT NEW UNICA antracita",
+   "ud": "ud",
+   "cant": 1,
+   "precio": 3.28,
+   "pvp": 5.96,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648365/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "NU944154 (Cód. Elektra 0648365)"
   },
   {
    "id": "E15",
-   "desc": "Cable coaxial Televés T100 libre de halógenos",
+   "desc": "Cable coaxial Televés T-100plus LSFH 214122",
    "ud": "m",
    "cant": 175,
    "precio": 0.89,
    "pvp": 1.49,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/telecomunicaciones",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "214122"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/686846/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Televés 214122 (Cód. Elektra 0686846)"
   },
   {
    "id": "E16",
-   "desc": "Conector F de compresión para cable T100",
+   "desc": "Conector F de compresión Televés 4104 para T100",
    "ud": "ud",
    "cant": 72,
    "precio": 0.61,
    "pvp": 1.02,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/telecomunicaciones",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "4104"
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/276962/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Televés 4104 (Cód. Elektra 0276962)"
   },
   {
    "id": "E17",
-   "desc": "Cable apantallado J-H(St)H 4x2x0,8 libre de halógenos",
+   "desc": "Cable LAPP Unitronic J-H(St)H 4x2x0,8 libre de halógenos",
    "ud": "m",
    "cant": 300,
-   "precio": 1.4,
-   "pvp": 1.4,
+   "precio": 1.83,
+   "pvp": 1.93,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/conductores",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "J-H(St)H 4x2x0,8",
-   "estimado": true
+   "url": "https://www.letronic.de/en/products/lapp/unitronic-j-hsth/j-hsthbd-4x2x08",
+   "proveedor": "Letronic",
+   "ref_proveedor": "LAPP 30017788"
   },
   {
    "id": "E18",
-   "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX), sustituye al J-H(St)H 2x2x0,6",
+   "desc": "Cable bus apantallado 2x2x0,8 libre de halógenos (tipo KNX)",
    "ud": "m",
    "cant": 180,
-   "precio": 0.66,
-   "pvp": 0.69,
+   "precio": 0.71,
+   "pvp": 0.74,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/conductores",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "9215"
+   "url": "https://www.cablecel.com/productos/cables-coaxiales-electricidad-seguridad-y-bus/cables-de-bus/cable-eib-2x2x08-lh-2/",
+   "proveedor": "Cablecel",
+   "ref_proveedor": "CC-EIB2"
   },
   {
    "id": "E19",
-   "desc": "Cable RZ1-K 0,6/1 kV 3x2,5 mm²",
+   "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm²",
    "ud": "m",
    "cant": 160,
    "precio": 1.65,
    "pvp": 1.74,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/conductores",
-   "proveedor": "Saltoki",
+   "url": "https://www.ilumitec.es/cable-unipolar-libre-halogenos-3x2-5-mm2-rz1k",
+   "proveedor": "Ilumitec",
    "ref_proveedor": "20302900"
   },
   {
    "id": "E20",
-   "desc": "Cable Cat.6A U/UTP LSZH 4 pares (Openetics 0850C o equivalente)",
+   "desc": "Cable Cat.6A U/UTP LSZH Excel 100-219 (bobina 500 m)",
    "ud": "m",
    "cant": 34075.86,
-   "precio": 0.97,
-   "pvp": 1.39,
+   "precio": 1.28,
+   "pvp": 1.42,
    "tipo": "mat",
-   "url": "https://www.saltoki.com/soluciones/telecomunicaciones",
-   "proveedor": "Saltoki",
-   "ref_proveedor": "0850C"
+   "url": "https://www.lantec.es/cables-cat6a-utp/928-bobina-cable-cat6a-utp-lszh-color-azul-cpr-dca-500-mts-excel.html",
+   "proveedor": "Lantec",
+   "ref_proveedor": "Excel 100-219",
+   "cambio": true,
+   "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP Openetics 0850C",
+   "motivo_cambio": "El Openetics 0850C no se vende con precio público; el Excel 100-219 es Cat.6A U/UTP LSZH en bobina de 500 m."
   },
   {
    "id": "E21",
@@ -4767,36 +5009,37 @@
    "precio": 1.0,
    "pvp": 1.0,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Peque%C3%B1o+material+de+instalaci%C3%B3n+precio",
+   "url": "",
    "proveedor": "Saltoki",
    "estimado": true,
-   "busqueda": true
+   "sin_ficha": "Partida alzada: no es un producto concreto."
   },
   {
    "id": "E22",
-   "desc": "Masilla intumescente para sellado cortafuegos de pasos de forjado (cartucho 310 ml)",
+   "desc": "Masilla ignífuga OBO FBA-SP 310 ml para sellado de pasos",
    "ud": "ud",
    "cant": 1.35,
-   "precio": 15.4,
-   "pvp": 22.0,
+   "precio": 50.27,
+   "pvp": 83.78,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Masilla+intumescente+para+sellado+cortafuegos+de+pasos+de+forjado+precio",
-   "proveedor": "Saltoki",
-   "estimado": true,
-   "busqueda": true
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/329946/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "OBO 7202322 FBA-SP, gama PYROPLUG (Cód. Elektra 0329946)",
+   "cambio": true,
+   "nombre_original": "Masilla intumescente para sellado cortafuegos",
+   "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado."
   },
   {
    "id": "E23",
    "desc": "Soporte de pared VESA para monitor de 32\"",
    "ud": "ud",
    "cant": 4,
-   "precio": 29.75,
-   "pvp": 35.0,
+   "precio": 13.8,
+   "pvp": 23.0,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Soporte+de+pared+VESA+para+monitor+de+32%22+precio",
-   "proveedor": "",
-   "estimado": true,
-   "busqueda": true
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/637985/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Fonestar STV-639N (Cód. Elektra 0637985)"
   },
   {
    "id": "TIT-1",
@@ -4809,112 +5052,162 @@
   },
   {
    "id": "B02",
-   "desc": "Cable de fibra OS2 8 fibras monomodo armado metálico LSZH B2ca (Openetics 05242)",
+   "desc": "Cable de fibra OS2 8 fibras monomodo armado Excel 205-306",
    "ud": "m",
    "cant": 28.35,
-   "precio": 1.8,
-   "pvp": 1.8,
+   "precio": 3.53,
+   "pvp": 3.72,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/05242/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "05242",
-   "estimado": true,
+   "url": "https://www.lantec.es/fibra-optica-monomodo/776-1040-cable-fibra-optica-exterior-monomodo-armadura-metalica-cst-cubierta-lszh-color-azul.html",
+   "proveedor": "Lantec",
+   "ref_proveedor": "Excel 205-306 (Lantec EXC205-306)",
    "cambio": true,
-   "nombre_original": "Manguera 8 fibras monomodo armado OS2 — REF: 05212",
-   "motivo_cambio": "La referencia 05212 es un cable dieléctrico (sin armadura) y la descripción pide armado metálico: se toma el armado 05242."
+   "nombre_original": "Manguera 8 fibras monomodo armado OS2 (Openetics 05212 / 05242)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B03",
-   "desc": "Cable de fibra OM4 8 fibras interior LSZH B2ca (Openetics 05222)",
+   "desc": "Cable de fibra OM4 8 fibras armado dieléctrico Excel 204-008",
    "ud": "m",
    "cant": 348.6,
-   "precio": 2.2,
-   "pvp": 2.2,
+   "precio": 3.75,
+   "pvp": 3.95,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/05222/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "05222",
-   "estimado": true,
+   "url": "https://www.lantec.es/fibra-optica-multimodo/775-1023-cable-fibra-optica-intext-multimodo-armadura-dielectrica-cubierta-lszh-color-negro.html",
+   "proveedor": "Lantec",
+   "ref_proveedor": "Excel 204-008 (Lantec EXC204-008)",
    "cambio": true,
-   "nombre_original": "Cable 8 f.o. OM4 interior — REF: 05152",
-   "motivo_cambio": "El 05152 ya no figura en el catálogo 2026 de Openetics; su sucesor es el 05222."
+   "nombre_original": "Cable 8 f.o. OM4 interior (Openetics 05152 / 05222)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B04",
-   "desc": "Conector keystone RJ45 Cat.6A UTP tool-less (Openetics 5854)",
+   "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
    "ud": "ud",
-   "cant": 1572,
-   "precio": 4.5,
-   "pvp": 4.5,
+   "cant": 1459,
+   "precio": 5.57,
+   "pvp": 5.86,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/5854/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "5854",
-   "estimado": true
+   "url": "https://www.pccomponentes.com/keystone-wp-rojo-rj-45-hembra-10base-tx-utp-cat-6a-wpc-key-6aup-tl-r-plano",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "WPC-KEY-6AUP-TL/R (P/N ANEAAA0267, cód. PcComponentes 10902732)",
+   "cambio": true,
+   "nombre_original": "Conector keystone RJ45 Cat.6A UTP tool-less Openetics 5854",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
-   "id": "B05",
-   "desc": "Frontal 45x45 para 1 keystone con marco y bastidor (Openetics 12006 + 12005)",
+   "id": "B05A",
+   "desc": "Placa 45x45 para 1 keystone Klives 0661.M451KB",
    "ud": "ud",
    "cant": 419,
-   "precio": 2.2,
-   "pvp": 2.2,
+   "precio": 0.59,
+   "pvp": 0.59,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/12006/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "12006 + 12005",
-   "estimado": true
+   "url": "https://ekanet.es/placas-para-cajas/891-modulo-45x45-1-ventana-keystone-blanca.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "0661.M451KB",
+   "cambio": true,
+   "nombre_original": "Frontal 45x45 para 1 RJ45 (Openetics)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  },
+  {
+   "id": "B05B",
+   "desc": "Marco 80x80 para módulos de 45 mm Klives 0661.MS4545",
+   "ud": "ud",
+   "cant": 419,
+   "precio": 1.63,
+   "pvp": 1.63,
+   "tipo": "mat",
+   "url": "https://ekanet.es/cajas-pared-superficie-klives/888-marco-80x80-para-modulos-de-45mm.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "0661.MS4545",
+   "cambio": true,
+   "nombre_original": "Soporte y marco 45x45 (Openetics)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B06",
-   "desc": "Cajetín de superficie para 1 módulo 45x45 (Openetics 12003)",
+   "desc": "Caja de superficie 80x80x40 Klives 0661.A8080B",
    "ud": "ud",
    "cant": 396,
-   "precio": 2.8,
-   "pvp": 2.8,
+   "precio": 1.5,
+   "pvp": 1.5,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/12003/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "12003",
-   "estimado": true
+   "url": "https://ekanet.es/cajas-pared-superficie-klives/1494-caja-de-superficie-80-x-80-x-40-blanca-abierta.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "0661.A8080B",
+   "cambio": true,
+   "nombre_original": "Caja de superficie independiente 45x45 (Openetics)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B07",
-   "desc": "Caja estanca de superficie IP66-IK08 con conector RJ45 IP67 (otra marca: Openetics no la fabrica)",
+   "desc": "Conector RJ45 Cat.6A industrial IP67 con tapa 0880.INDCAC",
    "ud": "ud",
    "cant": 113,
-   "precio": 22.0,
-   "pvp": 22.0,
+   "precio": 7.15,
+   "pvp": 7.15,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Caja+mural+de+superficie+IP66-IK08+con+placa+IP67+para+conector+RJ45+precio",
-   "proveedor": "Openetics",
-   "estimado": true,
-   "busqueda": true
+   "url": "https://ekanet.es/inicio/3195-conector-cat-6a-stp-industrial-ip67.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "0880.INDCAC",
+   "cambio": true,
+   "nombre_original": "Base RJ45 con placa de montaje y tapón IP67 (caja mural IP66)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  },
+  {
+   "id": "B07B",
+   "desc": "Caja estanca JSL J80B 83x83x50 mm IP65/IK08",
+   "ud": "ud",
+   "cant": 113,
+   "precio": 0.79,
+   "pvp": 0.79,
+   "tipo": "mat",
+   "url": "https://ekanet.es/cajas-box-line-jsl/2803-caja-estanca-con-conos-83x83x50mm.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "JSL J80B",
+   "cambio": true,
+   "nombre_original": "Caja mural de superficie IP66-IK08",
+   "motivo_cambio": "No hay caja IP66 para RJ45 con precio público; la JSL J80B es IP65/IK08 y el conector que aloja es IP67 (compra mínima 10 uds)."
   },
   {
    "id": "B08",
-   "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m Openetics (67202 / Slim 67602)",
+   "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m Openetics 67202",
    "ud": "ud",
    "cant": 731,
-   "precio": 2.14,
-   "pvp": 2.14,
+   "precio": 3.74,
+   "pvp": 3.74,
    "tipo": "mat",
-   "url": "https://www.tdtprofesional.com/es/latiguillo-utp-cat6a-con-conectors-rj45-2m-ultra-delgado-slim-patch-de-openetics-ope67602.html",
+   "url": "https://www.tdtprofesional.com/es/latiguillo-utp-cat6a-con-conector-rj45-2m-gris-de-openetics-ope67202.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "67602"
+   "ref_proveedor": "OPE67202 (Openetics 67202, EAN 8435571200283)"
   },
   {
    "id": "B09",
-   "desc": "Latiguillo Cat.6A con conectores RJ45 IP67 para exterior, 2 m (otra marca: Openetics no lo fabrica)",
+   "desc": "Latiguillo Cat.6A SFTP de exterior 3 m (cubierta TPE anti-UV)",
    "ud": "ud",
    "cant": 113,
-   "precio": 18.0,
-   "pvp": 18.0,
+   "precio": 4.1,
+   "pvp": 4.1,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Latiguillo+Cat.6A+U%2FUTP+IP67+para+exterior+2+m+precio",
-   "proveedor": "Openetics",
-   "estimado": true,
-   "busqueda": true
+   "url": "https://ekanet.es/latiguillo-cat6a-barato/3235-latiguillo-cat6a-sftp-exterior-3-mts-negro.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "02EX.ATS03N",
+   "cambio": true,
+   "nombre_original": "Latiguillo RJ45/RJ45 U/UTP Cat.6A IP67 para exteriores 2 m",
+   "motivo_cambio": "No hay latiguillo con conectores IP67 a la venta con precio público: se usa latiguillo de exterior y el extremo de la toma se termina con conector de campo y tapa IP67."
+  },
+  {
+   "id": "B09K",
+   "desc": "Tapa IP67 roscada para conector RJ45",
+   "ud": "ud",
+   "cant": 113,
+   "precio": 2.18,
+   "pvp": 2.18,
+   "tipo": "mat",
+   "url": "https://ekanet.es/inicio/3196-tapa-ip67-para-rj45-roscada-.html",
+   "proveedor": "Ekanet",
+   "ref_proveedor": "0880.INDKIT"
   },
   {
    "id": "B10",
@@ -4930,68 +5223,78 @@
   },
   {
    "id": "B11",
-   "desc": "Pigtail OS2 9/125 LC 1 m (Openetics 50567)",
+   "desc": "Pigtail LC/UPC monomodo LSFH 1 m Televés 230609",
    "ud": "ud",
    "cant": 16,
-   "precio": 1.8,
-   "pvp": 1.8,
+   "precio": 1.65,
+   "pvp": 1.65,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/50567/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "50567",
-   "estimado": true
+   "url": "https://www.tdtprofesional.com/es/pigtail-lc-upc-monomodo-sm-lsfh-de-interior-de-televes-tel230609.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "Televes 230609 (TEL230609)",
+   "cambio": true,
+   "nombre_original": "Pigtail OS2 LC 1 m (Openetics 50567)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B12",
-   "desc": "Pigtail OM4 50/125 LC/UPC LSZH 1 m (Openetics 50575)",
+   "desc": "Pigtail OM4 LC 1 m Excel 200-647-12 (pack de 12)",
    "ud": "ud",
    "cant": 336,
-   "precio": 2.5,
-   "pvp": 2.5,
+   "precio": 3.44,
+   "pvp": 3.44,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/50575/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "50575",
-   "estimado": true
+   "url": "https://www.lantec.es/fibra-optica-multimodo/532-230-pigtail-de-fibra-optica-multimodo.html",
+   "proveedor": "Lantec",
+   "ref_proveedor": "Excel 200-647-12 (Lantec EXC200-647-12)",
+   "cambio": true,
+   "nombre_original": "Pigtail OM4 LC/UPC 1 m (Openetics 50575)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B13",
-   "desc": "Adaptador OM4 LC/PC dúplex con aletas (Openetics 5493)",
+   "desc": "Adaptador LC/UPC dúplex multimodo OM4 Bitel",
    "ud": "ud",
    "cant": 168,
-   "precio": 1.0,
-   "pvp": 1.0,
+   "precio": 0.4,
+   "pvp": 0.4,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/5493/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "5493",
-   "estimado": true
+   "url": "https://www.tdtprofesional.com/es/adaptador-fibra-optica-lc-upc-multimodo-duplex-om4-adalcupcdxom4.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "ADALCUPCDXOM4",
+   "cambio": true,
+   "nombre_original": "Pasamuro OM4 LC dúplex con aletas (Openetics 5493)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B14",
-   "desc": "Adaptador OS2 LC/UPC dúplex con aletas (Openetics 5086)",
+   "desc": "Adaptador LC/UPC dúplex monomodo Bitel",
    "ud": "ud",
    "cant": 8,
-   "precio": 1.2,
-   "pvp": 1.2,
+   "precio": 0.9,
+   "pvp": 0.9,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/5086/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "5086",
-   "estimado": true
+   "url": "https://www.tdtprofesional.com/es/adaptador-fibra-optica-lc-upc-monomodo-duplex-adalcupcdx.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "ADALCUPCDX",
+   "cambio": true,
+   "nombre_original": "Pasamuro OS2 LC dúplex con aletas (Openetics 5086)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B15",
-   "desc": "Bandeja de fibra 19\" 1U extraíble para 24 LC dúplex, sin adaptadores (Openetics 50402)",
+   "desc": "Bandeja de fibra 19\" 1U extraíble para 24 adaptadores Excel 200-952-HB",
    "ud": "ud",
    "cant": 14,
-   "precio": 45.0,
-   "pvp": 45.0,
+   "precio": 51.69,
+   "pvp": 51.69,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/50402/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "50402",
-   "estimado": true
+   "url": "https://www.lantec.es/cajas-de-empalme-y-distribucion-fibra-optica-19/578-caja-empalme-fo-rack-19-1ua-vacia-para-24-adaptadores-sc-s-simplex-lc-s-duplex-excel.html",
+   "proveedor": "Lantec",
+   "ref_proveedor": "Excel 200-952-HB",
+   "cambio": true,
+   "nombre_original": "Panel fibra óptica 19\" 1U (Openetics 50402)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B16",
@@ -5031,32 +5334,33 @@
   },
   {
    "id": "B19",
-   "desc": "Armario rack de suelo 19\" 42U 800x1000 Smart Rack Plus, puertas perforadas (Openetics 4281DPDP)",
+   "desc": "Armario rack de suelo 19\" 42U 800x1000 puertas perforadas Powergreen RAC-42810-MST",
    "ud": "ud",
    "cant": 2,
-   "precio": 1350.0,
-   "pvp": 1350.0,
+   "precio": 788.64,
+   "pvp": 788.64,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/4281DPDP/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "4281DPDP",
-   "estimado": true
+   "url": "https://www.tdtprofesional.com/es/rack-suelo-19-42u-800x1000-puertas-perforadas-de-powergreen-rac-42810-mst.html",
+   "proveedor": "tdtprofesional.com",
+   "ref_proveedor": "RAC-42810-MST (EAN 8436539919162)",
+   "cambio": true,
+   "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B20",
-   "desc": "Armario rack de suelo 19\" 42U 800x800 Smart Rack Plus, puertas perforadas (Openetics 4288DPDP)",
+   "desc": "Armario rack de suelo 19\" 42U 800x800 Openetics 4288VDC",
    "ud": "ud",
    "cant": 7,
    "precio": 1230.25,
    "pvp": 1230.25,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/4288DPDP/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "4288DPDP",
-   "estimado": true,
+   "url": "https://www.tdtprofesional.com/es/armario-rack-de-suelo-19-42u-2000x800x800-puerta-vidrio-metalica-ciega-smart-rack-plus-de-openetics-ope4288vdc.html",
+   "proveedor": "tdtprofesional.com",
+   "ref_proveedor": "OPE4288VDC (Openetics 4288VDC, EAN 8436597790925)",
    "cambio": true,
-   "nombre_original": "RACK DE 19\", 42U 2000x800x800 OPENETICS REF: 4281DPDP",
-   "motivo_cambio": "La referencia 4281DPDP corresponde al rack de fondo 1000 mm, no al de 800 mm."
+   "nombre_original": "Rack 19\" 42U 2000x800x800 (medición: ref. 4281DPDP)",
+   "motivo_cambio": "La referencia de la medición es la de 1000 mm de fondo; la de 800 mm con precio público es la 4288VDC (puerta delantera de vidrio)."
   },
   {
    "id": "B21",
@@ -5072,80 +5376,84 @@
   },
   {
    "id": "B22",
-   "desc": "Conjunto de fijación para rack: tuerca enjaulada, tornillo y arandela (Openetics 2352, envase 50)",
+   "desc": "Tornillería para rack Lanberg AK-1302-S (50 juegos)",
    "ud": "ud",
    "cant": 500,
-   "precio": 0.18,
-   "pvp": 0.18,
+   "precio": 0.26,
+   "pvp": 0.26,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/2352/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "2352 (envase 50)",
-   "estimado": true
+   "url": "https://www.pccomponentes.com/kit-de-montaje-lanberg-ak-1302-s-negro-acero-inoxidable-50-piezas",
+   "proveedor": "pccomponentes.com",
+   "ref_proveedor": "Lanberg AK-1302-S (cód. artículo PcComponentes 10902478)",
+   "cambio": true,
+   "nombre_original": "Conjunto de fijación Openetics 2352",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B23",
-   "desc": "Sistema de autocierre 13 mm negro, rollo 25 m (Openetics 8400)",
+   "desc": "Cinta VELCRO One-Wrap negra 25 m",
    "ud": "ud",
    "cant": 18,
-   "precio": 18.0,
-   "pvp": 18.0,
+   "precio": 25.79,
+   "pvp": 25.79,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/8400/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "8400",
-   "estimado": true
+   "url": "https://solbi-mural.com/es/velcro-dual-lock/667-velcro-one-wrap-doble-macho-hembra-hookloop-vel-ow64114-negro-rollo-de-25m-x-13mm-0051111922927.html",
+   "proveedor": "solbi-mural.com",
+   "ref_proveedor": "VEL-OW64114 (SKU tienda VEHM16613-NG-OW, EAN 0051111922927)",
+   "cambio": true,
+   "nombre_original": "Sistema de autocierre 13 mm rollo 25 m (Openetics 8400)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B24",
-   "desc": "Bandeja fija 1U con 4 soportes para rack de 800 mm (Openetics 2555)",
+   "desc": "Bandeja fija Lanberg AK-1010-B 1U para rack de 800/1000 mm",
    "ud": "ud",
    "cant": 7,
-   "precio": 16.0,
-   "pvp": 16.0,
+   "precio": 33.88,
+   "pvp": 33.88,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/2555/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "2555",
-   "estimado": true
+   "url": "https://www.pccomponentes.com/bandeja-fija-lanberg-ak-1010-b-1u-19-metal-negro-para-rack-800-1000mm-25kg",
+   "proveedor": "pccomponentes.com",
+   "ref_proveedor": "Lanberg AK-1010-B (cód. artículo PcComponentes 10898769)",
+   "cambio": true,
+   "nombre_original": "Bandeja fija 1U para rack de 800 mm (Openetics 2555)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B25",
-   "desc": "Bandeja regulable extraíble para rack de 1000 mm (Openetics 2565)",
+   "desc": "Bandeja deslizante 19\" 1U Televés 533169 para rack 800x1000",
    "ud": "ud",
    "cant": 2,
-   "precio": 30.0,
-   "pvp": 30.0,
+   "precio": 49.38,
+   "pvp": 49.38,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/2565/",
-   "proveedor": "Openetics (ficha del fabricante)",
-   "ref_proveedor": "2565",
-   "estimado": true,
+   "url": "https://www.tdtprofesional.com/es/bandeja-19-deslizante-1u-800x1000mm-de-televes-tel533169.html",
+   "proveedor": "tdtprofesional.com",
+   "ref_proveedor": "Televés 533169 (SKU TEL533169, EAN 8424450271933)",
    "cambio": true,
-   "nombre_original": "Bandeja regulable con 4 soportes para rack de 1000 mm — REF: 2553",
-   "motivo_cambio": "La 2553 ya no figura en el catálogo 2026 de Openetics; la sustituye la 2565."
+   "nombre_original": "Bandeja regulable para rack de 1000 mm (Openetics 2553)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
   },
   {
    "id": "B26",
-   "desc": "Kit de unión en batería para armarios rack (referencia a confirmar con Openetics)",
+   "desc": "Kit de unión de racks Digitus DN-19 BGL-1",
    "ud": "ud",
    "cant": 1,
-   "precio": 25.0,
-   "pvp": 25.0,
+   "precio": 15.75,
+   "pvp": 15.75,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Conjunto+de+montaje+en+bater%C3%ADa+Smart+Rack+Pack+precio",
-   "proveedor": "Openetics",
-   "estimado": true,
-   "busqueda": true,
+   "url": "https://industry-electronics.com/digitus/dn-19-bgl-bay-connection-set-unique-dynamic-basic-lieske_1251915.htm",
+   "proveedor": "industry-electronics.com",
+   "ref_proveedor": "Digitus DN-19 BGL-1 (EAN 4016032332688; ref. Lieske 1251915)",
    "cambio": true,
-   "nombre_original": "Conjunto montaje en batería para Smart Rack Pack — REF: 2560",
-   "motivo_cambio": "La referencia 2560 no existe en los catálogos 2025 y 2026 de Openetics: hay que pedir la correcta al distribuidor."
+   "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
+   "motivo_cambio": "La referencia 2560 no existe; es el único kit de unión con precio público encontrado (pensado para racks Digitus: confirmar que encaja)."
   },
   {
    "id": "B27",
    "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
    "ud": "ud",
-   "cant": 196,
+   "cant": 309,
    "precio": 5.58,
    "pvp": 5.58,
    "tipo": "mat",
@@ -5179,12 +5487,12 @@
    "desc": "Switch Cisco Catalyst C1300-12XS",
    "ud": "ud",
    "cant": 1,
-   "precio": 1076.15,
-   "pvp": 1266.06,
+   "precio": 1190.35,
+   "pvp": 1253.0,
    "tipo": "mat",
-   "url": "https://www.multitronic.fi/en/products/4273010",
-   "proveedor": "Multitronic",
-   "ref_proveedor": "C1300-12XS"
+   "url": "https://www.senetic.es/product/C1300-12XS",
+   "proveedor": "Senetic España",
+   "ref_proveedor": "C1300-12XS (EAN 0889728521598)"
   },
   {
    "id": "D03",
@@ -5476,15 +5784,18 @@
   },
   {
    "id": "C11",
-   "desc": "Cámara domo Dahua IPC-HDBW5442E-ZE 4 MP WizMind",
+   "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind 2,7-13,5 mm",
    "ud": "ud",
    "cant": 20,
-   "precio": 263.5,
-   "pvp": 310.0,
+   "precio": 258.64,
+   "pvp": 258.64,
    "tipo": "mat",
-   "url": "https://www.trovaprezzi.it/Fprezzo_videosorveglianza_dahua_dh_ipc_hdbw5442e_ze.aspx",
-   "proveedor": "Trovaprezzi.it",
-   "ref_proveedor": "DH-IPC-HDBW5442E-ZE (variantes -2712 / -S3)"
+   "url": "https://www.orbitadigital.com/es/cctv-ip/camaras-ip/domo/84558-dahua-ipc-hdbw5441e-ze-hdmi-27135-domo-ip-h265-4m-wdr-ir40m-27-135vfm-ik10.html",
+   "proveedor": "Orbita Digital",
+   "ref_proveedor": "IPC-HDBW5441E-ZE-HDMI-27135",
+   "cambio": true,
+   "nombre_original": "Domo IP DAHUA IPC-HDBW5442E-ZE",
+   "motivo_cambio": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida) y no tiene precio en tiendas; el IPC-HDBW5441E-ZE es el domo WizMind de 4 MP equivalente."
   },
   {
    "id": "C12",
@@ -5590,16 +5901,15 @@
   },
   {
    "id": "C19B",
-   "desc": "Licencia Microsoft Windows Server 2022 Standard (16 núcleos)",
+   "desc": "Licencia Windows Server 2022 Standard 16 núcleos",
    "ud": "ud",
    "cant": 1,
-   "precio": 945.0,
-   "pvp": 1050.0,
+   "precio": 702.47,
+   "pvp": 702.47,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Licencia+Microsoft+Windows+Server+2022+Standard+precio",
-   "proveedor": "",
-   "estimado": true,
-   "busqueda": true
+   "url": "https://www.pccomponentes.com/sistema-operativo-microsoft-windows-server-standard-2022-16core-x64-espanol-dvd",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "P73-08338"
   },
   {
    "id": "C20",
@@ -5624,10 +5934,9 @@
    "precio": 1379.59,
    "pvp": 1379.59,
    "tipo": "mat",
-   "url": "https://www.google.com/search?q=Decodificador+Dahua+NVD0405DU-2I-8K+precio",
+   "url": "https://www.orbitadigital.com/es/cctv-ip/centros-de-control/39142-dahua-dh-nvd0405du-2i-8k-descodificador-ip-4-ch-h265-hd-2ch.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "NVD0405DU-2I-8K",
-   "busqueda": true,
+   "ref_proveedor": "DHI-NVD0405DU-2I-8K",
    "cambio": true,
    "nombre_original": "Decodificador Dahua NVD1805DH-4I-4K",
    "motivo_cambio": "El NVD1805DH-4I-4K es un decodificador de 18 salidas HDMI para videowall y solo hay 4 monitores; además no tiene precio en Europa. El NVD0405DU-2I-8K da 4 salidas."
@@ -5711,16 +6020,64 @@
    "motivo_cambio": "Una sola antena combinada FM + DAB de Ekselans sustituye a las dos y tiene precio público (las FM IN y DAB IN no)."
   },
   {
-   "id": "T04",
-   "desc": "Mástil 3 m Ø45 y torreta autoestable serie 180 (Televés 3010, 3029/3031/3032/3038)",
+   "id": "T04A",
+   "desc": "Mástil Televés 3010 de 3 m Ø45",
    "ud": "ud",
    "cant": 1,
-   "precio": 502.43,
-   "pvp": 528.87,
+   "precio": 26.92,
+   "pvp": 28.34,
+   "tipo": "mat",
+   "url": "https://madridramossierra.es/material-de-instalacion/antenas-y-accesorios/mastil-45x3000x2mm",
+   "proveedor": "Madrid Ramos Sierra",
+   "ref_proveedor": "Televés 3010"
+  },
+  {
+   "id": "T04B",
+   "desc": "Herraje empotrable Televés 3029 para torre 180",
+   "ud": "ud",
+   "cant": 1,
+   "precio": 33.51,
+   "pvp": 35.27,
+   "tipo": "mat",
+   "url": "https://www.tdtprofesional.com/es/herraje-base-torre-180-especial-ict.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "Televés 3029 (SKU TEL3029)"
+  },
+  {
+   "id": "T04C",
+   "desc": "Tramo intermedio 3 m torre 180 Televés 3031",
+   "ud": "ud",
+   "cant": 1,
+   "precio": 189.75,
+   "pvp": 199.74,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/tramo-intermedio-torre-180-rpr-3-metros.html",
-   "proveedor": "TDT Profesional + Orbita Digital",
-   "ref_proveedor": "3010+3029+3031+3032+3038"
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "Televés 3031 (SKU TEL3031)"
+  },
+  {
+   "id": "T04D",
+   "desc": "Tramo superior 3 m torre 180 Televés 3032",
+   "ud": "ud",
+   "cant": 1,
+   "precio": 189.75,
+   "pvp": 199.74,
+   "tipo": "mat",
+   "url": "https://www.tdtprofesional.com/es/tramo-superior-torre-180-rpr-3-metros.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "Televés 3032 (SKU TEL3032)"
+  },
+  {
+   "id": "T04E",
+   "desc": "Base fija atornillable torre 180 Televés 3038",
+   "ud": "ud",
+   "cant": 1,
+   "precio": 40.63,
+   "pvp": 42.77,
+   "tipo": "mat",
+   "url": "https://www.tdtprofesional.com/es/base-especial-ict-180-televes-3038.html",
+   "proveedor": "TDT Profesional",
+   "ref_proveedor": "Televés 3038 (SKU TEL3038)"
   },
   {
    "id": "T06",
@@ -5739,104 +6096,96 @@
    "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
    "ud": "ud",
    "cant": 1,
-   "precio": 35.0,
-   "pvp": 35.0,
+   "precio": 41.7,
+   "pvp": 43.9,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/fa-2600p/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "FA 2600P 071010",
-   "estimado": true
+   "url": "https://www.mercasat.es/amplificadores-de-satelite/1002132-fa-2600p.html",
+   "proveedor": "Mercasat",
+   "ref_proveedor": "FA-2600P (cód. EK 071010)"
   },
   {
    "id": "T10",
-   "desc": "Chasis rack Ekselans CHR TR (5 módulos + fuente)",
+   "desc": "Chasis rack Ekselans CHR TR",
    "ud": "ud",
    "cant": 1,
-   "precio": 180.0,
-   "pvp": 180.0,
+   "precio": 146.3,
+   "pvp": 154.0,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/chr-tr/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CHR TR 080006",
-   "estimado": true
+   "url": "https://www.mercasat.es/transmoduladores-de-satelite/1002949-chasis-para-rack-19-6-unidades-8436548991845.html",
+   "proveedor": "Mercasat",
+   "ref_proveedor": "CHR-TR (cód. EK 080006)"
   },
   {
    "id": "T11",
    "desc": "Fuente modular Ekselans FA 524 KEY",
    "ud": "ud",
    "cant": 1,
-   "precio": 420.0,
-   "pvp": 420.0,
+   "precio": 419.24,
+   "pvp": 441.3,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/fa-524-key/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "FA 524 KEY 082045",
-   "estimado": true
+   "url": "https://www.todotelecom.com/ek-transmoduladores/9544-fa-524-key-fuente-de-alimentacion-5v-20a-con-control-remoto-para-cabeceras-profoesionales-ek-ek.html",
+   "proveedor": "Todotelecom",
+   "ref_proveedor": "FA 524 KEY (cód. 082045)"
   },
   {
    "id": "T12",
-   "desc": "Transmodulador Ekselans CM 8SH-TC (DVB-S/S2 a COFDM/QAM)",
+   "desc": "Transmodulador Ekselans CM 8SH-TC",
    "ud": "ud",
    "cant": 1,
-   "precio": 1750.0,
-   "pvp": 1750.0,
+   "precio": 1787.1,
+   "pvp": 2553.0,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/cm-8sh-tc/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CM 8SH-TC 082255",
-   "estimado": true
+   "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-compactas-transmoduladores-dvb-t-dvb-c-3156/082255-cm-8sh-tc-transmodulador-8-tuners-s2-4xcofdmqam-flex-67368",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "CM 8SH-TC (cód. 082255, EAN 8436548999841)"
   },
   {
    "id": "T13",
-   "desc": "Transmodulador Ekselans CM 8TC-IP (DVB-T/T2/C a IP)",
+   "desc": "Transmodulador Ekselans CM 8TC-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 1650.0,
-   "pvp": 1650.0,
+   "precio": 2266.8,
+   "pvp": 2386.11,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/cm-8tc-ip/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CM 8TC-IP 082293",
-   "estimado": true
+   "url": "https://www.todotelecom.com/ek-transmoduladores/9542-cm-8-tc-ip-transmodulador-8x-dvb-t-t2-c-a-ip-hasta-64-streams-ek.html",
+   "proveedor": "Todotelecom",
+   "ref_proveedor": "CM 8TC-IP (cód. 082293, EAN 8436597791465)"
   },
   {
    "id": "T14",
-   "desc": "Transmodulador Ekselans CM 4T CI-IP (1 entrada, 4 sintonizadores DVB-T/T2/C, CI, salida IP)",
+   "desc": "Transmodulador Ekselans CM 4T CI-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 1300.0,
-   "pvp": 1300.0,
+   "precio": 1596.7,
+   "pvp": 2281.0,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/cm-4t-ci-ip/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CM 4T CI-IP 082261",
-   "estimado": true
+   "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-y-streamers-con-salida-ip-3158/082261-cm-4t-ci-ip-transmodulador-4-tuners-tt2c-salida-ip-2ci-67392",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "CM 4T-CI-IP (cód. 082261, EAN 8436548999902)"
   },
   {
    "id": "T15",
-   "desc": "Transmodulador Ekselans CM 8SH-IP (DVB-S/S2 a IP)",
+   "desc": "Transmodulador Ekselans CM 8SH-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 1750.0,
-   "pvp": 1750.0,
+   "precio": 1942.5,
+   "pvp": 2775.0,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/cm-8sh-ip/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CM 8SH-IP 082262",
-   "estimado": true
+   "url": "https://b2b.maximmiranda.com/shop/telecomunicaciones-ek-cabecera-de-transmodulacion-encoders-y-streamers-ip-cabeceras-y-streamers-con-salida-ip-3158/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
+   "proveedor": "Maxim Miranda B2B",
+   "ref_proveedor": "CM 8SH-IP (cód. 082262, EAN 8436548999919)"
   },
   {
    "id": "T16",
-   "desc": "Transmodulador Ekselans CM 8S 2CI-IP (DVB-S/S2/S2X con 2 CI a IP)",
+   "desc": "Transmodulador Ekselans CM 8S 2CI-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 2100.0,
-   "pvp": 2100.0,
+   "precio": 2178.86,
+   "pvp": 2293.54,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/cm-8s-2ci-ip/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CM 8S 2CI-IP 082295",
-   "estimado": true
+   "url": "https://www.todotelecom.com/ek-transmoduladores/9543-cm-8s-2ci-ip-transmodulador-8x-dvb-s-s2s2x-a-ip-hasta-64-streams-2x-ci-ek.html",
+   "proveedor": "Todotelecom",
+   "ref_proveedor": "CM 8S-2CI-IP (cód. 082295, EAN 8436597791793)"
   },
   {
    "id": "T17",
@@ -5855,26 +6204,24 @@
    "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
    "ud": "ud",
    "cant": 59,
-   "precio": 0.6,
-   "pvp": 0.6,
+   "precio": 0.36,
+   "pvp": 0.36,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/cf-2150/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "CF 2150 163001",
-   "estimado": true
+   "url": "https://antelsat.es/carga-terminal-f-75-ohm-163001-ekselans-4139.html",
+   "proveedor": "Antelsat",
+   "ref_proveedor": "CF 2150 (cód. 163001)"
   },
   {
    "id": "T19",
    "desc": "Repartidor 2 salidas Ekselans RF 12",
    "ud": "ud",
    "cant": 1,
-   "precio": 4.0,
-   "pvp": 4.0,
+   "precio": 4.01,
+   "pvp": 4.01,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/rf-12/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "RF 12 141001",
-   "estimado": true
+   "url": "https://www.elrafel.com/tienda/producto/rf12/1/repartido-clase-a-de-2-salidas",
+   "proveedor": "El Rafel",
+   "ref_proveedor": "RF 12 (cód. 141001)"
   },
   {
    "id": "T20A",
@@ -5893,26 +6240,24 @@
    "desc": "Soporte de pared Ekselans SP 40F",
    "ud": "ud",
    "cant": 1,
-   "precio": 18.0,
-   "pvp": 18.0,
+   "precio": 18.8,
+   "pvp": 18.8,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/sp-40f/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "SP 40F 025011",
-   "estimado": true
+   "url": "https://www.mercasat.es/soportes-antenas/18917-sp-40f-8436548995270.html",
+   "proveedor": "Mercasat",
+   "ref_proveedor": "SP-40F (cód. EK 025011)"
   },
   {
    "id": "T20C",
    "desc": "LNB quattro Ekselans DRO 44 G",
    "ud": "ud",
    "cant": 1,
-   "precio": 28.0,
-   "pvp": 28.0,
+   "precio": 22.27,
+   "pvp": 22.27,
    "tipo": "mat",
-   "url": "https://www.ek.plus/product/dro-44g/",
-   "proveedor": "Ekselans (ficha del fabricante)",
-   "ref_proveedor": "DRO 44 G 022015",
-   "estimado": true
+   "url": "https://www.elrafel.com/tienda/producto/dro44g/1/lnb-universal-quattro-tecnologia-dro-anti-lte-0-2db",
+   "proveedor": "El Rafel",
+   "ref_proveedor": "DRO 44G (cód. 022015)"
   },
   {
    "id": "T21",
@@ -5934,9 +6279,10 @@
    "precio": 510.0,
    "pvp": 680.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T22B",
@@ -5946,9 +6292,10 @@
    "precio": 93.75,
    "pvp": 125.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T22C",
@@ -5958,9 +6305,10 @@
    "precio": 48.75,
    "pvp": 65.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T22D",
@@ -5970,9 +6318,10 @@
    "precio": 172.5,
    "pvp": 230.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T22E",
@@ -5982,9 +6331,10 @@
    "precio": 86.25,
    "pvp": 115.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T22F",
@@ -5994,9 +6344,10 @@
    "precio": 75.0,
    "pvp": 100.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T22G",
@@ -6006,9 +6357,10 @@
    "precio": 367.5,
    "pvp": 490.0,
    "tipo": "mat",
-   "url": "https://johnsoncontrols.de/-/media/jci/be/germany/german-insights/200715_pflegeruf_katalog_2020_web.pdf",
-   "proveedor": "Zettler (Johnson Controls) – catálogo",
-   "estimado": true
+   "url": "",
+   "proveedor": "Zettler (Johnson Controls)",
+   "estimado": true,
+   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor."
   },
   {
    "id": "T23",
@@ -6068,7 +6420,8 @@
    "tipo": "maq",
    "url": "",
    "proveedor": "",
-   "estimado": true
+   "estimado": true,
+   "sin_ficha": "Servicio: no tiene ficha de producto."
   },
   {
    "id": "TIT-5",
@@ -6125,7 +6478,8 @@
    "tipo": "maq",
    "url": "",
    "proveedor": "",
-   "estimado": true
+   "estimado": true,
+   "sin_ficha": "Servicio: no tiene ficha de producto."
   },
   {
    "id": "S05",
@@ -6137,7 +6491,8 @@
    "tipo": "maq",
    "url": "",
    "proveedor": "",
-   "estimado": true
+   "estimado": true,
+   "sin_ficha": "Servicio: no tiene ficha de producto."
   },
   {
    "id": "LEG01",
@@ -6159,7 +6514,7 @@
   },
   {
    "titulo": "Mediciones revisadas",
-   "texto": "Se han corregido 18 mediciones y 16 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
+   "texto": "Se han corregido 18 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
   },
   {
    "titulo": "Cómo trasladarlo a la solicitud de la constructora",
@@ -6167,7 +6522,7 @@
   },
   {
    "titulo": "Partidas añadidas",
-   "texto": "2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Latiguillo Cat.6A con conectores IP67 para exterior, 2 m; Adaptador OS2 monomodo LC dúplex con aletas."
+   "texto": "2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas."
   },
   {
    "titulo": "No incluido en el total (opcional)",
@@ -6280,9 +6635,9 @@
  ],
  "notas": [
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
-  "Mediciones revisadas. Se han corregido 18 mediciones y 16 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
+  "Mediciones revisadas. Se han corregido 18 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
-  "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Latiguillo Cat.6A con conectores IP67 para exterior, 2 m; Adaptador OS2 monomodo LC dúplex con aletas.",
+  "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas.",
   "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (17 ud); Repetidor de señal Ajax ReX 2 (3 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
   "Partidas suprimidas. Chasis rack Ekselans CHR TR; Fuente modular Ekselans FA 524 KEY. Están medidas por error (duplicadas o innecesarias) y no se cobran.",
   "Exclusiones. Ayudas de albañilería (rozas, taladros y recibidos, salvo los pasos de forjado de la fibra), canalizaciones no medidas, obra civil y tubo del garaje, alimentación eléctrica hasta racks y SAI, suministro de televisores, cuotas mensuales (CRA de alarmas, SIM de datos, línea de internet), licencias de mantenimiento de software y mantenimiento posterior.",

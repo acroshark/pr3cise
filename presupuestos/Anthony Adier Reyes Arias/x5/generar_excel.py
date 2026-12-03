@@ -321,8 +321,7 @@ for m in materiales:
     if m.get('url'):
         ws_mat.write_url(r, 2, m['url'], st_m_link, string=nombre,
                          tip=(f"Antes: {m.get('nombre_original', '')}"[:250] if m.get('cambio')
-                              else ('Sin ficha verificada: abre una búsqueda del artículo' if m.get('busqueda')
-                                    else f"Abrir en {m.get('proveedor') or 'proveedor'}")))
+                              else f"Ficha y precio en {m.get('proveedor') or 'proveedor'}"))
     else:
         ws_mat.write(r, 2, nombre, st_m_txt)
     if m.get('cambio'):
@@ -344,7 +343,7 @@ for m in materiales:
     ws_mat.write_formula(r, 7, f"=F{r + 1}*G{r + 1}*(1+$H${FILA_IPC + 1})", st_m_eur_b)
     if m.get('pvp'):
         ws_mat.write_number(r, 8, m['pvp'], st_m_eur)
-    ws_mat.write(r, 9, (m.get('proveedor') or '') + (' · precio estimado' if m.get('estimado') else ''), st_m_small)
+    ws_mat.write(r, 9, (m.get('proveedor') or '') + (' · precio estimado' if m.get('estimado') else '') + (f" · {m['sin_ficha']}" if m.get('sin_ficha') else ''), st_m_small)
     total_cells.append(f"H{r + 1}")
     ws_mat.set_row(r, alto(nombre, 62, 12, 16))
     r += 1

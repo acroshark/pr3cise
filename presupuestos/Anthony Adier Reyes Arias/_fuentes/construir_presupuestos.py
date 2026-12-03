@@ -42,18 +42,24 @@ CAT = {
     # --- Canalización y tierras (Saltoki) ---
     'E01': ('Cable de cobre desnudo 50 mm²', 'm', 9.0, 0.35, 'Saltoki'),
     'E02': ('Cable RV-K 0,6/1 kV 1x16 mm²', 'm', 4.2, 0.35, 'Saltoki'),
-    'E03': ('Kit de toma de tierra: pica de cobre 2 m, grapa y caja de seccionamiento con puente de comprobación', 'ud', 55.0, 0.30, 'Saltoki'),
+    'E03A': ('Pica de toma de tierra de cobre 2 m', 'ud', 9.0, 0.05, ''),
+    'E03G': ('Grapa para pica de toma de tierra', 'ud', 1.2, 0.05, ''),
+    'E03B': ('Caja de puente de prueba de tierra', 'ud', 18.0, 0.05, ''),
     'E04': ('Bandeja de rejilla PEMSA Rejiband 100x100 electrocincada (EZ)', 'm', 13.0, 0.50, 'Saltoki'),
     'E05': ('Bandeja de rejilla PEMSA Rejiband 200x100 electrocincada (EZ)', 'm', 18.0, 0.50, 'Saltoki'),
     'E06': ('Bandeja de rejilla PEMSA Rejiband 300x100 electrocincada (EZ)', 'm', 23.0, 0.50, 'Saltoki'),
     'E07': ('Bandeja de rejilla PEMSA Rejiband 400x100 electrocincada (EZ)', 'm', 29.0, 0.50, 'Saltoki'),
     'E08': ('Bandeja de rejilla PEMSA Rejiband 500x100 electrocincada (EZ)', 'm', 35.0, 0.50, 'Saltoki'),
-    'E09': ('Soporte de suspensión para Rejiband con varilla roscada y unión rápida', 'ud', 7.0, 0.45, 'Saltoki'),
+    'E09': ('Soporte de suspensión para Rejiband', 'ud', 7.0, 0.45, ''),
+    'E09B': ('Varilla roscada M10 de 1 m', 'ud', 6.0, 0.40, ''),
     'E10': ('Cable de cobre desnudo 6 mm² (tierra de bandeja)', 'm', 1.4, 0.35, 'Saltoki'),
     'E11': ('Tubo corrugado reforzado libre de halógenos M25', 'm', 1.1, 0.40, 'Saltoki'),
     'E12': ('Caja de empotrar universal para mecanismo', 'ud', 0.8, 0.35, 'Saltoki'),
-    'E13': ('Schneider NEW UNICA: adaptador RJ45, bastidor de zamak y marco 1 elemento', 'ud', 12.0, 0.40, 'Saltoki'),
-    'E14': ('Toma TV+FM/SAT separada Televés 5226 con embellecedor NEW UNICA', 'ud', 17.0, 0.35, 'Saltoki'),
+    'E13A': ('Toma RJ45 Cat.6A NEW UNICA', 'ud', 11.0, 0.05, ''),
+    'E13B': ('Bastidor NEW UNICA 1 elemento', 'ud', 2.0, 0.45, ''),
+    'E13C': ('Marco NEW UNICA 1 elemento', 'ud', 6.0, 0.45, ''),
+    'E14A': ('Toma TV+FM/SAT separada Televés 5226', 'ud', 9.0, 0.40, ''),
+    'E14B': ('Carátula R-TV/SAT NEW UNICA', 'ud', 6.0, 0.45, ''),
     'E15': ('Cable coaxial Televés T100 libre de halógenos', 'm', 1.2, 0.35, 'Saltoki'),
     'E16': ('Conector F de compresión para cable T100', 'ud', 0.8, 0.35, 'Saltoki'),
     'E17': ('Cable apantallado J-H(St)H 4x2x0,8 libre de halógenos', 'm', 2.0, 0.40, 'Saltoki'),
@@ -68,11 +74,14 @@ CAT = {
     'B02': ('Cable de fibra OS2 8 fibras monomodo armado (Openetics 05212)', 'm', 2.8, 0.35, 'Openetics'),
     'B03': ('Cable de fibra OM4 8 fibras interior armado dieléctrico (Openetics 05152)', 'm', 3.4, 0.35, 'Openetics'),
     'B04': ('Conector keystone RJ45 Cat.6A UTP tool-less (Openetics 5854)', 'ud', 9.5, 0.35, 'Openetics'),
-    'B05': ('Placa frontal 45x45 para 1 RJ45 con soporte y marco', 'ud', 4.0, 0.35, 'Openetics'),
+    'B05A': ('Placa 45x45 para 1 keystone', 'ud', 1.0, 0.0, ''),
+    'B05B': ('Marco para módulos de 45 mm', 'ud', 2.0, 0.0, ''),
     'B06': ('Caja de superficie 45x45', 'ud', 4.5, 0.35, 'Openetics'),
-    'B07': ('Caja mural de superficie IP66-IK08 con placa IP67 para conector RJ45', 'ud', 35.0, 0.35, 'Openetics'),
+    'B07': ('Conector RJ45 Cat.6A IP67 con tapa', 'ud', 8.0, 0.0, ''),
+    'B07B': ('Caja estanca de superficie', 'ud', 1.0, 0.0, ''),
     'B08': ('Latiguillo Cat.6A U/UTP LSZH 2 m (interior)', 'ud', 7.0, 0.35, 'Openetics'),
-    'B09': ('Latiguillo Cat.6A U/UTP IP67 para exterior 2 m (Openetics 67202)', 'ud', 26.0, 0.35, 'Openetics'),
+    'B09': ('Latiguillo Cat.6A de exterior', 'ud', 5.0, 0.0, ''),
+    'B09K': ('Tapa IP67 roscada para conector RJ45', 'ud', 2.5, 0.0, ''),
     'B10': ('Latiguillo Cat.6A U/UTP LSZH 1 m (parcheo en rack)', 'ud', 5.5, 0.35, 'Openetics'),
     'B11': ('Pigtail OS2 9/125 LC 1 m (Openetics 50567)', 'ud', 4.5, 0.35, 'Openetics'),
     'B12': ('Pigtail OM4 50/125 LC/UPC LSZH 1 m (Openetics 50575)', 'ud', 5.5, 0.35, 'Openetics'),
@@ -137,7 +146,11 @@ CAT = {
     'T01': ('Antena UHF Ekselans EK BLUE (LTE2, filtro 5G)', 'ud', 38.0, 0.30, ''),
     'T02': ('Antena FM circular Ekselans FM IN', 'ud', 14.0, 0.30, ''),
     'T03': ('Antena DAB Ekselans DAB IN', 'ud', 14.0, 0.30, ''),
-    'T04': ('Mástil 3 m Ø45 y torreta autoestable serie 180 (Televés 3010, 3029/3031/3032/3038)', 'ud', 480.0, 0.35, 'Saltoki'),
+    'T04A': ('Mástil Televés 3010 de 3 m', 'ud', 30.0, 0.05, ''),
+    'T04B': ('Herraje Televés 3029 para torre 180', 'ud', 36.0, 0.05, ''),
+    'T04C': ('Tramo intermedio torre 180 Televés 3031', 'ud', 200.0, 0.05, ''),
+    'T04D': ('Tramo superior torre 180 Televés 3032', 'ud', 200.0, 0.05, ''),
+    'T04E': ('Base torre 180 Televés 3038', 'ud', 43.0, 0.05, ''),
     'T05A': ('Amplificador Televés T12 FM 508212', 'ud', 115.0, 0.35, 'Saltoki'),
     'T05B': ('Amplificador Televés T12 DAB 509912', 'ud', 115.0, 0.35, 'Saltoki'),
     'T05C': ('Amplificador monocanal Televés T12 UHF 509812', 'ud', 110.0, 0.35, 'Saltoki'),
@@ -244,19 +257,12 @@ def material(clave):
     neto = p.get('neto')
     if neto is None:
         neto = round(pvp * (1 - p.get('descuento', dto_est)), 2)
+    # 03/12/2026 - Solo fichas de producto comprobadas, con precio visible.
+    # Nunca categorías, búsquedas ni fichas de fabricante sin precio: si no hay
+    # ficha, el artículo va sin enlace y con el motivo.
     url = p.get('url', '')
     proveedor = p.get('proveedor') or prov
     busqueda = False
-    if not url and not clave.startswith(('MO', 'S0', 'LEG', 'SUB', 'MQ')):
-        # Sin ficha verificada: el nombre enlaza a una búsqueda del artículo
-        # (en Saltoki si es material eléctrico) para que se pueda localizar.
-        from urllib.parse import quote_plus
-        texto = desc.split(' (')[0]
-        if proveedor == 'Saltoki' and SALTOKI_BUSQUEDA:
-            url = SALTOKI_BUSQUEDA.format(quote_plus(texto))
-        else:
-            url = 'https://www.google.com/search?q=' + quote_plus(texto + ' precio')
-        busqueda = True
     return {
         'desc': p.get('desc', desc),
         'ud': ud,
@@ -267,6 +273,9 @@ def material(clave):
         'proveedor': proveedor,
         'ref_proveedor': p.get('ref', ''),
         'estimado': clave not in PRECIOS or p.get('estimado', False),
+        'sin_ficha': '' if url else (p.get('sin_ficha') or ('Partida alzada: no es un producto concreto.' if clave == 'E21' else 'Servicio: no tiene ficha de producto.')),
+        'nombre_original': p.get('nombre_original', ''),
+        'motivo_cambio': p.get('motivo_cambio', ''),
     }
 
 
@@ -304,11 +313,11 @@ def partidas_comunes(E):
     a = L.append
     # ---------------- 01 CANALIZACIÓN ----------------
     a(P('01', '2.3.1.4', '3d3tt16.01.04', 'ud', 'Puesta a tierra de la instalación de comunicaciones', 1,
-        [('E01', 25), ('E02', 20), ('E03', 2), ('E21', 10), ('MO01', 8), ('MO02', 8)],
+        [('E01', 25), ('E02', 20), ('E03A', 2), ('E03G', 2), ('E03B', 2), ('E21', 10), ('MO01', 8), ('MO02', 8)],
         long_desc='Conductor de cobre desnudo de 50 mm², línea principal RV-K 0,6/1 kV, electrodo de puesta a tierra según configuración UNESA, 2 puentes de comprobación y cajas de seccionamiento, accesorios de unión, fijación y montaje; instalada.'))
     for (orden, codigo, ancho, clave, mo) in E['bandejas']:
         a(P('01', orden, codigo, 'm', f'Bandeja de rejilla Rejiband {ancho}x100', E['bandeja_' + ancho],
-            [(clave, 1.03), ('E09', 0.7), ('E10', 1.05), ('E21', 0.25), ('MO01', mo), ('MO02', mo)],
+            [(clave, 1.03), ('E09', 0.7), ('E09B', 0.7), ('E10', 1.05), ('E21', 0.25), ('MO01', mo), ('MO02', mo)],
             long_desc=f'Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) {ancho}x100 con parte proporcional de accesorios y soportes de suspensión cada 1,5 m, incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.'))
     a(P('01', E['punto_orden'], '3d3tt16.01.09', 'ud', 'Punto de canalización de comunicaciones', E['puntos'],
         [('E11', 8.4), ('E12', 1), ('E21', 0.5), ('MO01', 0.3), ('MO02', 0.3)],
@@ -321,27 +330,29 @@ def partidas_comunes(E):
         motivo='Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma.',
         long_desc='Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Openetics o equivalente, clase Cca (EN 50575), LSZH; instalado, conexionado, etiquetado, verificado y certificado. Incluye un 5 % de recortes.'))
     a(P('02', E['o']['toma_meca'], '3d3tt16.02.04', 'ud', 'Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos', E['toma_meca'],
-        [('B04', 1), ('B05', 1), ('E21', 0.2), ('MO01', 0.25)],
+        [('B04', 1), ('B05A', 1), ('B05B', 1), ('E21', 0.2), ('MO01', 0.25)],
         long_desc='Toma PAR con 1 base RJ45 UTP Cat.6A 45x45 (keystone tool-less) y frontal 45x45 en la caja de mecanismos del capítulo de electricidad; instalada, conexionada, etiquetada, verificada y certificada.'))
     a(P('02', E['o']['toma_ind'], '3d3tt16.02.05', 'ud', 'Toma RJ45 Cat.6A UTP en caja independiente', E['toma_ind'],
-        [('B04', 1), ('B05', 1), ('B06', 1), ('E21', 0.2), ('MO01', 0.3)],
+        [('B04', 1), ('B05A', 1), ('B05B', 1), ('B06', 1), ('E21', 0.2), ('MO01', 0.3)],
         long_desc='Toma PAR con 1 base RJ45 UTP Cat.6A 45x45, soporte, marco y frontal 45x45 en caja de superficie independiente; instalada, conexionada, etiquetada, verificada y certificada.'))
-    a(P('02', E['o']['toma_ip66'], '3d3tt16.02.06', 'ud', 'Toma RJ45 Cat.6A UTP en caja mural IP66', E['toma_ip66'],
-        [('B04', 1), ('B07', 1), ('E21', 0.3), ('MO01', 0.45)],
+    a(P('02', E['o']['toma_ip66'], '3d3tt16.02.06', 'ud', 'Toma RJ45 Cat.6A con conector IP67 en caja estanca', E['toma_ip66'],
+        [('B07', 1), ('B07B', 1), ('E21', 0.3), ('MO01', 0.45)],
         titulo_original='Toma PAR RJ45 FTP Cat.6A en Caja Mural IP66',
-        motivo='Se cambia la base FTP (apantallada) por UTP: todo el cable medido es U/UTP y una base apantallada sin cable apantallado no aporta nada.' + E.get('motivo_ip66_extra', ''),
-        long_desc='Toma PAR con 1 base RJ45 UTP Cat.6A (keystone tool-less) en caja mural de superficie IP66-IK08 con placa de montaje y tapón IP67; instalada, conexionada, etiquetada, verificada y certificada.'))
-    a(P('02', E['o']['toma_hab'], '3d3tt16.02.07', 'ud', 'Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)', E['toma_hab'],
-        [('E13', 1), ('E12', 1), ('E21', 0.2), ('MO01', 0.3)],
+        motivo='Todo el cable medido es U/UTP, así que la pantalla de una base FTP no se puede conectar a tierra y no aporta nada. El único conector Cat.6A IP67 con precio público es apantallado (STP): funciona igual con cable UTP. No hay caja IP66 para RJ45 con precio público; se usa una caja estanca IP65/IK08, y la estanqueidad la da el conector IP67 con su tapa.' + E.get('motivo_ip66_extra', ''),
+        long_desc='Toma con conector RJ45 Cat.6A industrial IP67 con tapa, en caja estanca de superficie IP65/IK08; instalada, conexionada, etiquetada, verificada y certificada.'))
+    a(P('02', E['o']['toma_hab'], '3d3tt16.02.07', 'ud', 'Toma RJ45 Cat.6A en mecanismo NEW UNICA (habitaciones)', E['toma_hab'],
+        [('E13A', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('E21', 0.2), ('MO01', 0.3)],
+        titulo_original='Toma PAR RJ45 UTP Cat.6A Mecanismo en Habitaciones (NEW ÚNICA)',
+        motivo='Schneider no vende con precio público una toma Cat.6A UTP para NEW UNICA: la toma Cat.6A de la serie es FTP. Funciona igual con el cable UTP de la medición.',
         long_desc='Toma RJ45 Cat.6A en mecanismo empotrable NEW UNICA (conector incluido), con caja de empotrar, bastidor de zamak, marco y embellecedor libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.'))
     a(P('02', E['o']['lat2'], '3d3tt16.02.08', 'ud', 'Latiguillo Cat.6A U/UTP LSZH 2 m (lado usuario, tomas interiores)', E['tomas_total'],
         [('B08', 1), ('MO01', 0.03)], cant=E['tomas_total'] - E['toma_ip66'],
         motivo=f"El texto de la constructora pide latiguillos «para tomas en exteriores, IP20-IP67» para las {E['tomas_total']} tomas del edificio, pero la referencia que da (Openetics 67202) es un latiguillo normal de interior y Openetics no fabrica latiguillos IP67. Se presupuesta el de interior para las {E['tomas_total'] - E['toma_ip66']} tomas interiores y uno IP67 para las {E['toma_ip66']} tomas IP66 de exterior (partida siguiente).",
         long_desc='Latiguillo RJ45/RJ45 U/UTP Cat.6A de 2 m, LSZH, para conectar equipos en las tomas interiores; instalado.'))
-    a(P('02', None, None, 'ud', 'Latiguillo Cat.6A con conectores IP67 para exterior, 2 m', None,
-        [('B09', 1), ('MO01', 0.05)], cant=E['toma_ip66'], nueva=True,
-        motivo=f"Las {E['toma_ip66']} tomas IP66 de exterior necesitan un latiguillo con conector estanco IP67, que la medición describe pero no mide aparte.",
-        long_desc='Latiguillo RJ45 Cat.6A de 2 m con conectores IP67, resistente a la intemperie y a la radiación UV, PoE, para las tomas IP66; instalado.'))
+    a(P('02', None, None, 'ud', 'Conexión de equipo exterior: latiguillo de exterior con conector IP67', None,
+        [('B09', 1), ('B27', 1), ('B09K', 1), ('MO01', 0.25)], cant=E['toma_ip66'], nueva=True,
+        motivo=f"Las {E['toma_ip66']} tomas de exterior necesitan una conexión estanca, que la medición describe pero no mide aparte. No hay latiguillos con conectores IP67 a la venta con precio público: se usa un latiguillo de exterior y el extremo de la toma se termina con un conector RJ45 de campo dentro de una tapa IP67 roscada.",
+        long_desc='Latiguillo Cat.6A de exterior (cubierta anti-UV) con el extremo de la toma terminado con conector RJ45 de campo y tapa IP67 roscada; instalado.'))
     a(E['lat1'])
     for f in E['pigtails']:
         a(f)
@@ -519,9 +530,10 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
     a(P('06', '2.9.1.8', '3d3tt22.01.08', 'ud', 'Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP', n_d3441,
         [('C10', 1), ('B27', 1), ('E21', 2), ('MO01', 0.9), ('MO02', 0.9)],
         long_desc='Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conector RJ45 de campo. Instalada, orientada y configurada.'))
-    a(P('06', '2.9.1.9', '3d3tt22.01.08B', 'ud', 'Cámara domo Dahua IPC-HDBW5442E-ZE 4 MP', n_d5442,
-        [('C11', 1), ('B27', 1), ('E21', 2), ('MO01', 1.0), ('MO02', 1.0)],
-        long_desc='Cámara domo Dahua IPC-HDBW5442E-ZE, 4 MP WizMind; incluso conector RJ45 de campo. Instalada, orientada y configurada.'))
+    a(P('06', '2.9.1.9', '3d3tt22.01.08B', 'ud', 'Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind', n_d5442,
+        [('C11', 1), ('B27', 1), ('E21', 2), ('MO01', 1.0), ('MO02', 1.0)], titulo_original='Domo IP DAHUA IPC-HDBW5442E-ZE',
+        motivo='El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.',
+        long_desc='Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conector RJ45 de campo. Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.10', '3d3tt22.01.09', 'ud', 'Kit videoportero IP 2 hilos de superficie Dahua KTD01L(S)', 1,
         [('C12', 1), ('E21', 5), ('MO01', 4), ('MO02', 2)],
         long_desc='Kit de videoportero IP 2 hilos de superficie Dahua KTD01L(S) con placa exterior y monitor interior; instalado, conexionado y probado.'))
@@ -583,7 +595,7 @@ def tv_l5():
     L = []
     a = L.append
     a(P('07', '2.9.2.1.1', '3d3tt22.02.02.01', 'ud', 'Sistema de captación RTV (UHF, FM y DAB) con mástil y torreta', 1,
-        [('T01', 1), ('T02', 1), ('T04', 1), ('E15', 40), ('E16', 6), ('E21', 10), ('MO01', 10), ('MO02', 10)],
+        [('T01', 1), ('T02', 1), ('T04A', 1), ('T04B', 1), ('T04C', 1), ('T04D', 1), ('T04E', 1), ('E15', 40), ('E16', 6), ('E21', 10), ('MO01', 10), ('MO02', 10)],
         long_desc='Antena UHF Ekselans EK BLUE y antena combinada FM + DAB Ekselans (equivalentes a las Televés de la medición), mástil de 3 m Ø45 y torreta autoestable serie 180, incluso cable coaxial hasta la cabecera; instalado.'))
     a(P('07', '2.9.2.1.2', '3d3tt22.02.02.03', 'ud', 'Equipo de cabecera terrestre Televés T12', 1,
         [('T05A', 1), ('T05C', 10), ('T05D', 1), ('T05E', 1), ('T18', 6), ('E16', 30), ('E21', 5), ('MO01', 6)],
@@ -593,7 +605,7 @@ def tv_l5():
     a(P('07', '2.9.2.1.3', '3d3tt22.02.02.09', 'ud', 'Punto de distribución a toma de TV', 1,
         [('E15', 25), ('E11', 25), ('E16', 2), ('MO01', 1), ('MO02', 1)]))
     a(P('07', '2.9.2.1.4', '3d3tt22.02.02.10', 'ud', 'Toma TV+FM/SAT empotrable NEW UNICA antracita', 1,
-        [('E14', 1), ('E12', 1), ('MO01', 0.4)]))
+        [('E14A', 1), ('E14B', 1), ('E12', 1), ('MO01', 0.4)]))
     a(P('07', '2.9.2.1.5', '3d3tt22.02.02.11', 'ud', 'Red de distribución vertical de TV (todo el edificio)', 1,
         [('E15', 60), ('T21', 6), ('T18', 6), ('E16', 20), ('E21', 10), ('MO01', 6), ('MO02', 6)],
         motivo='Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (red de datos), así que se presupuesta solo el coaxial hasta la cabecera y las zonas comunes: 60 m de T100 y 6 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.',
@@ -622,7 +634,7 @@ def tv_x5():
     L = []
     a = L.append
     a(P('07', '2.9.2.1.1', '3d3tt22.02.02.01', 'ud', 'Sistema de captación RTV (UHF, FM y DAB) con mástil y torreta', 1,
-        [('T01', 1), ('T02', 1), ('T04', 1), ('E15', 40), ('E16', 6), ('E21', 10), ('MO01', 10), ('MO02', 10)],
+        [('T01', 1), ('T02', 1), ('T04A', 1), ('T04B', 1), ('T04C', 1), ('T04D', 1), ('T04E', 1), ('E15', 40), ('E16', 6), ('E21', 10), ('MO01', 10), ('MO02', 10)],
         motivo='La descripción mezcla referencias de mástil y torreta de Televés con antenas Ekselans. Se presupuestan las antenas Ekselans indicadas y un conjunto de mástil y torreta equivalente.',
         long_desc='Antena UHF Ekselans EK BLUE y antena combinada FM + DAB Ekselans (en lugar de las FM IN y DAB IN separadas); mástil de 3 m Ø45 y torreta autoestable serie 180, incluso cable coaxial hasta la cabecera; instalado.'))
     a(P('07', '2.9.2.1.2', '3d3tt22.02.02.03', 'ud', 'Equipo de cabecera terrestre (transmodulador CM 8SH-TC en chasis común)', 1,
@@ -632,7 +644,7 @@ def tv_x5():
     a(P('07', '2.9.2.1.3', '3d3tt22.02.02.09', 'ud', 'Punto de distribución a toma de TV', 1,
         [('E15', 25), ('E11', 25), ('E16', 2), ('MO01', 1), ('MO02', 1)]))
     a(P('07', '2.9.2.1.4', '3d3tt22.02.02.10', 'ud', 'Toma TV+FM/SAT empotrable NEW UNICA antracita', 1,
-        [('E14', 1), ('E12', 1), ('MO01', 0.4)]))
+        [('E14A', 1), ('E14B', 1), ('E12', 1), ('MO01', 0.4)]))
     a(P('07', '2.9.2.1.5', '3d3tt22.02.02.11', 'ud', 'Red de distribución vertical de TV (todo el edificio)', 1,
         [('E15', 80), ('T21', 9), ('T18', 9), ('E16', 30), ('E21', 12), ('MO01', 8), ('MO02', 8)],
         motivo='Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (156 Smart TV configuradas), así que se presupuesta solo el coaxial vertical y de zonas comunes: 80 m de T100 y 9 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.',
@@ -784,9 +796,14 @@ def construir(EDIF):
                 reg['estimado'] = True
             if m['busqueda']:
                 reg['busqueda'] = True
-            if k in CAMBIOS:
+            if m['nombre_original']:
+                reg['cambio'] = True
+                reg['nombre_original'], reg['motivo_cambio'] = m['nombre_original'], m['motivo_cambio']
+            elif k in CAMBIOS:
                 reg['cambio'] = True
                 reg['nombre_original'], reg['motivo_cambio'] = CAMBIOS[k]
+            if m['sin_ficha']:
+                reg['sin_ficha'] = m['sin_ficha']
             dataMaterial.append(reg)
     capitulos = {k: v for k, v in CAPITULOS.items() if any(it['cap'] == k for it in dataCoste)}
     return dataCoste, dataMaterial, capitulos, {'h_tec': h_tec, 'h_aux': h_aux, 'meses': meses_obra, 'furgos': furgos}
