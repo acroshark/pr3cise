@@ -20,6 +20,7 @@
   "GG": 0.15,
   "BI": 0.08,
   "IVA": 0,
+  "iva_isp": 0.21,
   "mermas": 0,
   "volatilidad": 0,
   "ajuste2023": 0
@@ -5697,7 +5698,7 @@
   },
   {
    "titulo": "IVA",
-   "texto": "Precios sin IVA. Al tratarse de una subcontrata de ejecución de obra para un contratista principal, la factura se emite previsiblemente con inversión del sujeto pasivo (art. 84.Uno.2.º f de la Ley del IVA). Confírmalo con tu asesor."
+   "texto": "La factura va sin IVA, con la mención «inversión del sujeto pasivo»: es una subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio (art. 84.Uno.2.º f de la Ley del IVA), y en ese caso el IVA lo declara la constructora, no el instalador. El tipo que declara es el 21 %: la Agencia Tributaria excluye a las subcontratas del 10 % y, además, un hotel no es vivienda. Si alguna parte no fuera ejecución de obra (por ejemplo, venta de equipos sin instalar), esa parte sí llevaría un 21 % de IVA en factura. Confírmalo con tu asesor."
   },
   {
    "titulo": "Validez",
@@ -5794,7 +5795,7 @@
   "Exclusiones. Ayudas de albañilería (rozas, taladros y recibidos, salvo los pasos de forjado de la fibra), canalizaciones no medidas, obra civil y tubo del garaje, alimentación eléctrica hasta racks y SAI, suministro de televisores, cuotas mensuales (CRA de alarmas, SIM de datos, línea de internet), licencias de mantenimiento de software y mantenimiento posterior.",
   "Partidas a tanto alzado. La red de distribución vertical de TV, la distribución de llamadas de aseos y la semaforización vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán.",
   "Plazo estimado. Unos 3.5 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada.",
-  "IVA. Precios sin IVA. Al tratarse de una subcontrata de ejecución de obra para un contratista principal, la factura se emite previsiblemente con inversión del sujeto pasivo (art. 84.Uno.2.º f de la Ley del IVA). Confírmalo con tu asesor.",
+  "IVA. La factura va sin IVA, con la mención «inversión del sujeto pasivo»: es una subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio (art. 84.Uno.2.º f de la Ley del IVA), y en ese caso el IVA lo declara la constructora, no el instalador. El tipo que declara es el 21 %: la Agencia Tributaria excluye a las subcontratas del 10 % y, además, un hotel no es vivienda. Si alguna parte no fuera ejecución de obra (por ejemplo, venta de equipos sin instalar), esa parte sí llevaría un 21 % de IVA en factura. Confírmalo con tu asesor.",
   "Validez. 30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar; conviene confirmarlos con el distribuidor antes de cerrar el pedido."
  ]
 }

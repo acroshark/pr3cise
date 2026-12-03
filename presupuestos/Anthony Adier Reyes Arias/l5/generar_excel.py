@@ -436,12 +436,30 @@ ws_cli.write(rc, 1, "Resumen económico", F(bold=True, font_size=12, bg_color=BG
 st_s_t = F(font_size=9, color='#AAA', bg_color='white', valign='top', left=1, top=1, right=1, border_color='#EEE')
 st_s_v = F(bold=True, font_size=14, color='#333', bg_color='white', valign='bottom', left=1, bottom=1, right=1, num_format='#,##0.00 €', border_color='#EEE')
 ws_cli.write(rc, 1, "BASE IMPONIBLE", st_s_t)
-ws_cli.write(rc, 2, "SIN IVA (inversión del sujeto pasivo)" if IVA == 0 else f"IVA ({int(round(IVA * 100))}%)", st_s_t)
-ws_cli.write(rc, 3, "TOTAL PRESUPUESTO", st_s_t)
+IVA_ISP = config.get('iva_isp', 0)
+if IVA_ISP:
+    ws_cli.write(rc, 2, f"IVA {int(round(IVA_ISP * 100))} % · inversión del sujeto pasivo", st_s_t)
+    ws_cli.write(rc, 3, "TOTAL A FACTURAR", st_s_t)
+else:
+    ws_cli.write(rc, 2, "SIN IVA" if IVA == 0 else f"IVA ({int(round(IVA * 100))}%)", st_s_t)
+    ws_cli.write(rc, 3, "TOTAL PRESUPUESTO", st_s_t)
 ws_cli.write_formula(rc + 1, 1, f"={base_tec}", st_s_v)
 ws_cli.write_formula(rc + 1, 2, f"=B{rc + 2}*{IVA}", st_s_v)
 ws_cli.write_formula(rc + 1, 3, f"=B{rc + 2}+C{rc + 2}", st_s_v)
-rc += 4
+rc += 2
+if IVA_ISP:
+    st_isp = F(font_size=8, color='#566573', text_wrap=True, valign='top')
+    ws_cli.write(rc, 1, f"IVA que declara la constructora ({int(round(IVA_ISP * 100))} %):", F(font_size=8, bold=True, color='#566573'))
+    ws_cli.write_formula(rc, 2, f"=B{rc}*{IVA_ISP}", F(font_size=8, color='#566573', num_format='#,##0.00 €'))
+    rc += 1
+    txt = ("Subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio: "
+           "inversión del sujeto pasivo (art. 84.Uno.2.º f de la Ley del IVA). La factura va sin IVA, con la mención "
+           f"«inversión del sujeto pasivo», y la constructora declara el IVA al {int(round(IVA_ISP * 100))} % "
+           "(el 10 % no se aplica a las subcontratas).")
+    ws_cli.merge_range(rc, 1, rc, 3, txt, st_isp)
+    ws_cli.set_row(rc, 36)
+    rc += 1
+rc += 2
 
 notas_cli = proyecto.get('notasCliente', [])
 if notas_cli:

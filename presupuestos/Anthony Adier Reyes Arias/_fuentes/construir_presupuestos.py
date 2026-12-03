@@ -798,7 +798,9 @@ if __name__ == '__main__':
         dataCoste, dataMaterial, caps, plazo = construir(E)
         datos = {
             'info': E['info'],
-            'config': {'GG': 0.15, 'BI': 0.08, 'IVA': 0, 'mermas': 0, 'volatilidad': 0, 'ajuste2023': 0},
+            'config': {'GG': 0.15, 'BI': 0.08, 'IVA': 0, 'iva_isp': 0.21, 'mermas': 0, 'volatilidad': 0, 'ajuste2023': 0},
+            # IVA 0 en factura por inversión del sujeto pasivo (art. 84.Uno.2.º f LIVA); la constructora lo declara al 21 %:
+            # el 10 % no se aplica a las subcontratas (AEAT) y un hotel no es vivienda.
             'capitulos': caps,
             'dataCoste': dataCoste,
             'dataMaterial': dataMaterial,

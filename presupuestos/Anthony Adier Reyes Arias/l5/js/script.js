@@ -453,6 +453,8 @@ function renderCliente() {
     // totalVenta ya incluye GG+BI por partida (con bi_modifier individual si lo hay)
     const baseImponible = totalVenta;
     const totalIVA = baseImponible * IVA;
+    // 03/12/2026 - Inversión del sujeto pasivo: la factura va sin IVA y la constructora lo declara a este tipo
+    const ivaISP = (window.budgetData && window.budgetData.config && window.budgetData.config.iva_isp) || 0;
     const totalPEC = baseImponible + totalIVA;
 
     // 03/12/2026 - Notas para el cliente (alcance, exclusiones y revisión de mediciones)
@@ -475,14 +477,16 @@ function renderCliente() {
                     <dd class="font-bold font-mono text-gray-900 text-lg">${EUR.format(baseImponible)}</dd>
                 </div>
                 <div class="bg-gray-50 p-4 rounded-lg">
-                    <dt class="text-gray-500 text-xs uppercase tracking-wider mb-1">${IVA === 0 ? 'SIN IVA' : window.t('client.iva') + ' (' + (IVA * 100) + '%)'}</dt>
+                    <dt class="text-gray-500 text-xs uppercase tracking-wider mb-1">${ivaISP ? 'IVA ' + (ivaISP * 100) + ' % · inversión del sujeto pasivo' : (IVA === 0 ? 'SIN IVA' : window.t('client.iva') + ' (' + (IVA * 100) + '%)')}</dt>
                     <dd class="font-bold font-mono text-gray-700 text-lg">${EUR.format(totalIVA)}</dd>
+                    ${ivaISP ? `<p class="text-[11px] text-gray-500 mt-1 leading-snug">No se cobra en factura: lo declara la constructora (${EUR.format(baseImponible * ivaISP)}).</p>` : ''}
                 </div>
                 <div class="bg-gray-100 p-4 rounded-lg border border-gray-200">
-                    <dt class="text-gray-800 text-xs uppercase tracking-wider mb-1">${window.t('client.total')}</dt>
+                    <dt class="text-gray-800 text-xs uppercase tracking-wider mb-1">${ivaISP ? 'Total a facturar' : window.t('client.total')}</dt>
                     <dd class="font-bold font-mono text-gray-900 text-lg">${EUR.format(totalPEC)}</dd>
                 </div>
             </dl>
+            ${ivaISP ? `<p class="mt-4 text-xs text-gray-500 leading-relaxed">Subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio: se aplica la <strong>inversión del sujeto pasivo</strong> (art. 84.Uno.2.º f de la Ley del IVA). La factura se emite sin IVA, con la mención «inversión del sujeto pasivo», y la constructora declara el IVA al ${ivaISP * 100} % (el tipo reducido del 10 % no se aplica a las subcontratas).</p>` : ''}
         </div>
 
         <div class="mt-8 text-center bg-gray-50 p-6 rounded-xl border border-gray-200 shadow-inner">
