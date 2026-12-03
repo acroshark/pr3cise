@@ -19,6 +19,7 @@
 #   CLAVE_<CLIENTE>          p. ej. CLAVE_REFORMASDIAZAGUADOSL
 # (mayúsculas; todo lo que no sea letra o número pasa a "_").
 # Crear uno:  gh secret set CLAVE_REFORMASDIAZAGUADOSL
+# y añadir su línea en el paso "Preparar contraseñas" (más abajo).
 # Si no existe el secreto, auth.php no se sube y en el servidor se queda el
 # que hubiera (el presupuesto no se rompe; se avisa en el resumen).
 #
@@ -79,8 +80,13 @@ jobs:
           cat /tmp/lista.txt
 
       - name: Preparar contraseñas (clave.php)
+        # Cada secreto de cliente se nombra aquí uno a uno (GitHub bloquea las
+        # acciones que leen todos los secretos de golpe). CLIENTE NUEVO: añade
+        # su línea y crea el secreto con  gh secret set CLAVE_<CLIENTE>
         env:
-          SECRETOS: ${{ toJSON(secrets) }}
+          CLAVE_REFORMASDIAZAGUADOSL: ${{ secrets.CLAVE_REFORMASDIAZAGUADOSL }}
+          CLAVE_INELMASL: ${{ secrets.CLAVE_INELMASL }}
+          CLAVE_DEMO: ${{ secrets.CLAVE_DEMO }}
         run: |
           set -euo pipefail
           : > /tmp/avisos.txt
@@ -92,7 +98,7 @@ jobs:
             norm() { printf '%s' "$1" | tr '[:lower:]' '[:upper:]' | sed 's/[^A-Z0-9]/_/g'; }
             n_obra="CLAVE_$(norm "$rel")"
             n_cliente="CLAVE_$(norm "$cliente")"
-            clave="$(jq -r --arg a "$n_obra" --arg b "$n_cliente" '.[$a] // .[$b] // empty' <<< "$SECRETOS")"
+            clave="${!n_obra:-}"; [ -n "$clave" ] || clave="${!n_cliente:-}"
             if [ -z "$clave" ]; then
               echo "::warning::Sin secreto ${n_obra} ni ${n_cliente}: no se sube ${auth} (se queda el del servidor)"
               echo "- ${rel}: falta el secreto ${n_cliente} (o ${n_obra}); auth.php no se ha subido" >> /tmp/avisos.txt

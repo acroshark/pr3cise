@@ -1148,28 +1148,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // ==========================================
 // DESCARGA EXCEL — Autentica sesión PHP antes de redirigir
-// La contraseña del prompt (D3mo) se usa para autenticar
-// la sesión PHP que protege el endpoint de descarga. 19/05/2026 17:25 - actualizado de Ib1za a D3mo
+// La contraseña del prompt se envía a auth.php, que abre la sesión PHP
+// que protege el endpoint de descarga.
 // ==========================================
 window.descargarExcelConAuth = async function(budgetId) {
     const p = prompt('Ingrese contraseña para generar y descargar Excel:');
     if (p === null) return;                       // usuario canceló
-    if (p !== 'Reformaselmanitas.') {             // 11/06/2026 - contraseña actualizada
-        alert('❌ Contraseña incorrecta');
-        return;
-    }
-
-    // Activar sesión PHP con la contraseña del servidor
+    // La contraseña la comprueba solo el servidor (auth.php); no va en este archivo.
     try {
         const res = await fetch('auth.php', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ password: 'Reformaselmanitas.' }), // 11/06/2026 - contraseña actualizada
+            body: JSON.stringify({ password: p }),
             credentials: 'same-origin'
         });
         const data = await res.json();
         if (!data.success) {
-            alert('❌ Error de autenticación en servidor. Contacte al administrador.');
+            alert('❌ Contraseña incorrecta');
             return;
         }
     } catch (e) {
