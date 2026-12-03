@@ -1,0 +1,3721 @@
+{
+  "info": {
+    "titulo": "División y Reforma Integral de 2 Locales en 8 Viviendas — Urb. Altorreal",
+    "descripcion": "Presupuesto para Reformas Díaz Aguado S.L. — Att.: D. Roberto Emilio Díaz Aguado. Proyecto de adecuación y reforma de 2 locales diáfanos (aprox. 800 m²) divididos en 8 viviendas independientes con distribuidor común en Avda. del Golf nº 5, Urbanización Altorreal, Molina de Segura (Murcia). Incluye tabiquería y techos de pladur a dos caras con aislamiento acústico interior, solados porcelánicos, alicatados, carpinterías con puerta cortafuegos de acceso, fontanería completa con termos ACS y sanitarios, instalación eléctrica detallada estancia por estancia con enchufe en techo de baño, preinstalación/instalación de climatización por splits individuales (no conductos), gestión de residuos y seguridad.",
+    "ubicacion": "Avda. del Golf nº 5, Urb. Altorreal, Molina de Segura (Murcia)",
+    "logo": "assets/img/logo.png",
+    "referencia": "PRE-ALTORREAL-2026-001",
+    "cliente": {
+      "nombre": "Reformas Díaz Aguado S.L. — Att.: Roberto Emilio Díaz Aguado",
+      "nif": "B73274144",
+      "direccion": "Murcia, Región de Murcia",
+      "telefono": "—",
+      "email": "—"
+    }
+  },
+  "config": {
+    "GG": 0.04,
+    "BI": 0.03,
+    "IVA": 0,
+    "mermas": 2,
+    "volatilidad": 0,
+    "ajuste2023": 0
+  },
+  "notas": [
+    "Presupuesto emitido para Reformas Díaz Aguado S.L., dirigido a D. Roberto Emilio Díaz Aguado.",
+    "El proyecto comprende la división y adecuación integral de dos locales comerciales diáfanos (Locales 1º C y 1º N, con aprox. 800 m² de superficie total) ubicados en Avda. del Golf nº 5, Urbanización Altorreal (Molina de Segura, Murcia), para su transformación en 8 viviendas independientes tipo apartamento (Locales A, B, C, D, E, F, G, H) y un distribuidor común de acceso de 70,92 m² útiles.",
+    "Conforme a los requerimientos técnicos y del cliente: tabiquería y trasdosados ejecutados en placas de yeso laminado (PLADUR) a DOS CARAS con estructura metálica y aislamiento acústico de lana mineral en su interior, con placa hidrófuga en baños.",
+    "Instalación eléctrica ejecutada con mecanismos de primera calidad desglosados estancia por estancia según indicación expresa: Salón/Comedor (8 tomas de enchufe), Cocina (3 tomas en encimera + 10 tomas fijas para grandes electrodomésticos), Dormitorio Principal (8 tomas), Dormitorio Secundario (4 tomas), Baño (2 tomas de espejo + toma específica en falso techo para aire acondicionado) y Pasillo/Recibidor (2 tomas). Total tomas de enchufe en viviendas: 304 unidades.",
+    "La climatización se proyecta mediante equipos individuales tipo SPLIT bomba de calor inverter (NO por conductos, conforme a instrucciones de la propiedad), con alimentación prevista al enchufe ubicado en techo del baño y desagües de condensados conducidos a la red de evacuación.",
+    "Se incluye puerta cortafuegos de acceso al distribuidor central (EI2 45-C5 / EI-90) y luminarias de emergencia y extintores según exigencias del DB-SI y Plano 04 visado por el Colegio Oficial de Arquitectos de Murcia.",
+    "Tarifas de mano de obra aplicadas correspondientes al mercado de la Región de Murcia: Oficial 1ª albañilería / pladurista 30 €/h, peón 25 €/h; Oficial 1ª electricista 35 €/h, auxiliar electricista 20 €/h; Oficial 1ª fontanería 35 €/h, auxiliar 20 €/h; Oficial climatización 35 €/h; Oficial pintor 28 €/h; Oficial carpintería 45 €/h, auxiliar 25 €/h.",
+    "Precios unitarios de materiales y suministros tomados con base en las tarifas vigentes negociadas del cliente, con factor de merma estándar del 2% en materiales con unidad métrica (m², ml, kg)."
+  ],
+  "capitulos": {
+    "01": "Trabajos previos, demoliciones y replanteo",
+    "02": "Tabiquería, trasdosados y techos de Pladur con aislamiento acústico",
+    "03": "Revestimientos, alicatados y pavimentos",
+    "04": "Carpintería y cerrajería",
+    "05": "Fontanería, saneamiento y aparatos sanitarios",
+    "06": "Instalación eléctrica, telecomunicaciones e iluminación",
+    "07": "Climatización (splits) y ventilación",
+    "08": "Gestión de residuos",
+    "09": "Seguridad y salud, control de calidad y legalización"
+  },
+  "dataCoste": [
+    {
+      "id": "01.001",
+      "cap": "01",
+      "ud": "m²",
+      "titulo": "Limpieza inicial, desescombro y preparación de locales diáfanos",
+      "desc": "Limpieza general, desescombro selectivo y preparación de soporte en los dos locales diáfanos.",
+      "cant": 800.0,
+      "mo": 3.75,
+      "mat": 0.1,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.15
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT001",
+          "desc": "Saco de escombros de rafia 50 l",
+          "ud": "ud",
+          "rend": 0.05,
+          "precio": 0.85
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT002",
+          "desc": "Pequeño material auxiliar (plásticos, cintas, discos)",
+          "ud": "PA",
+          "rend": 0.01,
+          "precio": 6.0
+        }
+      ],
+      "longDesc": "Limpieza profunda de la superficie de los dos locales existentes en planta primera (368 m² y 362 m² aprox.), retirada de restos existentes, eliminación de elementos no aprovechables, embolsado en sacas de rafia y acopio para carga en contenedor."
+    },
+    {
+      "id": "01.002",
+      "cap": "01",
+      "ud": "m²",
+      "titulo": "Replanteo general de 8 viviendas y distribuidor central",
+      "desc": "Replanteo geométrico con láser de tabiquería, pasillos y distribuidor según plano.",
+      "cant": 800.0,
+      "mo": 3.3,
+      "mat": 0.1,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.06
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.06
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT003",
+          "desc": "Material de replanteo (tiralíneas, pintura spray marcaje)",
+          "ud": "PA",
+          "rend": 0.01,
+          "precio": 10.0
+        }
+      ],
+      "longDesc": "Replanteo y trazado sobre solera y techos mediante estación láser y líneas de azulete de la totalidad de las 8 viviendas (Locales A a H) y el distribuidor común central (70,92 m²), marcando ejes de particiones de pladur, pasos de puertas y líneas de distribución."
+    },
+    {
+      "id": "01.003",
+      "cap": "01",
+      "ud": "ud",
+      "titulo": "Apertura y adecuación de huecos para puertas de acceso a viviendas",
+      "desc": "Apertura y preparación de mochetas para puertas de acceso desde distribuidor central.",
+      "cant": 8,
+      "mo": 95.0,
+      "mat": 17.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 1.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT001",
+          "desc": "Saco de escombros de rafia 50 l",
+          "ud": "ud",
+          "rend": 10,
+          "precio": 0.85
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT004",
+          "desc": "Mortero de cemento M-5 industrial (saco 25 kg)",
+          "ud": "kg",
+          "rend": 50,
+          "precio": 0.18
+        }
+      ],
+      "longDesc": "Apertura o acondicionamiento de los 8 huecos de paso desde el distribuidor común a cada una de las 8 viviendas, formación de jambas y dintel, recibido de premarcos y evacuación de escombro."
+    },
+    {
+      "id": "01.004",
+      "cap": "01",
+      "ud": "pa",
+      "titulo": "Adecuación de solera y rozas para canalizaciones generales",
+      "desc": "Apertura y tapado de rozas en solera para paso de acometidas y bajantes generales.",
+      "cant": 1,
+      "mo": 675.0,
+      "mat": 88.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 10.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 15.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT001",
+          "desc": "Saco de escombros de rafia 50 l",
+          "ud": "ud",
+          "rend": 40,
+          "precio": 0.85
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT004",
+          "desc": "Mortero de cemento M-5 industrial (saco 25 kg)",
+          "ud": "kg",
+          "rend": 300,
+          "precio": 0.18
+        }
+      ],
+      "longDesc": "Trabajos de albañilería para apertura de calos en forjado y rozas en solera para el trazado de instalaciones generales de saneamiento, fontanería y electricidad hacia bajantes y patinillos existentes, con posterior tapado con mortero de alta resistencia."
+    },
+    {
+      "id": "02.001",
+      "cap": "02",
+      "ud": "m²",
+      "titulo": "Tabique Pladur a dos caras (15+15 mm) con aislamiento acústico interior",
+      "desc": "Tabique interior PYL a 2 caras (placa 15 mm a cada cara) sobre montantes de 48 mm con lana mineral interior.",
+      "cant": 420.0,
+      "mo": 33.5,
+      "mat": 24.73,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.7
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT005",
+          "desc": "Placa de yeso laminado Pladur estándar 15 mm",
+          "ud": "m²",
+          "rend": 2.1,
+          "precio": 5.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT006",
+          "desc": "Perfil montante y canal de acero galvanizado 48 mm",
+          "ud": "ml",
+          "rend": 3.8,
+          "precio": 2.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT007",
+          "desc": "Panel de lana mineral acústica/térmica 48-50 mm",
+          "ud": "m²",
+          "rend": 1.05,
+          "precio": 2.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT008",
+          "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 1.1
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT009",
+          "desc": "Tornillería y fijaciones mecánicas para Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Tabique autoportante formado por estructura metálica de perfiles de chapa galvanizada (canales y montantes de 48 mm separados cada 400/600 mm), con aislamiento acústico interior de lana mineral semirrígida de 48 mm (densidad 30 kg/m³), cerrado a ambas caras con una placa de yeso laminado de 15 mm de espesor tipo N/estándar. Totalmente terminado con tratamiento de juntas, pasta y cinta según UNE 102040. Destinado a la distribución interior de las viviendas (salón, cocina, dormitorios y pasillos)."
+    },
+    {
+      "id": "02.002",
+      "cap": "02",
+      "ud": "m²",
+      "titulo": "Tabique Pladur hidrófugo a dos caras (placa verde 15 mm) con aislante acústico",
+      "desc": "Tabique PYL hidrófugo H1 a dos caras con estructura de 48 mm y lana mineral interior para baños y zonas húmedas.",
+      "cant": 160.0,
+      "mo": 36.25,
+      "mat": 28.45,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.75
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT010",
+          "desc": "Placa de yeso laminado Pladur hidrófuga H1 (placa verde) 15 mm",
+          "ud": "m²",
+          "rend": 2.1,
+          "precio": 6.85
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT006",
+          "desc": "Perfil montante y canal de acero galvanizado 48 mm",
+          "ud": "ml",
+          "rend": 3.8,
+          "precio": 2.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT007",
+          "desc": "Panel de lana mineral acústica/térmica 48-50 mm",
+          "ud": "m²",
+          "rend": 1.05,
+          "precio": 2.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT011",
+          "desc": "Pasta de juntas hidrófuga y cinta para zonas húmedas",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 1.35
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT009",
+          "desc": "Tornillería y fijaciones mecánicas para Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Tabique autoportante para recintos húmedos (baños de las 8 viviendas), formado por estructura de montantes y canales galvanizados de 48 mm, alma de lana mineral aislante de 48 mm y revestido a ambas caras con placa de yeso laminado hidrófuga (verde) UNE-EN 520 tipo H1 de 15 mm. Incluye tratamiento especial de juntas hidrófugas."
+    },
+    {
+      "id": "02.003",
+      "cap": "02",
+      "ud": "m²",
+      "titulo": "Tabique separador acústico y EI-90 entre viviendas y zonas comunes (doble placa por cara)",
+      "desc": "Tabique separador acústico reforzado EI-90 con doble placa de 15 mm a cada cara y doble lana mineral (156 mm).",
+      "cant": 310.0,
+      "mo": 53.0,
+      "mat": 54.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 1.1
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT012",
+          "desc": "Placa de yeso laminado Pladur acústica/fuego 15 mm",
+          "ud": "m²",
+          "rend": 4.2,
+          "precio": 6.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT013",
+          "desc": "Doble estructura metálica canales y montantes 48 mm arriostrada",
+          "ud": "ml",
+          "rend": 7.6,
+          "precio": 2.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT007",
+          "desc": "Panel de lana mineral acústica/térmica 48-50 mm",
+          "ud": "m²",
+          "rend": 2.1,
+          "precio": 2.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT008",
+          "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+          "ud": "m²",
+          "rend": 2.0,
+          "precio": 1.1
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT009",
+          "desc": "Tornillería y fijaciones mecánicas para Pladur",
+          "ud": "m²",
+          "rend": 2.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Tabique de separación acústica y sectorización de incendio EI-90 según memoria técnica del proyecto (Tabique PYL 156/600 2LM): doble estructura metálica de 48 mm, doble alma de lana mineral de 48 mm, cerrada a cada cara externa por dos placas de yeso laminado de 15 mm (espesor total terminado 156 mm). Aislamiento acústico > 55 dBA. Separa entre sí las 8 viviendas y las viviendas respecto al distribuidor común."
+    },
+    {
+      "id": "02.004",
+      "cap": "02",
+      "ud": "m²",
+      "titulo": "Trasdosado autoportante perimetral de placas de yeso laminado KNAUF con lana mineral",
+      "desc": "Trasdosado autoportante de fachada y medianeras con lana mineral de 50 mm (medición oficial 556 m²).",
+      "cant": 556.0,
+      "mo": 22.25,
+      "mat": 15.43,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.45
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.35
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT005",
+          "desc": "Placa de yeso laminado Pladur estándar 15 mm",
+          "ud": "m²",
+          "rend": 1.05,
+          "precio": 5.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT006",
+          "desc": "Perfil montante y canal de acero galvanizado 48 mm",
+          "ud": "ml",
+          "rend": 2.2,
+          "precio": 2.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT007",
+          "desc": "Panel de lana mineral acústica/térmica 48-50 mm",
+          "ud": "m²",
+          "rend": 1.05,
+          "precio": 2.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT008",
+          "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 1.1
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT009",
+          "desc": "Tornillería y fijaciones mecánicas para Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Trasdosado autoportante en cerramientos exteriores de fachada y medianeras con sistema KNAUF/Pladur: estructura autoportante de 48 mm, aislamiento de panel semirrígido de lana mineral de 50 mm, una placa de yeso laminado de 15 mm, tornillería y tratamiento completo de juntas. Medición exacta coincidente con Capítulo 3 (partida 3.2) del proyecto visado: 556,00 m²."
+    },
+    {
+      "id": "02.005",
+      "cap": "02",
+      "ud": "m²",
+      "titulo": "Falso techo continuo de Pladur en baños y pasillos (placa hidrófuga en baños)",
+      "desc": "Falso techo continuo suspendido de placas de yeso laminado con perfilería oculta en zonas húmedas y pasos.",
+      "cant": 150.0,
+      "mo": 25.0,
+      "mat": 13.39,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT010",
+          "desc": "Placa de yeso laminado Pladur hidrófuga H1 (placa verde) 15 mm",
+          "ud": "m²",
+          "rend": 1.05,
+          "precio": 6.85
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT014",
+          "desc": "Perfilería de techo continuo TC-47 y horquillas de cuelgue",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT011",
+          "desc": "Pasta de juntas hidrófuga y cinta para zonas húmedas",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 1.35
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT009",
+          "desc": "Tornillería y fijaciones mecánicas para Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Falso techo continuo suspendido mediante estructura metálica oculta con perfiles TC-47 fijados al forjado superior, y placa de yeso laminado de 13/15 mm (hidrófuga verde en baños y estándar en pasillos), con juntas selladas y repasadas para pintar. Permite el paso y ocultación de canalizaciones eléctricas, tuberías y conductos de ventilación."
+    },
+    {
+      "id": "02.006",
+      "cap": "02",
+      "ud": "m²",
+      "titulo": "Falso techo continuo de Pladur en salones, dormitorios y distribuidor",
+      "desc": "Falso techo continuo suspendido de yeso laminado estándar en estancias principales y distribuidor.",
+      "cant": 420.0,
+      "mo": 23.9,
+      "mat": 11.41,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.48
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.38
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT005",
+          "desc": "Placa de yeso laminado Pladur estándar 15 mm",
+          "ud": "m²",
+          "rend": 1.05,
+          "precio": 5.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT014",
+          "desc": "Perfilería de techo continuo TC-47 y horquillas de cuelgue",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT008",
+          "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 1.1
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT009",
+          "desc": "Tornillería y fijaciones mecánicas para Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Falso techo continuo suspendido en salones, dormitorios y zonas de distribuidor para empotramiento de luminarias downlight LED, ocultación de cableados y aislamiento térmico-acústico."
+    },
+    {
+      "id": "02.007",
+      "cap": "02",
+      "ud": "ud",
+      "titulo": "Trampilla de registro registrable en falso techo de baño para acceso a enchufe AA",
+      "desc": "Suministro e instalación de trampilla de registro 20×20 cm en falso techo de baños para acceso a instalaciones y enchufe de AA.",
+      "cant": 8,
+      "mo": 22.5,
+      "mat": 16.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.75
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT015",
+          "desc": "Trampilla de registro de aluminio con placa de yeso 20×20 cm",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 16.5
+        }
+      ],
+      "longDesc": "Trampilla de inspección de aluminio lacado con tapa de placa de yeso laminado de 20×20 cm (o 30×30 cm) instalada en el techo de cada uno de los 8 baños, permitiendo el registro y conexión del enchufe reservado para la climatización y llaves de corte."
+    },
+    {
+      "id": "02.008",
+      "cap": "02",
+      "ud": "ud",
+      "titulo": "Formación de mochetas y cajones de pladur para bajantes y patinillos",
+      "desc": "Cajón vertical de pladur para ocultación de bajantes y columnas de instalaciones en viviendas.",
+      "cant": 16,
+      "mo": 51.0,
+      "mat": 20.98,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 1.2
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.6
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT010",
+          "desc": "Placa de yeso laminado Pladur hidrófuga H1 (placa verde) 15 mm",
+          "ud": "m²",
+          "rend": 1.5,
+          "precio": 6.85
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT006",
+          "desc": "Perfil montante y canal de acero galvanizado 48 mm",
+          "ud": "ml",
+          "rend": 4.0,
+          "precio": 2.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT008",
+          "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 1.1
+        }
+      ],
+      "longDesc": "Mochetas y forrados en L o U de perfiles de pladur hidrófugo con aislamiento acústico interior para la ocultación de bajantes fecales, pluviales y montantes de agua y electricidad en las 8 viviendas."
+    },
+    {
+      "id": "02.009",
+      "cap": "02",
+      "ud": "ml",
+      "titulo": "Guardavivos galvanizados y remate de esquinas en pladur",
+      "desc": "Colocación y empastado de perfil guardavivos metálico en todas las esquinas vistas de pladur.",
+      "cant": 380.0,
+      "mo": 4.5,
+      "mat": 1.92,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.15
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT016",
+          "desc": "Guardavivos metálico galvanizado con perforaciones 2,60 m",
+          "ud": "ml",
+          "rend": 1.05,
+          "precio": 1.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT008",
+          "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+          "ud": "ml",
+          "rend": 1.0,
+          "precio": 0.4
+        }
+      ],
+      "longDesc": "Instalación de perfiles guardavivos metálicos galvanizados en las aristas vivas de tabiques, mochetas y huecos de puertas en las 8 viviendas y distribuidor, fijados y regularizados con pasta de agarre y acabado."
+    },
+    {
+      "id": "03.001",
+      "cap": "03",
+      "ud": "m²",
+      "titulo": "Alicatado cerámico completo en baños (8 baños)",
+      "desc": "Alicatado en paramentos verticales de los 8 baños con gres cerámico de primera calidad y mortero cola C2TE.",
+      "cant": 240.0,
+      "mo": 29.75,
+      "mat": 20.01,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.7
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.35
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT017",
+          "desc": "Baldosa cerámica de gres esmaltado para alicatado de baños",
+          "ud": "m²",
+          "rend": 1.08,
+          "precio": 14.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT018",
+          "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+          "ud": "kg",
+          "rend": 5.0,
+          "precio": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT019",
+          "desc": "Mortero de rejuntado fino antibacteriano CG2WA",
+          "ud": "kg",
+          "rend": 0.5,
+          "precio": 1.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT020",
+          "desc": "Crucetas y cuñas autonivelantes para alicatado",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.7
+        }
+      ],
+      "longDesc": "Alicatado hasta el techo en las paredes de los 8 baños completos (aprox. 30 m² por baño). Incluye preparación del soporte de pladur hidrófugo, extendido de adhesivo cementoso mejorado C2TE con llana dentada, colocación con sistema autonivelante, cortes, ingletes en esquinas y rejuntado con mortero impermeable CG2WA."
+    },
+    {
+      "id": "03.002",
+      "cap": "03",
+      "ud": "m²",
+      "titulo": "Alicatado cerámico en frente y entrepaño de cocina (8 cocinas)",
+      "desc": "Alicatado de la franja de trabajo y zona de cocción en las 8 cocinas (aprox. 6 m² por cocina).",
+      "cant": 48.0,
+      "mo": 27.0,
+      "mat": 19.31,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.65
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.3
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT017",
+          "desc": "Baldosa cerámica de gres esmaltado para alicatado de baños",
+          "ud": "m²",
+          "rend": 1.08,
+          "precio": 14.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT018",
+          "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+          "ud": "kg",
+          "rend": 5.0,
+          "precio": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT019",
+          "desc": "Mortero de rejuntado fino antibacteriano CG2WA",
+          "ud": "kg",
+          "rend": 0.5,
+          "precio": 1.8
+        }
+      ],
+      "longDesc": "Alicatado en zona húmeda y de cocción entre muebles altos y bajos en las 8 cocinas independientes. Incluye adhesivo flexible C2TE y rejuntado anti-grasa."
+    },
+    {
+      "id": "03.003",
+      "cap": "03",
+      "ud": "m²",
+      "titulo": "Pavimento de gres porcelánico rectificado en las 8 viviendas",
+      "desc": "Solado porcelánico rectificado en estancias completas de las 8 viviendas (superficie útil total 506,86 m²).",
+      "cant": 506.86,
+      "mo": 28.0,
+      "mat": 25.21,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.6
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT021",
+          "desc": "Pavimento gres porcelánico rectificado 60×60 cm 1ª calidad",
+          "ud": "m²",
+          "rend": 1.08,
+          "precio": 18.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT018",
+          "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+          "ud": "kg",
+          "rend": 6.0,
+          "precio": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT019",
+          "desc": "Mortero de rejuntado fino antibacteriano CG2WA",
+          "ud": "kg",
+          "rend": 0.6,
+          "precio": 1.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT020",
+          "desc": "Crucetas y cuñas autonivelantes para alicatado",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.85
+        }
+      ],
+      "longDesc": "Suministro y colocación de pavimento de gres porcelánico rectificado de primera calidad en salones, cocinas, dormitorios, baños y pasillos de las 8 viviendas (Locales A a H). Colocación en capa fina con mortero cola flexible C2TE, empleo de campanas y calzos autonivelantes para planimetría perfecta y rejuntado fino."
+    },
+    {
+      "id": "03.004",
+      "cap": "03",
+      "ud": "m²",
+      "titulo": "Pavimento porcelánico de alto tránsito en Distribuidor central",
+      "desc": "Solado de alto tránsito clase 2/3 en pasillo común central y accesos (70,92 m² útiles según proyecto).",
+      "cant": 70.92,
+      "mo": 28.0,
+      "mat": 27.06,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.6
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT022",
+          "desc": "Pavimento porcelánico antideslizante alto tránsito para distribuidor",
+          "ud": "m²",
+          "rend": 1.08,
+          "precio": 21.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT018",
+          "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+          "ud": "kg",
+          "rend": 6.0,
+          "precio": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT019",
+          "desc": "Mortero de rejuntado fino antibacteriano CG2WA",
+          "ud": "kg",
+          "rend": 0.6,
+          "precio": 1.8
+        }
+      ],
+      "longDesc": "Solado porcelánico de alta resistencia al desgaste y antideslizante en el distribuidor común de acceso a las 8 viviendas (70,92 m² útiles coincidente con la tabla de superficies del proyecto visado). Recibido con mortero cola C2TE y juntas selladas."
+    },
+    {
+      "id": "03.005",
+      "cap": "03",
+      "ud": "ml",
+      "titulo": "Rodapié porcelánico en zonas secas de viviendas y distribuidor",
+      "desc": "Suministro y colocación de rodapié porcelánico a juego en salones, dormitorios, pasillos y distribuidor.",
+      "cant": 480.0,
+      "mo": 3.6,
+      "mat": 4.09,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 0.12
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT023",
+          "desc": "Rodapié porcelánico a juego canto romo",
+          "ud": "ml",
+          "rend": 1.05,
+          "precio": 3.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT018",
+          "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+          "ud": "kg",
+          "rend": 1.0,
+          "precio": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT019",
+          "desc": "Mortero de rejuntado fino antibacteriano CG2WA",
+          "ud": "kg",
+          "rend": 0.1,
+          "precio": 1.8
+        }
+      ],
+      "longDesc": "Rodapié porcelánico de 8 cm de altura con canto superior biselado o romo, recibido con adhesivo flexible sobre paramentos de pladur y soleras, con ingletes en esquinas y sellado superior."
+    },
+    {
+      "id": "03.006",
+      "cap": "03",
+      "ud": "m²",
+      "titulo": "Pintura plástica lavable mate sobre paramentos y techos de Pladur (1.038,66 m²)",
+      "desc": "Pintura plástica blanca mate a dos manos con imprimación previa en paredes y techos (medición oficial 1.038,66 m²).",
+      "cant": 1038.66,
+      "mo": 7.24,
+      "mat": 1.81,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO10",
+          "desc": "Oficial 1ª pintor",
+          "ud": "h",
+          "precio": 28.0,
+          "rend": 0.18
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO11",
+          "desc": "Ayudante pintor",
+          "ud": "h",
+          "precio": 22.0,
+          "rend": 0.1
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT024",
+          "desc": "Pintura plástica lisa lavable mate color blanco primera calidad (bote 15 l)",
+          "ud": "l",
+          "rend": 0.28,
+          "precio": 3.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT025",
+          "desc": "Imprimación fijadora acrílica al agua para yeso y pladur",
+          "ud": "l",
+          "rend": 0.12,
+          "precio": 2.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT026",
+          "desc": "Material de protección y encintado (plásticos, papel kraft, cinta carrocero)",
+          "ud": "m²",
+          "rend": 1.0,
+          "precio": 0.45
+        }
+      ],
+      "longDesc": "Aplicación de dos manos de pintura plástica lavable de alta opacidad y cubrición en acabado mate antideslumbrante sobre paramentos verticales y techos de pladur, previa mano de imprimación selladora al agua. Incluye lijado fino de juntas, encintado y protección de carpinterías y suelos. Medición exacta coincidente con el Capítulo 3 (partida 3.1) del proyecto visado: 1.038,66 m²."
+    },
+    {
+      "id": "04.001",
+      "cap": "04",
+      "ud": "ud",
+      "titulo": "Block de puerta cortafuegos de madera EI2 45-C5 para acceso a distribuidor general",
+      "desc": "Puerta cortafuegos homologada de madera EI2 45-C5 según proyecto visado y plano DB-SI (1 ud).",
+      "cant": 1,
+      "mo": 280.0,
+      "mat": 965.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO03",
+          "desc": "Oficial 1ª carpintería",
+          "ud": "h",
+          "precio": 45.0,
+          "rend": 4.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO04",
+          "desc": "Auxiliar carpintería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 4.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT027",
+          "desc": "Block de puerta cortafuegos de madera EI2 45-C5 con cierrapuertas y herrajes",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 940.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT028",
+          "desc": "Espuma de poliuretano cortafuegos B1 y anclajes mecánicos",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 25.0
+        }
+      ],
+      "longDesc": "Suministro e instalación de block de puerta cortafuegos homologada EI2 45-C5 de madera, hoja de espesor nominal con alma ignífuga, cerco perimetral con junta intumescente, manilla con bocallave cortafuegos, cerradura embutida y cierrapuertas hidráulico aéreo normalizado según UNE-EN 1154. Partida coincidente con Capítulo 1 (partida 1.1) del proyecto visado (1,000 ud)."
+    },
+    {
+      "id": "04.002",
+      "cap": "04",
+      "ud": "ud",
+      "titulo": "Puertas interiores de entrada de seguridad a las 8 viviendas",
+      "desc": "Puertas de acceso a cada una de las 8 viviendas desde distribuidor (8 uds según medición oficial).",
+      "cant": 8,
+      "mo": 150.0,
+      "mat": 377.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO03",
+          "desc": "Oficial 1ª carpintería",
+          "ud": "h",
+          "precio": 45.0,
+          "rend": 2.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO04",
+          "desc": "Auxiliar carpintería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 1.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT029",
+          "desc": "Puerta de entrada de seguridad a vivienda de madera con cerradura 3 puntos",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 320.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT030",
+          "desc": "Herrajes de seguridad, mirilla panorámica y manivelas níquel satinado",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 45.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT028",
+          "desc": "Espuma de poliuretano cortafuegos B1 y anclajes mecánicos",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 12.0
+        }
+      ],
+      "longDesc": "Suministro y colocación de puerta de entrada de seguridad a cada una de las 8 viviendas (Locales A a H): hoja de madera maciza o blindada, precerco de acero/madera, cerco y tapajuntas lacados a juego, cerradura de seguridad embutida de tres puntos de anclaje, cilindro de seguridad antitaladro y antibumping con 5 llaves, mirilla gran angular y herrajes inox. Medición oficial Capítulo 1 (partida 1.2): 8,000 ud."
+    },
+    {
+      "id": "04.003",
+      "cap": "04",
+      "ud": "ud",
+      "titulo": "Puertas interiores de paso macizas lacadas en blanco (32 uds)",
+      "desc": "Puertas interiores para dormitorios y baños (4 puertas por vivienda × 8 viviendas = 32 uds).",
+      "cant": 32,
+      "mo": 87.5,
+      "mat": 189.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO03",
+          "desc": "Oficial 1ª carpintería",
+          "ud": "h",
+          "precio": 45.0,
+          "rend": 1.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO04",
+          "desc": "Auxiliar carpintería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT031",
+          "desc": "Puerta de paso interior maciza lacada en blanco 72,5/82,5 cm con cerco y tapajuntas",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 165.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT032",
+          "desc": "Juego de manivelas inox y condena para baño",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 18.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT033",
+          "desc": "Espuma de poliuretano y clavos invisibles para fijación",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 6.5
+        }
+      ],
+      "longDesc": "Suministro y colocación de puertas de paso interiores abatibles: hoja maciza de MDF lacada en blanco de fábrica, cerco extensible con junta de goma fonoaislante, tapajuntas de 70×10 mm, bisagras de pala ancha níquel satinado, juego de manivelas de diseño y pestillo de condena en puertas de baño."
+    },
+    {
+      "id": "04.004",
+      "cap": "04",
+      "ud": "ud",
+      "titulo": "Ajuste, sellado térmico y puesta a punto de carpinterías exteriores de fachada",
+      "desc": "Revisión, sellado y puesta a punto de las ventanas existentes en fachada para las 8 viviendas.",
+      "cant": 16,
+      "mo": 45.0,
+      "mat": 15.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO03",
+          "desc": "Oficial 1ª carpintería",
+          "ud": "h",
+          "precio": 45.0,
+          "rend": 1.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT034",
+          "desc": "Material de sellado perimetral con silicona neutra y ajuste de herrajes",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 15.0
+        }
+      ],
+      "longDesc": "Revisión de cierres, rodamientos y estanqueidad de las carpinterías exteriores existentes en fachada correspondientes a las dependencias de las 8 viviendas, sellado con cordón de silicona neutra exterior e interior y remate de jambas."
+    },
+    {
+      "id": "05.001",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Acometida, colector y contador interior individual por vivienda (8 viviendas)",
+      "desc": "Instalación de llave de corte general de vivienda, contador divisionario y colector para cada vivienda.",
+      "cant": 8,
+      "mo": 145.0,
+      "mat": 113.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 3.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO08",
+          "desc": "Auxiliar fontanero",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT035",
+          "desc": "Colector de acometida, llave de corte de bola 1\", válvula antirretorno y filtro",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 68.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT036",
+          "desc": "Contador de agua individual homologado 1/2\" para vivienda",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 45.0
+        }
+      ],
+      "longDesc": "Derivación particular desde montante general hasta el interior de cada una de las 8 viviendas, con llave de corte general de esfera con palanca, válvula de retención, contador individual homologado y cuadro de distribución con llaves de sectorización para agua fría."
+    },
+    {
+      "id": "05.002",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Red interior completa de fontanería AF+AC en multicapa (8 viviendas)",
+      "desc": "Instalación completa de agua fría y caliente en baño y cocina por cada vivienda en tubería multicapa aislada.",
+      "cant": 8,
+      "mo": 690.0,
+      "mat": 229.4,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 14.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO08",
+          "desc": "Auxiliar fontanero",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 10.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT037",
+          "desc": "Tubería multicapa aislada PE-RT/AL/PE-RT 16-20-25 mm con accesorios press-fitting",
+          "ud": "m",
+          "rend": 45.0,
+          "precio": 3.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT038",
+          "desc": "Llaves de corte de escuadra cromadas 1/2\"-3/8\" con filtro",
+          "ud": "ud",
+          "rend": 8.0,
+          "precio": 6.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT039",
+          "desc": "Abrazaderas isofónicas, tacos y fijaciones para fontanería",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 22.0
+        }
+      ],
+      "longDesc": "Instalación interior completa de fontanería para cada una de las 8 viviendas: distribución de agua fría y agua caliente sanitaria con tubería multicapa aislada de 16, 20 y 25 mm mediante sistema de prensado (press-fitting), para alimentar inodoro, lavabo, ducha, fregadero de cocina, lavadora, lavavajillas y termo eléctrico. Incluye llaves de corte individuales por estancia húmeda."
+    },
+    {
+      "id": "05.003",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Red interior de desagües y saneamiento en PVC insonorizado (8 viviendas)",
+      "desc": "Evacuación de aguas residuales en baño y cocina con derivación a bajantes generales (8 viviendas).",
+      "cant": 8,
+      "mo": 510.0,
+      "mat": 154.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 10.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO08",
+          "desc": "Auxiliar fontanero",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 8.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT040",
+          "desc": "Tubería de PVC serie evacuación insonorizada Ø 40-50-90-110 mm y codos",
+          "ud": "m",
+          "rend": 25.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT041",
+          "desc": "Bote sifónico registrable de PVC extraplano para baño con tapa inox",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 18.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT042",
+          "desc": "Adhesivo de PVC, decapante y abrazaderas de fijación",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 16.0
+        }
+      ],
+      "longDesc": "Red interior de desagües de PVC serie evacuación para cada una de las 8 viviendas: ramales de enlace de inodoro (Ø 90/110), lavabo, ducha, fregadero, lavavajillas y lavadora (Ø 40/50), con botes sifónicos registrables extraplanos con tapa inox para baños, manguetones y conexión a bajantes principales."
+    },
+    {
+      "id": "05.004",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de termo eléctrico 80 l de bajo consumo (8 uds)",
+      "desc": "Termo eléctrico individual de 80 l con kit de seguridad y conexión para ACS en cada vivienda.",
+      "cant": 8,
+      "mo": 87.5,
+      "mat": 243.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 2.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT043",
+          "desc": "Termo eléctrico vertical 80 l clase B de bajo consumo con ánodo de magnesio",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 215.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT044",
+          "desc": "Kit de instalación de termo (válvula de seguridad, latiguillos flexibles inox y manguitos dieléctricos)",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 28.0
+        }
+      ],
+      "longDesc": "Suministro e instalación de termo eléctrico mural vertical de 80 litros de capacidad, resistencia envainada antical, calderín esmaltado al titanio, termostato exterior regulable, válvula de sobrepresión, manguitos electrolíticos antielectrólisis y latiguillos flexibles de acero inoxidable."
+    },
+    {
+      "id": "05.005",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de inodoro de porcelana vitrificada con caída amortiguada (8 uds)",
+      "desc": "Inodoro completo serie confort con mecanismo doble descarga 3/4,5 l y asiento amortiguado.",
+      "cant": 8,
+      "mo": 63.0,
+      "mat": 186.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 1.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT045",
+          "desc": "Inodoro completo porcelana vitrificada blanca cisterna baja salida dual",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 145.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT046",
+          "desc": "Asiento y tapa con bisagras de caída amortiguada",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 32.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT047",
+          "desc": "Llave de corte de escuadra y latiguillo flexible 3/8\"",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 9.5
+        }
+      ],
+      "longDesc": "Inodoro de tanque bajo compacto de porcelana vitrificada blanca, salida dual orientable (suelo/pared), mecanismo de doble descarga economizador 3/4,5 litros, taza adosada a pared, asiento y tapa de urea con caída amortiguada y fácil desmontaje para limpieza."
+    },
+    {
+      "id": "05.006",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de mueble de baño, lavabo cerámico, grifo y espejo LED (8 uds)",
+      "desc": "Conjunto completo de lavabo: mueble suspendido 2 cajones, espejo LED y grifo monomando.",
+      "cant": 8,
+      "mo": 77.0,
+      "mat": 345.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 2.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT048",
+          "desc": "Conjunto mueble de lavabo 60-80 cm 2 cajones con cierre amortiguado y lavabo cerámico",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 230.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT049",
+          "desc": "Espejo con iluminación LED integrada o aplique LED cromado",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 55.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT050",
+          "desc": "Grifo monomando para lavabo cromado con cartucho cerámico y desagüe clicker",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 42.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT051",
+          "desc": "Sifón de botella registrable cromado y válvulas",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 18.0
+        }
+      ],
+      "longDesc": "Suministro e instalación en cada uno de los 8 baños de conjunto de mobiliario de baño formado por mueble suspendido de 60 a 80 cm con dos cajones de extracción total y guías con freno amortiguado, lavabo de porcelana sanitaria integrada, grifería monomando con aireador economizador, válvula click-clack, sifón registrable y espejo con iluminación LED perimetral o aplique superior IP44."
+    },
+    {
+      "id": "05.007",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de plato de ducha de carga mineral extraplano (8 uds)",
+      "desc": "Plato de ducha extraplano de resina con cargas minerales antideslizante clase 3 en 8 baños.",
+      "cant": 8,
+      "mo": 112.5,
+      "mat": 241.25,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 2.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 1.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT052",
+          "desc": "Plato de ducha de carga mineral y resinas antideslizante Clase 3 texturado pizarra",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 195.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT053",
+          "desc": "Válvula de desagüe sifónica de gran caudal con rejilla inox",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 24.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT018",
+          "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+          "ud": "kg",
+          "rend": 25.0,
+          "precio": 0.55
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT054",
+          "desc": "Sellado perimetral con silicona neutra fungicida antimoho",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 8.5
+        }
+      ],
+      "longDesc": "Suministro y colocación de plato de ducha extraplano (dimensiones aprox. 100-120×70-80 cm) fabricado en resina de poliéster y cargas minerales con recubrimiento de gel coat sanitario antibacteriano, textura pizarra y antideslizante Clase 3. Asentado sobre cama de mortero autonivelante, con válvula sifónica horizontal de gran caudal y rejilla inox extraíble."
+    },
+    {
+      "id": "05.008",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de mampara de ducha de vidrio templado 6 mm (8 uds)",
+      "desc": "Mampara de ducha de vidrio de seguridad con tratamiento antical y perfilería de aluminio.",
+      "cant": 8,
+      "mo": 90.0,
+      "mat": 265.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO03",
+          "desc": "Oficial 1ª carpintería",
+          "ud": "h",
+          "precio": 45.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT055",
+          "desc": "Mampara de ducha frontal o angular de vidrio templado 6 mm de seguridad con tratamiento antical",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 220.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT056",
+          "desc": "Perfilería de aluminio anodizado cromado y juntas magnéticas de estanqueidad",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 45.0
+        }
+      ],
+      "longDesc": "Mampara de ducha compuesta por hoja fija y corredera o abatible de vidrio templado de seguridad de 6 mm de espesor con tratamiento antical a ambas caras, perfilería de aluminio con compensación a pared, rodamientos dobles de acero inoxidable y gomas de sellado magnético."
+    },
+    {
+      "id": "05.009",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de conjunto de grifería monomando para ducha (8 uds)",
+      "desc": "Grifería de ducha monomando con barra telescópica, mango hidromasaje y rociador superior.",
+      "cant": 8,
+      "mo": 52.5,
+      "mat": 85.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 1.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT057",
+          "desc": "Conjunto de ducha con grifería monomando, barra deslizante, flexo y rociador antical",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 85.0
+        }
+      ],
+      "longDesc": "Grifería monomando para ducha con cartucho cerámico, conexión excéntrica con embellecedores cromados, barra de ducha de acero inoxidable regulable en altura, teleducha de tres funciones con boquillas antical y flexo reforzado."
+    },
+    {
+      "id": "05.010",
+      "cap": "05",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de grifería monomando de cocina caño alto (8 uds)",
+      "desc": "Grifo monomando de caño alto para fregadero de cocina en las 8 viviendas.",
+      "cant": 8,
+      "mo": 42.0,
+      "mat": 70.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 1.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT058",
+          "desc": "Grifo monomando de cocina de caño alto giratorio cromado",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 52.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT051",
+          "desc": "Sifón de botella registrable cromado y válvulas",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 18.0
+        }
+      ],
+      "longDesc": "Grifo monomando para fregadero de cocina con caño alto giratorio 360°, aireador economizador antical, latiguillos flexibles de conexión certificados y sistema de fijación reforzado."
+    },
+    {
+      "id": "05.011",
+      "cap": "05",
+      "ud": "pa",
+      "titulo": "Pruebas de estanqueidad, purga, timbrado y puesta en carga de fontanería y saneamiento",
+      "desc": "Pruebas hidráulicas reglamentarias según CTE DB-HS 4 y DB-HS 5 en las 8 viviendas.",
+      "cant": 1,
+      "mo": 280.0,
+      "mat": 45.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO07",
+          "desc": "Oficial 1ª fontanero",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 8.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT059",
+          "desc": "Medios de ensayo de presión, manómetros y desinfección de red",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 45.0
+        }
+      ],
+      "longDesc": "Realización de pruebas de estanqueidad manométrica a 10 bar en todas las instalaciones de fontanería, purga y cloración de red, y pruebas de escorrentía en la red de desagües antes del cerramiento de techos y tabiques."
+    },
+    {
+      "id": "06.001",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Cuadro General de Mando y Protección (CGMP) individual por vivienda (8 uds)",
+      "desc": "Cuadro eléctrico individual con IGA, sobretensiones, diferenciales y PIAs para cada una de las 8 viviendas.",
+      "cant": 8,
+      "mo": 207.5,
+      "mat": 273.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 4.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 2.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT060",
+          "desc": "Cuadro empotrado 24-36 módulos con puerta opaca/transparente",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 42.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT061",
+          "desc": "Interruptor General Automático IGA 2P 25A o 32A + Protector Sobretensiones permanentes y transitorias",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 85.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT062",
+          "desc": "Interruptor Diferencial 2P 40A 30mA Clase A inmunizado",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 38.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT063",
+          "desc": "Interruptores Magnetotérmicos PIAs (10A, 16A, 20A, 25A) curvas C",
+          "ud": "ud",
+          "rend": 7.0,
+          "precio": 7.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT064",
+          "desc": "Borneros de tierra, repartidores de fase y pequeño material de conexionado",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 18.0
+        }
+      ],
+      "longDesc": "Suministro y montaje de Cuadro General de Mando y Protección (CGMP) empotrable en cada una de las 8 viviendas (Locales A a H), con aparamenta modular homologada según REBT: IGA omnipolar, protector combinado contra sobretensiones transitorias y permanentes, dos diferenciales de 40A/30mA clase A, y magnetotérmicos individuales para los circuitos C1 (iluminación), C2 (tomas de corriente uso general), C3 (cocina/horno), C4 (lavadora/lavavajillas/termo), C5 (baños y tomas auxiliares cocina), C10 (climatización) y reserva."
+    },
+    {
+      "id": "06.002",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Derivación individual de alimentación desde centralización a cuadro de vivienda (8 uds)",
+      "desc": "Línea de alimentación trifásica/monofásica desde centralización de contadores a cada cuadro de vivienda.",
+      "cant": 8,
+      "mo": 165.0,
+      "mat": 150.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 3.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 3.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT065",
+          "desc": "Tubo corrugado libre de halógenos Ø 32-40 mm reforzado",
+          "ud": "m",
+          "rend": 25.0,
+          "precio": 1.65
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT066",
+          "desc": "Cable unipolar H07Z1-K 1×10 mm² cobre libre de halógenos (Fase, Neutro, Tierra)",
+          "ud": "m",
+          "rend": 75.0,
+          "precio": 1.45
+        }
+      ],
+      "longDesc": "Tendido de derivación individual independiente desde el cuarto de contadores general hasta el CGMP de cada vivienda (8 líneas independientes), formada por conductores de cobre unipolares H07Z1-K de 10 mm² libres de halógenos y baja emisión de humos, bajo tubo protector libre de halógenos de diámetro adecuado según REBT ITC-BT-15."
+    },
+    {
+      "id": "06.003",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Circuito eléctrico e iluminación Salón / Comedor con 8 tomas de enchufe (8 viviendas)",
+      "desc": "Instalación completa de salón: 8 enchufes (zona TV mín. 4, sofás, lectura), luz conmutada y toma TV/datos por vivienda.",
+      "cant": 8,
+      "mo": 380.0,
+      "mat": 161.7,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 8.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 5.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT067",
+          "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+          "ud": "ud",
+          "rend": 8.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT068",
+          "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+          "ud": "ud",
+          "rend": 3.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT069",
+          "desc": "Toma de telecomunicaciones doble (TV-R/SAT + datos RJ45 Cat 6)",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 16.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 40.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 120.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 12.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Instalación eléctrica completa del Salón / Comedor conforme a las especificaciones exactas del cliente: 8 tomas de corriente schuko (distribuidas en mínimo 4 tomas en la zona de televisión, tomas en sofás para lámparas y recarga de móviles, y toma en rincón de lectura), 2 puntos de luz conmutados en accesos, toma de televisión TV-R/SAT y toma de datos RJ45 categoría 6. En total, para las 8 viviendas: 64 tomas de corriente, 16 puntos de luz y 8 tomas dobles de TV/datos."
+    },
+    {
+      "id": "06.004",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Circuito eléctrico Cocina: 3 enchufes encimera + 10 enchufes fijos electrodomésticos (8 viviendas)",
+      "desc": "Instalación completa de cocina: 3 tomas de encimera + 10 tomas para electrodomésticos grandes (13 enchufes por vivienda).",
+      "cant": 8,
+      "mo": 480.0,
+      "mat": 235.6,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 10.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 6.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT067",
+          "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+          "ud": "ud",
+          "rend": 11.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT073",
+          "desc": "Base de enchufe 25A 2P+TT para vitrocerámica y horno",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 12.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT068",
+          "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 55.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 130.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT074",
+          "desc": "Cable unipolar H07Z1-K 4 mm² y 6 mm² para vitrocerámica y horno",
+          "ud": "m",
+          "rend": 40.0,
+          "precio": 0.95
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 14.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Instalación eléctrica completa de Cocina ejecutada rigurosamente con los mecanismos requeridos por el cliente: 3 tomas de corriente en encimera para pequeño electrodoméstico y 10 tomas de corriente fijas independientes para grandes electrodomésticos (nevera, horno, vitrocerámica/inducción en circuito de 25A y cable de 6 mm², lavadora, lavavajillas, campana extractora, microondas, termo eléctrico y tomas auxiliares), más punto de luz general. Total para las 8 viviendas: 24 tomas en encimera y 80 tomas fijas para electrodomésticos (104 enchufes en cocinas)."
+    },
+    {
+      "id": "06.005",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Circuito eléctrico e iluminación Dormitorio Principal con 8 tomas de enchufe (8 viviendas)",
+      "desc": "Dormitorio Principal: 8 tomas de corriente (3 a cada lado de la cama y resto para TV/escritorio) y conmutada de cama.",
+      "cant": 8,
+      "mo": 352.5,
+      "mat": 153.6,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 7.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 4.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT067",
+          "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+          "ud": "ud",
+          "rend": 8.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT068",
+          "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+          "ud": "ud",
+          "rend": 3.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT069",
+          "desc": "Toma de telecomunicaciones doble (TV-R/SAT + datos RJ45 Cat 6)",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 16.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 35.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 110.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 12.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Instalación completa del Dormitorio Principal según indicaciones del cliente: 8 tomas de corriente en total (tres tomas a cada lado del cabecero de la cama para lámparas de noche y cargadores de móvil = 6 tomas, y 2 tomas en paramento enfrentado para televisión o zona de escritorio), punto de luz conmutado desde la entrada y ambos lados de la cama, y toma de antena TV. Total para las 8 viviendas: 64 tomas de corriente en dormitorios principales."
+    },
+    {
+      "id": "06.006",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Circuito eléctrico e iluminación Dormitorio Secundario con 4 tomas de enchufe (8 viviendas)",
+      "desc": "Dormitorio Secundario: 4 tomas de corriente para mesita de noche, mesa de estudio/escritorio o plancha.",
+      "cant": 8,
+      "mo": 235.0,
+      "mat": 87.3,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 5.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 3.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT067",
+          "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+          "ud": "ud",
+          "rend": 4.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT068",
+          "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 25.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 80.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 6.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Instalación eléctrica completa del Dormitorio Secundario conforme a lo solicitado: 4 tomas de corriente (distribuidas para mesita de noche, zona de estudio/escritorio o conexión de plancha), conmutación de alumbrado de cabecero y punto de luz de techo. Total para las 8 viviendas: 32 tomas de corriente en dormitorios secundarios."
+    },
+    {
+      "id": "06.007",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Circuito eléctrico Baño: 2 tomas de enchufe protegidas junto a espejo (8 viviendas)",
+      "desc": "Baño: 2 tomas de corriente estancas IP44 junto a espejo para secador o cepillo eléctrico y punto de luz.",
+      "cant": 8,
+      "mo": 180.0,
+      "mat": 63.45,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 4.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT075",
+          "desc": "Toma de corriente Schuko con tapa estanca IP44 para zonas húmedas",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 7.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT068",
+          "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 20.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 60.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 3.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Instalación eléctrica en Baño respetando los volúmenes de prohibición del REBT ITC-BT-27: 2 tomas de corriente con protección contra humedad IP44 ubicadas junto al mueble y espejo para uso de secador de pelo o cepillo eléctrico, e interruptor para iluminación de techo y espejo. Total para las 8 viviendas: 16 tomas de espejo."
+    },
+    {
+      "id": "06.008",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Toma de enchufe independiente en falso techo de baño para Aire Acondicionado (8 uds)",
+      "desc": "Toma de corriente específica en falso techo de baño con circuito directo C10 desde CGMP para climatización.",
+      "cant": 8,
+      "mo": 70.0,
+      "mat": 36.8,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT067",
+          "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 15.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 45.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Requerimiento especial del cliente: «Habrá que dejarle el enchufe en el techo del baño». Suministro e instalación de toma de corriente schuko 16A empotrada o en caja de superficie en el falso techo registrable de cada uno de los 8 baños, alimentada mediante línea directa independiente desde el magnetotérmico de climatización (C10) del cuadro general, con conductores H07Z1-K de 2,5 mm², para la alimentación eléctrica del equipo de aire acondicionado."
+    },
+    {
+      "id": "06.009",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Circuito eléctrico Pasillo y Recibidor con 2 tomas de enchufe (8 viviendas)",
+      "desc": "Pasillo y Recibidor: 2 tomas de enchufe auxiliares para aspiradora o lámparas y alumbrado conmutado.",
+      "cant": 8,
+      "mo": 135.0,
+      "mat": 63.2,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 3.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 1.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT067",
+          "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 4.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT068",
+          "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+          "ud": "ud",
+          "rend": 2.0,
+          "precio": 4.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 20.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 60.0,
+          "precio": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT072",
+          "desc": "Cajas de mecanismo universales para tabique de Pladur",
+          "ud": "ud",
+          "rend": 4.0,
+          "precio": 0.95
+        }
+      ],
+      "longDesc": "Instalación en Pasillo y Recibidor conforme a especificaciones: 2 tomas de corriente schuko distribuidas estratégicamente para conexión de aspiradora o puntos de luz auxiliares, con sistema de conmutación de cruzamiento para iluminación desde varios accesos. Total para las 8 viviendas: 16 tomas de enchufe."
+    },
+    {
+      "id": "06.010",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Suministro e instalación de luminarias Downlight LED empotrables en viviendas (64 uds)",
+      "desc": "Luminarias empotrables LED de bajo consumo (8 por vivienda: 2 en salón, 2 en cocina, 2 en dormitorios, 1 en baño, 1 en pasillo).",
+      "cant": 64,
+      "mo": 15.75,
+      "mat": 14.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 0.45
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT076",
+          "desc": "Downlight LED circular empotrable 18W-20W aluminio 4000K de alta eficiencia",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 14.5
+        }
+      ],
+      "longDesc": "Suministro y colocación de luminarias empotradas en falso techo tipo Downlight LED extraplano de 18W a 20W, cuerpo de aluminio disipador, driver electrónico no flicker, temperatura de color 4000K neutra y 1600 lúmenes de flujo luminoso. 8 unidades por vivienda (total 64 ud)."
+    },
+    {
+      "id": "06.011",
+      "cap": "06",
+      "ud": "pa",
+      "titulo": "Instalación eléctrica e iluminación en Distribuidor común central con detectores de presencia",
+      "desc": "Alumbrado general LED de zonas comunes con encendido inteligente mediante detectores de presencia 360º.",
+      "cant": 1,
+      "mo": 580.0,
+      "mat": 332.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 12.0
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO06",
+          "desc": "Auxiliar electricista",
+          "ud": "h",
+          "precio": 20.0,
+          "rend": 8.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT076",
+          "desc": "Downlight LED circular empotrable 18W-20W aluminio 4000K de alta eficiencia",
+          "ud": "ud",
+          "rend": 10.0,
+          "precio": 14.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT077",
+          "desc": "Detector de presencia y movimiento por infrarrojos 360º para techo",
+          "ud": "ud",
+          "rend": 3.0,
+          "precio": 28.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT070",
+          "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+          "ud": "m",
+          "rend": 50.0,
+          "precio": 0.72
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT071",
+          "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+          "ud": "m",
+          "rend": 150.0,
+          "precio": 0.45
+        }
+      ],
+      "longDesc": "Instalación eléctrica y alumbrado del distribuidor central y accesos (70,92 m² útiles): luminarias downlight LED empotradas con encendido automatizado mediante detectores de movimiento y presencia por infrarrojos de 360º regulables en tiempo y luminosidad, pulsadores auxiliares y circuito independiente."
+    },
+    {
+      "id": "06.012",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Alumbrado de emergencia LED según DB-SI y Plano 04 (12 uds)",
+      "desc": "Luminarias de emergencia en recorridos de evacuación del distribuidor y salidas según proyecto visado.",
+      "cant": 12,
+      "mo": 28.0,
+      "mat": 22.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 0.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT078",
+          "desc": "Luminaria de emergencia LED no permanente 70-100 lm con batería Ni-Cd 1h",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 22.5
+        }
+      ],
+      "longDesc": "Suministro e instalación de bloques autónomos de iluminación de emergencia LED de 70 a 100 lm con autonomía de 1 hora, conforme al plano visado 04 de Evacuación y DB-SI, ubicados sobre puertas de salida, cambios de dirección del pasillo común y cuadros eléctricos."
+    },
+    {
+      "id": "06.013",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Red de telecomunicaciones interior (ICT), tomas de datos y telefonillo por vivienda (8 uds)",
+      "desc": "Telefonillo/intercomunicador de acceso y distribución interior de datos y telefonía para las 8 viviendas.",
+      "cant": 8,
+      "mo": 105.0,
+      "mat": 67.5,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 3.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT079",
+          "desc": "Kit de telefonillo interfono electrónico mural para vivienda con pulsador en portal",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 48.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT080",
+          "desc": "Cable UTP Cat 6 libre de halógenos y cable manguera para interfono",
+          "ud": "m",
+          "rend": 30.0,
+          "precio": 0.65
+        }
+      ],
+      "longDesc": "Instalación de red de telecomunicaciones interior en cada una de las 8 viviendas con telefonillo interfono mural para control de acceso, conexionado al portal y red interna de datos categoría 6."
+    },
+    {
+      "id": "06.014",
+      "cap": "06",
+      "ud": "ud",
+      "titulo": "Boletines eléctricos oficiales CIE y tramitación ante Industria (8 uds)",
+      "desc": "Certificados de Instalación Eléctrica (CIE) oficiales visados para contratación individual de las 8 viviendas.",
+      "cant": 8,
+      "mo": 87.5,
+      "mat": 75.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 2.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT081",
+          "desc": "Tasas de legalización, visado telemático y certificado oficial CIE",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 75.0
+        }
+      ],
+      "longDesc": "Elaboración de Memoria Técnica de Diseño (MTD), emisión de Certificado de Instalación Eléctrica en Baja Tensión (CIE) individual por cada una de las 8 viviendas, verificación reglamentaria, registro telemático y pago de tasas ante la Dirección General de Industria de la Región de Murcia."
+    },
+    {
+      "id": "07.001",
+      "cap": "07",
+      "ud": "ud",
+      "titulo": "Instalación de climatización individual por sistema Split inverter bomba de calor (8 uds)",
+      "desc": "Equipo Split 1x1 bomba de calor inverter (NO por conductos, según cliente), conexión eléctrica y desagüe (8 uds).",
+      "cant": 8,
+      "mo": 277.5,
+      "mat": 600.6,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO09",
+          "desc": "Oficial 1ª climatización",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 6.5
+        },
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT082",
+          "desc": "Equipo de aire acondicionado Split inverter bomba de calor 3000 frigorías R-32",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 485.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT083",
+          "desc": "Línea frigorífica aislada de cobre 1/4\"-3/8\" con aislamiento térmico de alta densidad",
+          "ud": "m",
+          "rend": 8.0,
+          "precio": 6.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT084",
+          "desc": "Soporte metálico con silentblocks antivibratorios para unidad exterior",
+          "ud": "jgo",
+          "rend": 1.0,
+          "precio": 28.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT085",
+          "desc": "Tubería de desagüe de condensados reforzada Ø 20 mm con sifón",
+          "ud": "m",
+          "rend": 8.0,
+          "precio": 2.2
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT086",
+          "desc": "Canaleta embellecedora y material auxiliar de montaje",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 18.0
+        }
+      ],
+      "longDesc": "Cumpliendo la instrucción expresa del cliente: «Los aires acondicionados no serán por conductos». Suministro e instalación completa de 8 equipos de aire acondicionado con tecnología bomba de calor Inverter (gas ecológico R-32, clase energética A++/A+), compuestos por unidad interior mural de diseño compacto y silencioso (aprox. 3.000 frigorías/h) y unidad exterior sobre soportes con amortiguadores antivibratorios. Incluye línea frigorífica de doble tubo de cobre desoxidadado aislado, canalización de desagüe de condensados hasta la red de evacuación, conexión eléctrica directa a la toma prevista en el techo del baño, vacío de circuito, prueba de estanqueidad y puesta en marcha."
+    },
+    {
+      "id": "07.002",
+      "cap": "07",
+      "ud": "ud",
+      "titulo": "Sistema de ventilación mecánica individual en baños con extractores temporizados (8 uds)",
+      "desc": "Extracción forzada en los 8 baños conforme al CTE DB-HS 3 con compuerta antirretorno.",
+      "cant": 8,
+      "mo": 63.0,
+      "mat": 60.2,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 1.8
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT087",
+          "desc": "Extractor helicoidal de baño temporizado de bajo nivel sonoro con compuerta antirretorno",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 45.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT088",
+          "desc": "Conducto de ventilación de aluminio flexible e incombustible Ø 100-120 mm",
+          "ud": "m",
+          "rend": 4.0,
+          "precio": 3.8
+        }
+      ],
+      "longDesc": "Suministro e instalación de extractor electromecánico helicoidal de bajo nivel sonoro y consumo en cada uno de los 8 baños, con temporizador de desconexión ajustable, compuerta antirretorno para evitar entrada de olores del exterior, y conducto de evacuación hacia conducto general o fachada según CTE DB-HS 3."
+    },
+    {
+      "id": "07.003",
+      "cap": "07",
+      "ud": "ud",
+      "titulo": "Conducto de evacuación para campana extractora de cocina a cubierta (8 uds)",
+      "desc": "Conducto independiente para extracción de humos de campana en cada una de las 8 cocinas.",
+      "cant": 8,
+      "mo": 60.0,
+      "mat": 72.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO01",
+          "desc": "Oficial 1ª albañilería",
+          "ud": "h",
+          "precio": 30.0,
+          "rend": 2.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT089",
+          "desc": "Conducto helicoidal galvanizado incombustible Ø 120-150 mm y sombrero de cubierta",
+          "ud": "m",
+          "rend": 6.0,
+          "precio": 12.0
+        }
+      ],
+      "longDesc": "Canalización individual de evacuación de humos y vapores para campana de cocina de 8 viviendas, ejecutada en conducto rígido o semirrígido metálico incombustible según normativa municipal y CTE."
+    },
+    {
+      "id": "08.001",
+      "cap": "08",
+      "ud": "m³",
+      "titulo": "Clasificación en obra de residuos de la construcción",
+      "desc": "Separación selectiva y acopio de residuos de obra (embalajes, yeso/pladur, maderas, metales y cerámicos).",
+      "cant": 18.0,
+      "mo": 10.0,
+      "mat": 0.85,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.4
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT001",
+          "desc": "Saco de escombros de rafia 50 l",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 0.85
+        }
+      ],
+      "longDesc": "Clasificación en fracciones selectivas a pie de obra de los residuos generados durante la reforma (plásticos, cartón, restos de perfilería metálica, retales de pladur y escombros inertes) según Real Decreto 105/2008 y proyecto visado."
+    },
+    {
+      "id": "08.002",
+      "cap": "08",
+      "ud": "ud",
+      "titulo": "Alquiler, transporte y retirada de contenedores de obra con camión",
+      "desc": "Alquiler y retirada de contenedores de obra de 5 m³ mediante camión portacontenedores a planta de reciclaje.",
+      "cant": 6,
+      "mo": 0.0,
+      "mat": 140.0,
+      "descompuesto": [
+        {
+          "tipo": "mat",
+          "codigo": "MAT090",
+          "desc": "Servicio de contenedor de obra de 5 m³ con transporte y retirada por camión",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 140.0
+        }
+      ],
+      "longDesc": "Suministro, colocación, alquiler y retirada de contenedores metálicos de 5 m³ para transporte de escombros inertes y residuos de construcción desde obra hasta vertedero o centro de reciclaje autorizado."
+    },
+    {
+      "id": "08.003",
+      "cap": "08",
+      "ud": "t",
+      "titulo": "Canon de vertido por entrega de residuos a gestor autorizado",
+      "desc": "Pago de tasas oficiales de vertedero municipal y certificado de gestión ambiental de residuos.",
+      "cant": 35.0,
+      "mo": 0.0,
+      "mat": 16.5,
+      "descompuesto": [
+        {
+          "tipo": "mat",
+          "codigo": "MAT091",
+          "desc": "Canon y tasas de vertedero por tonelada de residuo entregado a gestor autorizado",
+          "ud": "t",
+          "rend": 1.0,
+          "precio": 16.5
+        }
+      ],
+      "longDesc": "Abono del canon de vertido legalmente establecido y obtención de los certificados de correcta gestión medioambiental expedidos por gestor de residuos autorizado de la Región de Murcia."
+    },
+    {
+      "id": "09.001",
+      "cap": "09",
+      "ud": "ud",
+      "titulo": "Extintores portátiles de polvo químico ABC 6 kg según PLANO 04",
+      "desc": "Extintores portátiles de eficacia 21A-113B instalados en distribuidor central según plano visado DB-SI (4 uds).",
+      "cant": 4,
+      "mo": 17.5,
+      "mat": 38.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO05",
+          "desc": "Oficial 1ª electricista",
+          "ud": "h",
+          "precio": 35.0,
+          "rend": 0.5
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT092",
+          "desc": "Extintor de polvo químico seco polivalente ABC 6 kg 21A-113B con soporte mural y manguera",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 38.0
+        }
+      ],
+      "longDesc": "Suministro e instalación en paramentos del distribuidor central de extintores portátiles de polvo seco ABC de 6 kg de agente extintor con eficacia mínima 21A-113B, con manómetro de control de presión, precinto de seguridad, soporte de cuelgue a 1,20 m de altura y señal fotoluminiscente de ubicación, conforme al PLANO 04 de evacuación."
+    },
+    {
+      "id": "09.002",
+      "cap": "09",
+      "ud": "ud",
+      "titulo": "Señalización fotoluminiscente de medios de evacuación según PLANO 04",
+      "desc": "Placas de señalización de salidas de emergencia y recorridos de evacuación según plano DB-SI (8 uds).",
+      "cant": 8,
+      "mo": 6.25,
+      "mat": 12.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 0.25
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT093",
+          "desc": "Señal fotoluminiscente clase A homologada según UNE 23035",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 12.0
+        }
+      ],
+      "longDesc": "Señales fotoluminiscentes de evacuación, dirección de salida y ubicación de medios de protección según norma UNE 23035 y plano visado 04."
+    },
+    {
+      "id": "09.003",
+      "cap": "09",
+      "ud": "pa",
+      "titulo": "Conjunto de sistemas de protección colectiva y señalización de obra",
+      "desc": "Medidas de seguridad colectiva según anejo de seguridad y salud del proyecto (1 ud).",
+      "cant": 1,
+      "mo": 200.0,
+      "mat": 220.0,
+      "descompuesto": [
+        {
+          "tipo": "mo",
+          "codigo": "MO02",
+          "desc": "Peón albañilería",
+          "ud": "h",
+          "precio": 25.0,
+          "rend": 8.0
+        },
+        {
+          "tipo": "mat",
+          "codigo": "MAT094",
+          "desc": "Kit de protecciones colectivas (vallas, cintas de balizamiento, extintores de obra, botiquín)",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 220.0
+        }
+      ],
+      "longDesc": "Instalación y mantenimiento de las protecciones colectivas durante la ejecución de las obras (balizamiento de zonas de acopio, protección de accesos, extintores de obra y botiquín de primeros auxilios) conforme al Anejo de Seguridad y Salud del proyecto visado (Capítulo 6 pág. 21)."
+    },
+    {
+      "id": "09.004",
+      "cap": "09",
+      "ud": "ud",
+      "titulo": "Conjunto de equipos de protección individual (EPIs)",
+      "desc": "Dotación de equipos de protección individual para el personal de obra (3 lotes según medición oficial).",
+      "cant": 3,
+      "mo": 0.0,
+      "mat": 125.0,
+      "descompuesto": [
+        {
+          "tipo": "mat",
+          "codigo": "MAT095",
+          "desc": "Equipos de protección individual homologados (cascos, botas de seguridad S3, guantes, gafas y mascarillas)",
+          "ud": "ud",
+          "rend": 1.0,
+          "precio": 125.0
+        }
+      ],
+      "longDesc": "Dotación reglamentaria de EPIs para los trabajadores adscritos a la obra según el pliego de condiciones técnicas y Capítulo 6 de mediciones (3 uds)."
+    },
+    {
+      "id": "09.005",
+      "cap": "09",
+      "ud": "pa",
+      "titulo": "Control de calidad y ensayos de instalaciones y materiales",
+      "desc": "Ensayos reglamentarios según Plan de Control de Calidad del proyecto visado (1 ud).",
+      "cant": 1,
+      "mo": 0.0,
+      "mat": 210.0,
+      "descompuesto": [
+        {
+          "tipo": "mat",
+          "codigo": "MAT096",
+          "desc": "Ensayos de laboratorio acreditado, probetas de mortero y comprobación de puesta a tierra",
+          "ud": "PA",
+          "rend": 1.0,
+          "precio": 210.0
+        }
+      ],
+      "longDesc": "Pruebas de control de calidad sobre materiales (adhesivos cementosos, placas de pladur), ensayos de aislamiento acústico y comprobaciones de resistencia de toma de tierra y disparo de diferenciales según Capítulo 5 de mediciones oficiales (1,000 ud)."
+    }
+  ],
+  "dataMaterial": [
+    {
+      "id": "TIT-MO",
+      "desc": "MANO DE OBRA Y RENDIMIENTOS (TARIFAS VIGENTES)",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MO01",
+      "desc": "Oficial 1ª albañilería / montador pladur",
+      "ud": "h",
+      "cant": 0,
+      "precio": 30.0,
+      "pvp": 30.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO02",
+      "desc": "Peón albañilería / ayudante montador",
+      "ud": "h",
+      "cant": 0,
+      "precio": 25.0,
+      "pvp": 25.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO03",
+      "desc": "Oficial 1ª carpintería",
+      "ud": "h",
+      "cant": 0,
+      "precio": 45.0,
+      "pvp": 45.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO04",
+      "desc": "Auxiliar carpintería",
+      "ud": "h",
+      "cant": 0,
+      "precio": 25.0,
+      "pvp": 25.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO05",
+      "desc": "Oficial 1ª electricista",
+      "ud": "h",
+      "cant": 0,
+      "precio": 35.0,
+      "pvp": 35.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO06",
+      "desc": "Auxiliar electricista",
+      "ud": "h",
+      "cant": 0,
+      "precio": 20.0,
+      "pvp": 20.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO07",
+      "desc": "Oficial 1ª fontanero",
+      "ud": "h",
+      "cant": 0,
+      "precio": 35.0,
+      "pvp": 35.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO08",
+      "desc": "Auxiliar fontanero",
+      "ud": "h",
+      "cant": 0,
+      "precio": 20.0,
+      "pvp": 20.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO09",
+      "desc": "Oficial 1ª climatización",
+      "ud": "h",
+      "cant": 0,
+      "precio": 35.0,
+      "pvp": 35.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO10",
+      "desc": "Oficial 1ª pintor",
+      "ud": "h",
+      "cant": 0,
+      "precio": 28.0,
+      "pvp": 28.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "MO11",
+      "desc": "Ayudante pintor",
+      "ud": "h",
+      "cant": 0,
+      "precio": 22.0,
+      "pvp": 22.0,
+      "tipo": "mo"
+    },
+    {
+      "id": "TIT-PLADUR",
+      "desc": "SISTEMAS DE PLADUR, PERFILERÍA Y AISLAMIENTOS ACÚSTICOS",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT005",
+      "desc": "Placa de yeso laminado Pladur estándar 15 mm",
+      "ud": "m²",
+      "cant": 1906.8,
+      "precio": 5.2,
+      "pvp": 6.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT010",
+      "desc": "Placa de yeso laminado Pladur hidrófuga H1 (placa verde) 15 mm",
+      "ud": "m²",
+      "cant": 517.5,
+      "precio": 6.85,
+      "pvp": 8.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT012",
+      "desc": "Placa de yeso laminado Pladur acústica/fuego 15 mm",
+      "ud": "m²",
+      "cant": 1302.0,
+      "precio": 6.4,
+      "pvp": 8.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT006",
+      "desc": "Perfil montante y canal de acero galvanizado 48 mm",
+      "ud": "ml",
+      "cant": 3491.2,
+      "precio": 2.4,
+      "pvp": 2.95,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT013",
+      "desc": "Doble estructura metálica canales y montantes 48 mm arriostrada",
+      "ud": "ml",
+      "cant": 2356.0,
+      "precio": 2.4,
+      "pvp": 2.95,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT014",
+      "desc": "Perfilería de techo continuo TC-47 y horquillas de cuelgue",
+      "ud": "m²",
+      "cant": 570.0,
+      "precio": 4.2,
+      "pvp": 5.25,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT007",
+      "desc": "Panel de lana mineral acústica/térmica 48-50 mm",
+      "ud": "m²",
+      "cant": 1843.8,
+      "precio": 2.8,
+      "pvp": 3.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT008",
+      "desc": "Pasta de juntas y cinta de papel microperforada Pladur",
+      "ud": "m²",
+      "cant": 2412.0,
+      "precio": 1.1,
+      "pvp": 1.4,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT011",
+      "desc": "Pasta de juntas hidrófuga y cinta para zonas húmedas",
+      "ud": "m²",
+      "cant": 310.0,
+      "precio": 1.35,
+      "pvp": 1.7,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT009",
+      "desc": "Tornillería y fijaciones mecánicas para Pladur",
+      "ud": "m²",
+      "cant": 2326.0,
+      "precio": 0.65,
+      "pvp": 0.85,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT015",
+      "desc": "Trampilla de registro de aluminio con placa de yeso 20×20 cm",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 16.5,
+      "pvp": 21.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT016",
+      "desc": "Guardavivos metálico galvanizado con perforaciones 2,60 m",
+      "ud": "ml",
+      "cant": 399.0,
+      "precio": 1.45,
+      "pvp": 1.85,
+      "tipo": "mat"
+    },
+    {
+      "id": "TIT-REV",
+      "desc": "REVESTIMIENTOS CERÁMICOS, PAVIMENTOS Y PINTURA",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT017",
+      "desc": "Baldosa cerámica de gres esmaltado para alicatado de baños y cocinas",
+      "ud": "m²",
+      "cant": 311.04,
+      "precio": 14.5,
+      "pvp": 18.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT021",
+      "desc": "Pavimento gres porcelánico rectificado 60×60 cm 1ª calidad para viviendas",
+      "ud": "m²",
+      "cant": 547.41,
+      "precio": 18.5,
+      "pvp": 23.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT022",
+      "desc": "Pavimento porcelánico antideslizante alto tránsito para distribuidor central",
+      "ud": "m²",
+      "cant": 76.59,
+      "precio": 21.0,
+      "pvp": 26.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT023",
+      "desc": "Rodapié porcelánico a juego canto romo",
+      "ud": "ml",
+      "cant": 504.0,
+      "precio": 3.2,
+      "pvp": 4.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT018",
+      "desc": "Mortero cola flexible C2TE para gres porcelánico (saco 25 kg)",
+      "ud": "kg",
+      "cant": 5586.68,
+      "precio": 0.55,
+      "pvp": 0.7,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT019",
+      "desc": "Mortero de rejuntado fino antibacteriano CG2WA",
+      "ud": "kg",
+      "cant": 538.67,
+      "precio": 1.8,
+      "pvp": 2.25,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT020",
+      "desc": "Crucetas y cuñas autonivelantes para colocación perfecta",
+      "ud": "m²",
+      "cant": 746.86,
+      "precio": 0.75,
+      "pvp": 0.95,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT024",
+      "desc": "Pintura plástica lisa lavable mate color blanco primera calidad (bote 15 l)",
+      "ud": "l",
+      "cant": 290.82,
+      "precio": 3.8,
+      "pvp": 4.75,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT025",
+      "desc": "Imprimación fijadora acrílica al agua para yeso y pladur",
+      "ud": "l",
+      "cant": 124.64,
+      "precio": 2.5,
+      "pvp": 3.15,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT026",
+      "desc": "Material de protección y encintado (plásticos, papel kraft, cinta carrocero)",
+      "ud": "m²",
+      "cant": 1038.66,
+      "precio": 0.45,
+      "pvp": 0.6,
+      "tipo": "mat"
+    },
+    {
+      "id": "TIT-CARP",
+      "desc": "CARPINTERÍAS DE MADERA, CORTAFUEGOS Y SEGURIDAD",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT027",
+      "desc": "Block de puerta cortafuegos de madera EI2 45-C5 con cierrapuertas y herrajes",
+      "ud": "ud",
+      "cant": 1.0,
+      "precio": 940.0,
+      "pvp": 1150.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT029",
+      "desc": "Puerta de entrada de seguridad a vivienda de madera con cerradura 3 puntos",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 320.0,
+      "pvp": 395.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT030",
+      "desc": "Herrajes de seguridad, mirilla panorámica y manivelas níquel satinado",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 45.0,
+      "pvp": 58.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT031",
+      "desc": "Puerta de paso interior maciza lacada en blanco 72,5/82,5 cm con cerco y tapajuntas",
+      "ud": "ud",
+      "cant": 32.0,
+      "precio": 165.0,
+      "pvp": 205.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT032",
+      "desc": "Juego de manivelas inox y condena para baño",
+      "ud": "ud",
+      "cant": 32.0,
+      "precio": 18.0,
+      "pvp": 23.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT034",
+      "desc": "Material de sellado perimetral con silicona neutra y ajuste de herrajes",
+      "ud": "PA",
+      "cant": 16.0,
+      "precio": 15.0,
+      "pvp": 19.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "TIT-FONT",
+      "desc": "INSTALACIONES DE FONTANERÍA, SANEAMIENTO Y APARATOS SANITARIOS",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT035",
+      "desc": "Colector de acometida, llave de corte de bola 1\", válvula antirretorno y filtro",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 68.0,
+      "pvp": 85.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT036",
+      "desc": "Contador de agua individual homologado 1/2\" para vivienda",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 45.0,
+      "pvp": 56.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT037",
+      "desc": "Tubería multicapa aislada PE-RT/AL/PE-RT 16-20-25 mm con accesorios press-fitting",
+      "ud": "m",
+      "cant": 360.0,
+      "precio": 3.4,
+      "pvp": 4.25,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT038",
+      "desc": "Llaves de corte de escuadra cromadas 1/2\"-3/8\" con filtro",
+      "ud": "ud",
+      "cant": 64.0,
+      "precio": 6.8,
+      "pvp": 8.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT040",
+      "desc": "Tubería de PVC serie evacuación insonorizada Ø 40-50-90-110 mm y codos",
+      "ud": "m",
+      "cant": 200.0,
+      "precio": 4.8,
+      "pvp": 6.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT041",
+      "desc": "Bote sifónico registrable de PVC extraplano para baño con tapa inox",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 18.5,
+      "pvp": 23.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT043",
+      "desc": "Termo eléctrico vertical 80 l clase B de bajo consumo con ánodo de magnesio",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 215.0,
+      "pvp": 265.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT045",
+      "desc": "Inodoro completo porcelana vitrificada blanca cisterna baja salida dual",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 145.0,
+      "pvp": 180.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT046",
+      "desc": "Asiento y tapa con bisagras de caída amortiguada",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 32.0,
+      "pvp": 40.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT048",
+      "desc": "Conjunto mueble de lavabo 60-80 cm 2 cajones con cierre amortiguado y lavabo cerámico",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 230.0,
+      "pvp": 285.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT049",
+      "desc": "Espejo con iluminación LED integrada o aplique LED cromado",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 55.0,
+      "pvp": 70.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT050",
+      "desc": "Grifo monomando para lavabo cromado con cartucho cerámico y desagüe clicker",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 42.0,
+      "pvp": 54.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT052",
+      "desc": "Plato de ducha de carga mineral y resinas antideslizante Clase 3 texturado pizarra",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 195.0,
+      "pvp": 245.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT055",
+      "desc": "Mampara de ducha frontal o angular de vidrio templado 6 mm de seguridad con tratamiento antical",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 220.0,
+      "pvp": 275.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT057",
+      "desc": "Conjunto de ducha con grifería monomando, barra deslizante, flexo y rociador antical",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 85.0,
+      "pvp": 110.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT058",
+      "desc": "Grifo monomando de cocina de caño alto giratorio cromado",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 52.0,
+      "pvp": 66.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "TIT-ELEC",
+      "desc": "MATERIAL ELÉCTRICO, MECANISMOS, CUADROS E ILUMINACIÓN LED",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT060",
+      "desc": "Cuadro empotrado 24-36 módulos con puerta",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 42.0,
+      "pvp": 52.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT061",
+      "desc": "Interruptor General Automático IGA 2P 25A/32A + Protector Sobretensiones permanente y transitoria",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 85.0,
+      "pvp": 105.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT062",
+      "desc": "Interruptor Diferencial 2P 40A 30mA Clase A inmunizado",
+      "ud": "ud",
+      "cant": 16.0,
+      "precio": 38.0,
+      "pvp": 48.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT063",
+      "desc": "Interruptores Magnetotérmicos PIAs (10A, 16A, 20A, 25A) curvas C",
+      "ud": "ud",
+      "cant": 56.0,
+      "precio": 7.5,
+      "pvp": 9.8,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT067",
+      "desc": "Mecanismo toma de corriente Schuko 16A 250V con toma tierra serie moderna",
+      "ud": "ud",
+      "cant": 272.0,
+      "precio": 4.8,
+      "pvp": 6.2,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT073",
+      "desc": "Base de enchufe 25A 2P+TT para vitrocerámica y horno",
+      "ud": "ud",
+      "cant": 16.0,
+      "precio": 12.5,
+      "pvp": 16.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT075",
+      "desc": "Toma de corriente Schuko con tapa estanca IP44 para zonas húmedas",
+      "ud": "ud",
+      "cant": 16.0,
+      "precio": 7.5,
+      "pvp": 9.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT068",
+      "desc": "Mecanismo interruptor / conmutador 10A con placa embellecedora",
+      "ud": "ud",
+      "cant": 104.0,
+      "precio": 4.2,
+      "pvp": 5.4,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT069",
+      "desc": "Toma de telecomunicaciones doble (TV-R/SAT + datos RJ45 Cat 6)",
+      "ud": "ud",
+      "cant": 16.0,
+      "precio": 16.5,
+      "pvp": 21.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT070",
+      "desc": "Tubo corrugado libre de halógenos M-20 y M-25",
+      "ud": "m",
+      "cant": 1730.0,
+      "precio": 0.72,
+      "pvp": 0.9,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT071",
+      "desc": "Cable unipolar H07Z1-K 1,5 y 2,5 mm² libre de halógenos",
+      "ud": "m",
+      "cant": 4990.0,
+      "precio": 0.45,
+      "pvp": 0.58,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT074",
+      "desc": "Cable unipolar H07Z1-K 4 mm² y 6 mm² para vitrocerámica y horno",
+      "ud": "m",
+      "cant": 320.0,
+      "precio": 0.95,
+      "pvp": 1.25,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT066",
+      "desc": "Cable unipolar H07Z1-K 1×10 mm² cobre libre de halógenos derivación individual",
+      "ud": "m",
+      "cant": 600.0,
+      "precio": 1.45,
+      "pvp": 1.9,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT072",
+      "desc": "Cajas de mecanismo universales para tabique de Pladur",
+      "ud": "ud",
+      "cant": 416.0,
+      "precio": 0.95,
+      "pvp": 1.25,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT076",
+      "desc": "Downlight LED circular empotrable 18W-20W aluminio 4000K de alta eficiencia",
+      "ud": "ud",
+      "cant": 74.0,
+      "precio": 14.5,
+      "pvp": 18.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT077",
+      "desc": "Detector de presencia y movimiento por infrarrojos 360º para techo",
+      "ud": "ud",
+      "cant": 3.0,
+      "precio": 28.0,
+      "pvp": 36.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT078",
+      "desc": "Luminaria de emergencia LED no permanente 70-100 lm con batería Ni-Cd 1h",
+      "ud": "ud",
+      "cant": 12.0,
+      "precio": 22.5,
+      "pvp": 29.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT079",
+      "desc": "Kit de telefonillo interfono electrónico mural para vivienda con pulsador en portal",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 48.0,
+      "pvp": 62.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "TIT-CLIM",
+      "desc": "EQUIPOS DE CLIMATIZACIÓN (SPLITS INDIVIDUALES) Y VENTILACIÓN",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT082",
+      "desc": "Equipo de aire acondicionado Split inverter bomba de calor 3000 frigorías R-32",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 485.0,
+      "pvp": 610.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT083",
+      "desc": "Línea frigorífica aislada de cobre 1/4\"-3/8\" con aislamiento térmico de alta densidad",
+      "ud": "m",
+      "cant": 64.0,
+      "precio": 6.5,
+      "pvp": 8.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT084",
+      "desc": "Soporte metálico con silentblocks antivibratorios para unidad exterior",
+      "ud": "jgo",
+      "cant": 8.0,
+      "precio": 28.0,
+      "pvp": 36.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT085",
+      "desc": "Tubería de desagüe de condensados reforzada Ø 20 mm con sifón",
+      "ud": "m",
+      "cant": 64.0,
+      "precio": 2.2,
+      "pvp": 2.9,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT087",
+      "desc": "Extractor helicoidal de baño temporizado de bajo nivel sonoro con compuerta antirretorno",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 45.0,
+      "pvp": 58.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT088",
+      "desc": "Conducto de ventilación de aluminio flexible e incombustible Ø 100-120 mm",
+      "ud": "m",
+      "cant": 32.0,
+      "precio": 3.8,
+      "pvp": 4.9,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT089",
+      "desc": "Conducto helicoidal galvanizado incombustible Ø 120-150 mm y sombrero de cubierta",
+      "ud": "m",
+      "cant": 48.0,
+      "precio": 12.0,
+      "pvp": 15.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "TIT-SEG",
+      "desc": "GESTIÓN DE RESIDUOS, SEGURIDAD Y SALUD Y CONTROL DE CALIDAD",
+      "ud": "",
+      "cant": 0,
+      "precio": 0,
+      "pvp": 0,
+      "tipo": "titulo"
+    },
+    {
+      "id": "MAT001",
+      "desc": "Saco de escombros de rafia 50 l",
+      "ud": "ud",
+      "cant": 178.0,
+      "precio": 0.85,
+      "pvp": 1.1,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT090",
+      "desc": "Servicio de contenedor de obra de 5 m³ con transporte y retirada por camión",
+      "ud": "ud",
+      "cant": 6.0,
+      "precio": 140.0,
+      "pvp": 175.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT091",
+      "desc": "Canon y tasas de vertedero por tonelada de residuo entregado a gestor autorizado",
+      "ud": "t",
+      "cant": 35.0,
+      "precio": 16.5,
+      "pvp": 21.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT092",
+      "desc": "Extintor de polvo químico seco polivalente ABC 6 kg 21A-113B con soporte mural y manguera",
+      "ud": "ud",
+      "cant": 4.0,
+      "precio": 38.0,
+      "pvp": 48.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT093",
+      "desc": "Señal fotoluminiscente clase A homologada según UNE 23035",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 12.0,
+      "pvp": 15.5,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT094",
+      "desc": "Kit de protecciones colectivas (vallas, cintas de balizamiento, extintores de obra, botiquín)",
+      "ud": "PA",
+      "cant": 1.0,
+      "precio": 220.0,
+      "pvp": 275.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT095",
+      "desc": "Equipos de protección individual homologados (cascos, botas de seguridad S3, guantes, gafas)",
+      "ud": "ud",
+      "cant": 3.0,
+      "precio": 125.0,
+      "pvp": 155.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT096",
+      "desc": "Ensayos de laboratorio acreditado, probetas de mortero y comprobación de puesta a tierra",
+      "ud": "PA",
+      "cant": 1.0,
+      "precio": 210.0,
+      "pvp": 260.0,
+      "tipo": "mat"
+    },
+    {
+      "id": "MAT081",
+      "desc": "Tasas de legalización, visado telemático y certificado oficial CIE",
+      "ud": "ud",
+      "cant": 8.0,
+      "precio": 75.0,
+      "pvp": 95.0,
+      "tipo": "mat"
+    }
+  ]
+}
