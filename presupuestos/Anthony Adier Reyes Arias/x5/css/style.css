@@ -537,8 +537,111 @@ header {
 /* --- BARRA FIJA UNIFICADA (sticky-bar) --- */
 /* 19/05/2026 17:45 - Estilos para la barra superior fija con toolbar + pestañas */
 /* 19/05/2026 18:25 - Fondo TRANSPARENTE (sin bg-white). Hereda fondo de la página. */
-#sticky-bar {
-    background-color: transparent;
+/* 03/12/2026 - Fondo OPACO con la misma cuadrícula que la página: antes era
+   transparente y al hacer scroll el contenido se veía por debajo de la barra. */
+#sticky-bar,
+#barra-pestanas {
+    background-color: #0f172a;
+    background-image:
+        linear-gradient(rgba(56,189,248,0.08) 2px, transparent 2px),
+        linear-gradient(90deg, rgba(56,189,248,0.08) 2px, transparent 2px);
+    background-size: 48px 48px;
+    background-attachment: fixed;
+}
+
+#editor-toolbar .btn-luxury,
+.lang-selector-btn {
+    white-space: nowrap;
+}
+
+/* El botón sólido era azul marino sobre el fondo azul marino de la página:
+   no se veía. En la barra del editor va en dorado. */
+#editor-toolbar .btn-luxury-solid {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-base);
+}
+
+#editor-toolbar .btn-luxury-solid:hover {
+    background-color: var(--color-accent-light);
+    border-color: var(--color-accent-light);
+}
+
+/* 03/12/2026 - Móvil, tablet y pantallas en vertical.
+   - Los botones ya no se apiñan: cada uno ocupa su ancho natural, sin partir el
+     texto, y si no caben pasan a la línea siguiente.
+   - Solo las pestañas quedan fijas arriba al bajar (la fila de idioma y editor
+     se va con el scroll), para no tapar media pantalla. */
+@media (max-width: 1024px), (orientation: portrait) {
+    #sticky-bar {
+        display: contents;
+    }
+
+    #barra-herramientas {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding: 0.25rem 0 0.75rem;
+    }
+
+    #barra-herramientas > .flex-1 {
+        display: none;
+    }
+
+    #lang-selector {
+        flex: 1 1 100%;
+    }
+
+    #editor-toolbar {
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    #editor-toolbar .btn-luxury,
+    #editor-toolbar .btn-luxury-solid {
+        flex: 1 1 auto;
+        padding: 0.7rem 0.9rem !important;
+        font-size: 0.65rem !important;
+        letter-spacing: 1px;
+        line-height: 1.3;
+    }
+
+    .lang-selector-btn {
+        padding: 0.7rem 2.4rem 0.7rem 0.9rem;
+        letter-spacing: 1px;
+    }
+
+    #barra-pestanas {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        margin: 0 -1rem 1.5rem;
+        padding: 0.5rem 1rem;
+        box-shadow: 0 6px 16px rgba(2, 6, 23, 0.45);
+    }
+
+    #barra-pestanas nav {
+        padding: 0.35rem;
+    }
+
+    #barra-pestanas nav > div {
+        flex-direction: row;
+        gap: 0.35rem;
+    }
+
+    #barra-pestanas .nav-button {
+        padding: 0.65rem 0.35rem;
+        font-size: 0.6rem;
+        letter-spacing: 0.5px;
+        line-height: 1.3;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    #barra-pestanas {
+        margin: 0 -2rem 1.5rem;
+        padding: 0.5rem 2rem;
+    }
 }
 
 /* Selector de idioma — mismo estilo EXACTO que btn-luxury */
