@@ -1,0 +1,148 @@
+# ═══════════════════════════════════════════════════════════════════════
+# Subida automática de presupuestos al servidor (OVH, SFTP)
+#
+# Flujo: haces commit de algo en presupuestos/ -> git push -> se sube solo.
+# Solo se suben los archivos que cambian en ese push, nunca la carpeta
+# entera: así no se pisa lo que el cliente ha guardado en el servidor desde
+# la propia aplicación (save_budget.php) en otros archivos.
+# OJO: si un commit cambia un partidas/*.json, ese archivo SÍ se sobrescribe
+# en el servidor (la aplicación guarda copias: list_backups / restore_budget).
+#
+# Para subir una carpeta entera a mano: Actions -> "Subir presupuestos" ->
+# Run workflow -> carpeta (p. ej. reformasdiazaguadosl/altorreal).
+# Para hacer push sin subir nada: [skip presupuestos] en el mensaje.
+#
+# CONTRASEÑAS. El repositorio es público, así que no están en git: cada
+# auth.php lee clave.php (ignorado por git). Esta acción crea clave.php en el
+# servidor a partir de los secretos de GitHub, buscando en este orden:
+#   CLAVE_<CLIENTE>_<OBRA>   p. ej. CLAVE_REFORMASDIAZAGUADOSL_ALTORREAL
+#   CLAVE_<CLIENTE>          p. ej. CLAVE_REFORMASDIAZAGUADOSL
+# (mayúsculas; todo lo que no sea letra o número pasa a "_").
+# Crear uno:  gh secret set CLAVE_REFORMASDIAZAGUADOSL
+# Si no existe el secreto, auth.php no se sube y en el servidor se queda el
+# que hubiera (el presupuesto no se rompe; se avisa en el resumen).
+#
+# Usa los mismos secretos de conexión que deploy.yml (FTP_SERVER,
+# FTP_USERNAME, FTP_PASSWORD) y el mismo destino: www/pr3cise/.
+# ═══════════════════════════════════════════════════════════════════════
+
+name: Subir presupuestos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'presupuestos/**'
+  workflow_dispatch:
+    inputs:
+      carpeta:
+        description: 'Carpeta dentro de presupuestos/ que se sube entera (p. ej. reformasdiazaguadosl/altorreal)'
+        required: true
+        type: string
+
+# Mismo grupo que deploy.yml: nunca dos subidas a la vez al servidor.
+concurrency:
+  group: ftp-deploy
+  cancel-in-progress: false
+
+jobs:
+  subir:
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip presupuestos]')"
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Lista de archivos a subir
+        env:
+          CARPETA: ${{ inputs.carpeta }}
+          ANTES: ${{ github.event.before }}
+          DESPUES: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then
+            CARPETA="${CARPETA#/}"; CARPETA="${CARPETA%/}"; CARPETA="${CARPETA#presupuestos/}"
+            [ -d "presupuestos/${CARPETA}" ] || { echo "::error::No existe presupuestos/${CARPETA}"; exit 1; }
+            git ls-files -z -- "presupuestos/${CARPETA}" | tr '\0' '\n' > /tmp/todos.txt
+          else
+            if [ -z "${ANTES}" ] || ! git cat-file -e "${ANTES}^{commit}" 2>/dev/null; then ANTES="${DESPUES}~1"; fi
+            git -c core.quotepath=off diff --name-only --no-renames --diff-filter=AM "${ANTES}" "${DESPUES}" -- presupuestos/ > /tmp/todos.txt
+          fi
+
+          # Lo que no hace falta en el servidor: notas, pruebas, planos del
+          # cliente, dependencias de desarrollo y copias.
+          grep -Ev '/(node_modules|scratch|\.claude|mediciones|Resultados)/|\.md$|/package(-lock)?\.json$|/router\.php$| - copia\.[^/]*$' /tmp/todos.txt > /tmp/lista.txt || true
+          echo "Archivos a subir: $(wc -l < /tmp/lista.txt)"
+          cat /tmp/lista.txt
+
+      - name: Preparar contraseñas (clave.php)
+        env:
+          SECRETOS: ${{ toJSON(secrets) }}
+        run: |
+          set -euo pipefail
+          : > /tmp/avisos.txt
+          grep '/auth\.php$' /tmp/lista.txt > /tmp/auths.txt || true
+          while IFS= read -r auth; do
+            dir="$(dirname "$auth")"            # presupuestos/<cliente>/<obra...>
+            rel="${dir#presupuestos/}"          # <cliente>/<obra...>
+            cliente="${rel%%/*}"
+            norm() { printf '%s' "$1" | tr '[:lower:]' '[:upper:]' | sed 's/[^A-Z0-9]/_/g'; }
+            n_obra="CLAVE_$(norm "$rel")"
+            n_cliente="CLAVE_$(norm "$cliente")"
+            clave="$(jq -r --arg a "$n_obra" --arg b "$n_cliente" '.[$a] // .[$b] // empty' <<< "$SECRETOS")"
+            if [ -z "$clave" ]; then
+              echo "::warning::Sin secreto ${n_obra} ni ${n_cliente}: no se sube ${auth} (se queda el del servidor)"
+              echo "- ${rel}: falta el secreto ${n_cliente} (o ${n_obra}); auth.php no se ha subido" >> /tmp/avisos.txt
+              grep -vxF "$auth" /tmp/lista.txt > /tmp/l2.txt || true; mv /tmp/l2.txt /tmp/lista.txt
+              continue
+            fi
+            # En base64 para que comillas o barras de la contraseña no rompan el PHP.
+            printf "<?php return base64_decode('%s');\n" "$(printf '%s' "$clave" | base64 -w0)" > "${dir}/clave.php"
+            echo "${dir}/clave.php" >> /tmp/lista.txt
+          done < /tmp/auths.txt
+
+      - name: Instalar lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Subir por SFTP
+        env:
+          SFTP_HOST: ${{ secrets.FTP_SERVER }}
+          SFTP_USER: ${{ secrets.FTP_USERNAME }}
+          SFTP_PASS: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ ! -s /tmp/lista.txt ]; then echo "Nada que subir"; exit 0; fi
+          : > /tmp/ordenes.lftp
+          q() { printf '"%s"' "$(printf '%s' "$1" | sed 's/["\\]/\\&/g')"; }
+          while IFS= read -r f; do
+            [ -f "$f" ] || continue
+            echo "mkdir -p -f $(q "www/pr3cise/$(dirname "$f")")" >> /tmp/ordenes.lftp
+            echo "put $(q "$f") -o $(q "www/pr3cise/$f")" >> /tmp/ordenes.lftp
+          done < /tmp/lista.txt
+          lftp -c "
+            set sftp:auto-confirm yes;
+            set net:max-retries 2;
+            set net:timeout 30;
+            set cmd:fail-exit yes;
+            open -u '${SFTP_USER}','${SFTP_PASS}' sftp://${SFTP_HOST};
+            source /tmp/ordenes.lftp;
+          "
+          echo "Subidos $(grep -c '^put ' /tmp/ordenes.lftp) archivos"
+
+      - name: Resumen
+        if: always()
+        run: |
+          {
+            echo "### Presupuestos subidos"
+            echo ""
+            if [ -s /tmp/lista.txt ]; then
+              echo "$(wc -l < /tmp/lista.txt) archivos en:"
+              while IFS= read -r f; do dirname "$f"; done < /tmp/lista.txt | sort -u | sed 's|^\(.*\)$|- https://pr3cise.com/\1/|'
+            else
+              echo "Nada que subir."
+            fi
+            [ -s /tmp/avisos.txt ] && { echo ""; echo "**Avisos**"; cat /tmp/avisos.txt; }
+          } >> "$GITHUB_STEP_SUMMARY" || true

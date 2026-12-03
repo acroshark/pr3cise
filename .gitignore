@@ -34,3 +34,7 @@ _deploy-*.zip
 # copian con scripts/instalar-agentes-marketing.ps1 y no van al repositorio.
 .claude/skills/
 .claude/agents/
+
+# Contraseñas de los presupuestos (el repositorio es público). En el servidor
+# las crea la acción "Subir presupuestos" desde los secretos de GitHub.
+presupuestos/**/clave.php
