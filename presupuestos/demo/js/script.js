@@ -346,11 +346,11 @@ function renderCliente() {
                             <div>
                                 <p class="font-semibold text-gray-900 text-sm group-hover:text-black transition-colors">${item.id} - ${iL(item,'titulo') || iL(item,'desc')}</p>
                                 ${item.old_id ? `<p class="text-[11px] text-gray-500 font-medium mt-0.5">${window.t('item.refOrig')} ${item.old_id}</p>` : ''}
-                                <p class="text-xs text-gray-600 font-medium mt-1">${DEC.format(item.cant)} ${item.ud} x ${EUR.format(item.pVenta)}</p>
+                                <p class="text-xs font-medium mt-1">${item.importeVenta === 0 ? `<span class="text-amber-600 italic">${window.t('item.exempt')}</span>` : `<span class="text-gray-600">${DEC.format(item.cant)} ${item.ud} x ${EUR.format(item.pVenta)}</span>`}</p>
                             </div>
                         </div>
                         <div class="font-mono font-bold text-gray-700 text-sm">
-                            ${EUR.format(item.importeVenta)}
+                            ${item.importeVenta === 0 ? '' : EUR.format(item.importeVenta)}
                         </div>
                     </div>
                     <div id="detail-${item.id.replace('.', '-')}" class="item-details">
@@ -372,7 +372,7 @@ function renderCliente() {
                 html += `
                     <div class="flex justify-between items-center ${sep}">
                         <span class="text-sm text-gray-700">${item.descCliente}</span>
-                        <span class="font-mono text-sm font-semibold text-gray-700 ml-4 whitespace-nowrap">${EUR.format(item.importeVenta)}</span>
+                        <span class="font-mono text-sm font-semibold text-gray-700 ml-4 whitespace-nowrap">${item.importeVenta === 0 ? `<span class="text-amber-600 italic text-xs font-normal">${window.t('item.exempt.short')}</span>` : EUR.format(item.importeVenta)}</span>
                     </div>
                 `;
             });
@@ -545,14 +545,14 @@ function renderCostes() {
                     </td>
                     <td class="p-3 text-center text-xs text-gray-500">${item.ud}</td>
                     <td class="p-3 number text-gray-600">${DEC.format(item.cant)}</td>
-                    <td class="p-3 number font-bold text-gray-700">${EUR.format(unitPrice)}</td>
-                    <td class="p-3 number font-bold text-gray-900">${EUR.format(totalPrice)}</td>
+                    <td class="p-3 number font-bold text-gray-700">${totalPrice === 0 ? '<span class="text-gray-400">&mdash;</span>' : EUR.format(unitPrice)}</td>
+                    <td class="p-3 number font-bold text-gray-900">${totalPrice === 0 ? `<span class="text-gray-400 italic text-xs font-normal">${window.t('item.exempt')}</span>` : EUR.format(totalPrice)}</td>
                 </tr>
                 <!-- DESGLOSE (Hidden Row) -->
                 <tr class="cost-detail-row" id="detail-${rowId}">
                     <td colspan="7" class="p-0">
                         <div class="p-4 pl-16 bg-gray-50 border-l-4 border-gray-300">
-                            <h4 class="text-xs font-bold uppercase text-gray-500 mb-2 tracking-wider">${window.t('costes.breakdown.netCostLabel')}: ${EUR.format(pCosteUnit)} → ${window.t('costes.breakdown.sellingPrice')}: ${EUR.format(unitPrice)} / ${item.ud}</h4>
+                            <h4 class="text-xs font-bold uppercase text-gray-500 mb-2 tracking-wider">${totalPrice === 0 ? `<span class="text-amber-600">${window.t('item.exempt')}</span>` : `${window.t('costes.breakdown.netCostLabel')}: ${EUR.format(pCosteUnit)} → ${window.t('costes.breakdown.sellingPrice')}: ${EUR.format(unitPrice)} / ${item.ud}`}</h4>
                             <table class="w-full text-xs border border-gray-200 bg-white rounded shadow-sm">
                                 <thead class="bg-gray-100 text-gray-600 border-b border-gray-200">
                                     <tr>

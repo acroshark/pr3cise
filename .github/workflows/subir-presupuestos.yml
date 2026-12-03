@@ -9,7 +9,9 @@
 # en el servidor (la aplicación guarda copias: list_backups / restore_budget).
 #
 # Para subir una carpeta entera a mano: Actions -> "Subir presupuestos" ->
-# Run workflow -> carpeta (p. ej. reformasdiazaguadosl/altorreal).
+# Run workflow -> carpeta (p. ej. reformasdiazaguadosl/altorreal). Con
+# "filtro" se suben solo los archivos de esa carpeta que encajen (con
+# carpeta "." se busca en todos los presupuestos).
 # Para hacer push sin subir nada: [skip presupuestos] en el mensaje.
 #
 # CONTRASEÑAS. El repositorio es público, así que no están en git: cada
@@ -40,6 +42,10 @@ on:
         description: 'Carpeta dentro de presupuestos/ que se sube entera (p. ej. reformasdiazaguadosl/altorreal)'
         required: true
         type: string
+      filtro:
+        description: 'Opcional: subir solo los archivos cuya ruta encaje con esta expresión (p. ej. /js/script\.js$)'
+        required: false
+        type: string
 
 # Mismo grupo que deploy.yml: nunca dos subidas a la vez al servidor.
 concurrency:
@@ -60,6 +66,7 @@ jobs:
       - name: Lista de archivos a subir
         env:
           CARPETA: ${{ inputs.carpeta }}
+          FILTRO: ${{ inputs.filtro }}
           ANTES: ${{ github.event.before }}
           DESPUES: ${{ github.sha }}
         run: |
@@ -68,6 +75,9 @@ jobs:
             CARPETA="${CARPETA#/}"; CARPETA="${CARPETA%/}"; CARPETA="${CARPETA#presupuestos/}"
             [ -d "presupuestos/${CARPETA}" ] || { echo "::error::No existe presupuestos/${CARPETA}"; exit 1; }
             git ls-files -z -- "presupuestos/${CARPETA}" | tr '\0' '\n' > /tmp/todos.txt
+            if [ -n "${FILTRO}" ]; then
+              grep -E -- "${FILTRO}" /tmp/todos.txt > /tmp/t2.txt || true; mv /tmp/t2.txt /tmp/todos.txt
+            fi
           else
             if [ -z "${ANTES}" ] || ! git cat-file -e "${ANTES}^{commit}" 2>/dev/null; then ANTES="${DESPUES}~1"; fi
             git -c core.quotepath=off diff --name-only --no-renames --diff-filter=AM "${ANTES}" "${DESPUES}" -- presupuestos/ > /tmp/todos.txt
