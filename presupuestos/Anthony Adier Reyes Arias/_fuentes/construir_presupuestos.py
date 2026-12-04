@@ -20,7 +20,7 @@ Criterios:
     obra y medios), con los rendimientos de este archivo, sin recortes: las
     mermas (config.mermas, 3 %) se aplican aparte y solo al material que se
     vende por longitud (mat_lineal), y la volatilidad (config.volatilidad,
-    5 %) a todo el material. La web, el Excel y las solicitudes aplican la
+    3 %) a todo el material. La web, el Excel y las solicitudes aplican la
     misma regla, así la hoja de materiales y el desglose cuadran al céntimo.
   - Partidas opcionales o suprimidas: oculto = True (se ven en el desglose,
     no suman).
@@ -852,7 +852,7 @@ if __name__ == '__main__':
         dataCoste, dataMaterial, caps, plazo = construir(E)
         datos = {
             'info': E['info'],
-            'config': {'GG': 0.15, 'BI': 0.10, 'IVA': 0, 'iva_isp': 0.21, 'mermas': 3, 'volatilidad': 5, 'ajuste2023': 0},
+            'config': {'GG': 0.15, 'BI': 0.10, 'IVA': 0, 'iva_isp': 0.21, 'mermas': 3, 'volatilidad': 3, 'ajuste2023': 0},
             # mermas y volatilidad en %, como los deslizadores de la web; GG y BI en tanto por uno.
             # IVA 0 en factura por inversión del sujeto pasivo (art. 84.Uno.2.º f LIVA); la constructora lo declara al 21 %:
             # el 10 % no se aplica a las subcontratas (AEAT) y un hotel no es vivienda.

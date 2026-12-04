@@ -22,7 +22,7 @@
   "IVA": 0,
   "iva_isp": 0.21,
   "mermas": 3,
-  "volatilidad": 5,
+  "volatilidad": 3,
   "ajuste2023": 0
  },
  "capitulos": {
@@ -6776,7 +6776,7 @@
  "notasMateriales": [
   {
    "titulo": "Precios",
-   "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 5 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
+   "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
   },
   {
    "titulo": "Envases y cortes mínimos",

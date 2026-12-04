@@ -231,7 +231,7 @@ def notas_para(bid, E, plazo, dataCoste):
     ]
 
     notas_materiales = [
-        {'titulo': 'Precios', 'texto': 'PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 5 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control.'},
+        {'titulo': 'Precios', 'texto': 'PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control.'},
         {'titulo': 'Envases y cortes mínimos', 'texto': 'El cable Cat.6A va en cajas de 305 m o bobinas de 500 m, la bandeja en tramos de 3 m, la fibra en bobinas, las fijaciones en envases de 50. Siempre sobra algo que se paga: se aplica un 3 % de mermas al material que se vende por metro (cable, tubo, bandeja y fibra), no el sobrante de envase. Se ajusta con el control de mermas.'},
         {'titulo': 'Portes y pedidos mínimos', 'texto': 'Los pedidos pequeños o urgentes llevan portes. Se incluyen unos portes en el capítulo 10; los pedidos urgentes por imprevistos no.'},
         {'titulo': 'Plazos de entrega', 'texto': 'La electrónica Cisco y algunos equipos Dahua pueden tardar de 4 a 8 semanas. Pídelos con tiempo: un retraso por material puede acarrear penalizaciones de la constructora.'},
