@@ -407,7 +407,7 @@ def partidas_comunes(E):
         motivo='La serie PRO2 de 4 a 10 kVA está descatalogada. Se presupuesta su sucesor, el SLC-10000-TWIN PRO3: 10 kVA / 10 kW, FP 1, con Ethernet de serie.',
         long_desc='SAI on-line doble conversión Salicru SLC-10000-TWIN PRO3, 10 kVA / 10 kW, FP 1, monofásico, by-pass automático y manual, Ethernet de serie y slot para tarjeta SNMP; instalado y funcionando.'))
     a(P('03', E['o']['snmp'], '3d3tt16.03.09', 'ud', 'Tarjeta SNMP para SAI', E['snmp_orig'],
-        [('D09', 1), ('MO01', 0.5)], cant=E['sai3'] + 1,
+        [('D09', 1), ('MO01', 0.5)], cant=E.get('snmp', E['sai3'] + 1),
         motivo=E['motivo_snmp'],
         long_desc='Adaptador SNMP en formato tarjeta para integrar el SAI en la red (IP), con software, cable de configuración, MIB y entradas para sondas de temperatura y humedad.'))
     a(P('03', E['o']['rck'], '3d3tt16.03.11', 'ud', 'Soporte de rack 19" Cisco RCKMNT-CMPCT-1K= (para el C1300-12XS)', E['rck'],
@@ -559,15 +559,15 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         motivo='Pareja del módulo anterior (uno por enlace).',
         long_desc='Módulo SFP Dahua GSFP-1310R-20-SMF, BiDi monomodo LC 1 Gbps 20 km; instalado.'))
     a(P('06', '2.9.1.7', '3d3tt22.01.07', 'ud', 'Cámara bullet Dahua IPC-HFW3441T-ZS-S2 4 MP', n_bullet,
-        [('C09', 1), ('B27', 1), ('E21', 2), ('MO01', 0.9), ('MO02', 0.6)],
-        long_desc='Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conector RJ45 de campo. Instalada, orientada y configurada.'))
+        [('C09', 1), ('B27', 2), ('E21', 2), ('MO01', 0.9), ('MO02', 0.6)],
+        long_desc='Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.8', '3d3tt22.01.08', 'ud', 'Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP', n_d3441,
-        [('C10', 1), ('B27', 1), ('E21', 2), ('MO01', 0.8), ('MO02', 0.5)],
-        long_desc='Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conector RJ45 de campo. Instalada, orientada y configurada.'))
+        [('C10', 1), ('B27', 2), ('E21', 2), ('MO01', 0.8), ('MO02', 0.5)],
+        long_desc='Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.9', '3d3tt22.01.08B', 'ud', 'Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind', n_d5442,
-        [('C11', 1), ('B27', 1), ('E21', 2), ('MO01', 1.0), ('MO02', 0.5)], titulo_original='Domo IP DAHUA IPC-HDBW5442E-ZE',
+        [('C11', 1), ('B27', 2), ('E21', 2), ('MO01', 1.0), ('MO02', 0.5)], titulo_original='Domo IP DAHUA IPC-HDBW5442E-ZE',
         motivo='El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.',
-        long_desc='Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conector RJ45 de campo. Instalada, orientada y configurada.'))
+        long_desc='Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.10', '3d3tt22.01.09', 'ud', 'Kit videoportero IP 2 hilos de superficie Dahua KTD01L(S)', 1,
         [('C12', 1), ('E21', 5), ('MO01', 3), ('MO02', 1)],
         long_desc='Kit de videoportero IP 2 hilos de superficie Dahua KTD01L(S) con placa exterior y monitor interior; instalado, conexionado y probado.'))
@@ -604,9 +604,10 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         titulo_original='Decodificador NVD1805DH-4I-4K',
         motivo='El NVD1805DH-4I-4K es un decodificador de videowall de 18 salidas HDMI (chasis de 2,5U) para mover solo 4 monitores, y no tiene precio en Europa. Se presupuesta el NVD0405DU-2I-8K, de 4 salidas.'))
     a(P('06', '2.9.1.20', '3d3tt22.01.19', 'ud', 'Monitor Dahua LM32-F200N 31,5" Full HD', 4,
-        [('C22', 1), ('E23', 1), ('MO01', 0.5), ('MO02', 0.5)], titulo_original='Monitor LM32-S200',
+        [('C22', 1), ('MO01', 0.25)], titulo_original='Monitor LM32-S200',
+        nota='Se instala con su propia peana, como pide la medición. Si los monitores van a pared, hace falta un soporte VESA por monitor (no incluido).',
         motivo='El LM32-S200 no se encuentra a la venta en España. Se presupuesta el LM32-F200N, el monitor Dahua de 32" disponible. Si la propiedad exige uso 24/7 o 500 nits, hay que pedir precio del S200.',
-        long_desc='Monitor Dahua LM32-F200N de 31,5" Full HD IPS, incluso soporte de pared VESA; instalado.'))
+        long_desc='Monitor Dahua LM32-F200N de 31,5" Full HD IPS; instalado, conexionado y probado.'))
     for (orden, cod, tit, clave, cant, h) in [
             ('2.9.1.21', '3d3tt22.01.21', 'Central Ajax Hub 2 (4G)', 'D10', 1, 2),
             ('2.9.1.22', '3d3tt22.01.22', 'Teclado Ajax KeyPad Plus', 'D11', 1, 0.5),
@@ -619,8 +620,8 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
     a(P('06', None, None, 'ud', 'OPCIONAL — Repetidor de señal Ajax ReX 2', None, [('D17', 1), ('MO01', 1)],
         cant=ajax['rex'], nueva=True, oculto=True, etiqueta='OPCIONAL · no suma en el total',
         motivo=f"Con {ajax['door'] + ajax['pir']} detectores repartidos por varias plantas, la radio del hub puede no llegar a todos (forjados de hormigón). Se recomienda una prueba de cobertura; si falla, {ajax['rex']} repetidores."))
-    a(P('06', '2.9.1.28', '3d3tt22.01.28', 'ud', 'Soporte de pared exterior para cámara domo (con caja de conexiones)', soporte_orig,
-        [('C23', 1), ('C23B', 1), ('MO02', 0.5)], cant=soporte,
+    a(P('06', '2.9.1.28', '3d3tt22.01.28', 'ud', 'Soporte de pared exterior para cámara domo', soporte_orig,
+        [('C23', 1), ('MO02', 0.5)], cant=soporte,
         motivo=f"Solo se miden {soporte_orig} soportes para {n_d3441 + n_d5442} domos. Si hay más domos en exterior o en fachada, harán falta más. Confirmar con planos."))
     return L
 
@@ -641,7 +642,8 @@ def tv_l5():
         motivo='La medición pide el cable Televés T-100 gris ref. 215101, que ya no figura en el catálogo de Televés ni se vende. Se usa el mismo cable de la red vertical, Televés T100plus 214122 (blanco, libre de halógenos, clase Dca).',
         long_desc='Punto de distribución a toma de televisión desde la red de distribución de planta, con cable coaxial Televés T100plus 214122 libre de halógenos (en lugar del T-100 215101 de la medición, ya descatalogado), canalizado en tubo flexible libre de halógenos, incluso conectores F de compresión; instalado.'))
     a(P('07', '2.9.2.1.4', '3d3tt22.02.02.10', 'ud', 'Toma TV+FM/SAT empotrable NEW UNICA antracita', 1,
-        [('E14A', 1), ('E14B', 1), ('E12', 1), ('MO01', 0.4)]))
+        [('E14A', 1), ('E14B', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('MO01', 0.4)],
+        long_desc='Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.'))
     a(P('07', '2.9.2.1.5', '3d3tt22.02.02.11', 'ud', 'Red de distribución vertical de TV (todo el edificio)', 1,
         [('E15', 60), ('T21', 6), ('T18', 6), ('E16', 20), ('E21', 10), ('MO01', 6), ('MO02', 6)],
         motivo='Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (red de datos), así que se presupuesta solo el coaxial hasta la cabecera y las zonas comunes: 60 m de T100 y 6 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.',
@@ -651,18 +653,22 @@ def tv_l5():
         motivo='L5 mide un multiswitch de 8 entradas de satélite y una cabecera IPTV con receptor DVB-S/S2, pero no mide la antena parabólica. Sin ella no hay canales de satélite. Se añade igual que en X5.',
         long_desc='Antena parabólica offset 82 cm, soporte de pared y LNB quattro, incluso cable coaxial hasta la cabecera; instalado y apuntado.'))
     a(P('07', '2.9.2.2.1', '3d3tt22.02.02.1', 'ud', 'Cabecera IPTV Ekselans (satélite y TDT a IP)', 1,
-        [('T10', 1), ('T11', 1), ('T15', 1), ('T13', 1), ('E16', 10), ('E21', 5), ('MO01', 6)],
-        long_desc='Cabecera IPTV Ekselans formada por chasis de rack CHR TR, fuente modular FA 524 KEY con telecontrol, transmodulador DVB-S/S2 a IP CM 8SH-IP (con entrada HDMI y reproductor USB, que hacen de módulo A/V) y transmodulador DVB-T/T2 a IP CM 8TC-IP (los módulos llevan la salida IP integrada); instalada y programada.',
+        [('T10', 1), ('T11', 1), ('T15', 1), ('T13', 1), ('E16', 10), ('E21', 5), ('MO01', 8)],
+        long_desc='Cabecera IPTV Ekselans formada por chasis de rack CHR TR, fuente modular FA 524 KEY con telecontrol, transmodulador DVB-S/S2 a IP CM 8SH-IP (con entrada HDMI y reproductor USB, que hacen de módulo A/V) y transmodulador DVB-T/T2 a IP CM 8TC-IP (los módulos llevan la salida IP integrada); instalada, programada y puesta en marcha.',
         motivo='La medición nombra un «chasis EKS-IP-HE», un «módulo A/V» y un «módulo de salida IP» que no figuran en el catálogo actual de Ekselans. En la gama actual, la salida IP va dentro de cada transmodulador y la entrada de audio y vídeo propia la da el CM 8SH-IP (ficha de Ekselans: «1 HDMI input», «1 USB 2.0 input»): con él se puede emitir un canal propio del hotel sin módulos añadidos.'))
     a(P('07', '2.9.2.2.2', '3d3tt22.02.02.2', 'ud', 'Fuente de alimentación Ekselans FA 2600P 12 V', 1, [('T08', 1), ('MO01', 0.25)],
         motivo='Unidad en blanco en el original: se fija en «ud».', nota='El multiswitch MS QCF 916 ya trae su propia fuente de alimentación (la ficha del distribuidor lo indica: «con FA incluida»). Esta segunda fuente la mide la constructora y se mantiene; si la dirección facultativa confirma que no hace falta, se puede quitar.'))
     a(P('07', '2.9.2.2.3', '3d3tt22.02.02.3', 'ud', 'Multiswitch Ekselans MS QCF 916 (9 entradas, 16 salidas)', 1, [('T06', 1), ('E16', 18), ('MO01', 1)],
         motivo='Unidad en blanco en el original: se fija en «ud».'))
-    a(P('07', None, None, 'ud', 'Configuración remota del sistema IPTV', None, [('MO01', 6)], cant=1, nueva=True,
-        motivo='L5 no incluye el capítulo de puesta en marcha de IPTV que sí tiene X5 (2.9.2.3). Sin él, la cabecera no da servicio a los televisores.'))
-    a(P('07', None, None, 'ud', 'Configuración de Smart TV de habitación', None, [('MO01', 0.15)], cant=73, nueva=True,
-        motivo='73 habitaciones (2 tomas RJ45 por habitación = 146): se supone un televisor por habitación.'))
-    a(P('07', None, None, 'ud', 'Puesta en marcha del sistema IPTV', None, [('MO01', 6), ('MO02', 3)], cant=1, nueva=True))
+    a(P('07', None, None, 'ud', 'OPCIONAL — Configuración remota del sistema IPTV', None, [('MO01', 6)], cant=1, nueva=True, oculto=True,
+        etiqueta='OPCIONAL · no suma en el total',
+        motivo='X5 la mide (2.9.2.3); en L5 no figura. La programación y la puesta en marcha de la cabecera ya van en su partida (2.9.2.2.1). Solo se añade si la constructora pide además la configuración remota del sistema.'))
+    a(P('07', None, None, 'ud', 'OPCIONAL — Configuración de Smart TV de habitación', None, [('MO01', 0.15)], cant=73, nueva=True, oculto=True,
+        etiqueta='OPCIONAL · no suma en el total',
+        motivo='X5 la mide; en L5 no figura. Los televisores no están en esta oferta y su configuración la suele hacer quien los suministra. Si la constructora la pide: 73 televisores, uno por habitación.'))
+    a(P('07', None, None, 'ud', 'OPCIONAL — Puesta en marcha del sistema IPTV con los televisores', None, [('MO01', 6), ('MO02', 3)], cant=1, nueva=True, oculto=True,
+        etiqueta='OPCIONAL · no suma en el total',
+        motivo='X5 la mide; en L5 no figura. La puesta en marcha de la cabecera ya va en su partida; esta es la prueba con todos los televisores, si la constructora la pide.'))
     return L
 
 
@@ -682,7 +688,8 @@ def tv_x5():
         motivo='La medición pide el cable Televés T-100 gris ref. 215101, que ya no figura en el catálogo de Televés ni se vende. Se usa el mismo cable de la red vertical, Televés T100plus 214122 (blanco, libre de halógenos, clase Dca).',
         long_desc='Punto de distribución a toma de televisión desde la red de distribución de planta, con cable coaxial Televés T100plus 214122 libre de halógenos (en lugar del T-100 215101 de la medición, ya descatalogado), canalizado en tubo flexible libre de halógenos, incluso conectores F de compresión; instalado.'))
     a(P('07', '2.9.2.1.4', '3d3tt22.02.02.10', 'ud', 'Toma TV+FM/SAT empotrable NEW UNICA antracita', 1,
-        [('E14A', 1), ('E14B', 1), ('E12', 1), ('MO01', 0.4)]))
+        [('E14A', 1), ('E14B', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('MO01', 0.4)],
+        long_desc='Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.'))
     a(P('07', '2.9.2.1.5', '3d3tt22.02.02.11', 'ud', 'Red de distribución vertical de TV (todo el edificio)', 1,
         [('E15', 80), ('T21', 9), ('T18', 9), ('E16', 30), ('E21', 12), ('MO01', 8), ('MO02', 8)],
         motivo='Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (156 Smart TV configuradas), así que se presupuesta solo el coaxial vertical y de zonas comunes: 80 m de T100 y 9 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.',
@@ -717,14 +724,15 @@ def tv_x5():
 def legal(nueva, cobre, fibras, orden_leg=None, orden_cert=None, cert_orig_txt=False):
     dias = math.ceil(cobre / 200 + fibras / 100)
     L = [
-        P('05', orden_leg, '3d3tt16.05.02' if orden_leg else None, 'ud', 'Legalización de la instalación de voz y datos', None if nueva else 1,
-          [('LEG01', 1), ('MO01', 16)], cant=1, nueva=nueva,
-          motivo=('L5 no incluye la legalización ni la certificación, que X5 sí mide (2.3.5.2 y 2.3.5.3). La instalación hay que legalizarla y certificarla igual: se añaden.' if nueva else None),
+        P('05', orden_leg, '3d3tt16.05.02' if orden_leg else None, 'ud', ('OPCIONAL — ' if nueva else '') + 'Legalización de la instalación de voz y datos', None if nueva else 1,
+          [('LEG01', 1), ('MO01', 16)], cant=1, nueva=nueva, oculto=nueva, etiqueta=('OPCIONAL · no suma en el total' if nueva else None),
+          motivo=('No figura en la hoja de L5 (X5 sí la mide, 2.3.5.2). La legalización de la red de voz y datos ante Industria es obligatoria en los edificios sujetos al reglamento de ICT (viviendas), no en un hotel: se deja como opcional por si la constructora o la propiedad la piden.' if nueva else None),
           long_desc='Proyecto, visado colegial, presentación y seguimiento ante Industria y entidades colaboradoras, tasas, pruebas reglamentarias y documentación final de obra (planos as-built, protocolos, certificados y garantías).'),
         P('05', orden_cert, '3d3tt16.05.03' if orden_cert else None, 'ud', 'Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra', None if nueva else 1,
           [('MO01', dias * 8), ('MO02', dias * 8)], cant=1, nueva=nueva,
           titulo_original=('Certificación clase E según 2ª revisión ISO/IEC 11801' if cert_orig_txt else None),
           motivo=(f"La medición pide certificar en clase E (Cat.6, 250 MHz) y toda la red es Cat.6A: hay que certificar en clase EA (500 MHz). " if cert_orig_txt else '') +
+                 ("L5 no tiene partida de certificación, pero sus tomas se piden «verificadas y certificadas» (2.3.2.4 a 2.3.2.7): la certificación es obligatoria y se valora aquí. " if nueva else '') +
                  f"Se certifican {cobre} enlaces de cobre y {fibras} fibras, con certificador propio del instalador.",
           long_desc='Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.'),
     ]

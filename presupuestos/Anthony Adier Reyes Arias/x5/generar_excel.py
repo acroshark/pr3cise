@@ -66,6 +66,7 @@ st_nav       = F(bold=True, font_color='white', bg_color='#1abc9c', align='cente
 st_cap_bar   = F(bold=True, bg_color='#EBEDEF', font_color='#17202A', valign='vcenter', top=1, bottom=1, border_color='#D6DBDF')
 st_cap_tot   = F(bold=True, bg_color='#EBEDEF', font_color='#17202A', num_format='#,##0.00 €', align='right', valign='vcenter', top=1, bottom=1, border_color='#D6DBDF')
 st_main      = F(bold=True, bg_color='white', valign='vcenter', top=1, border_color='#EAEDED', text_wrap=True)
+st_main_roja = F(bold=True, bg_color='#FDECEA', valign='vcenter', top=1, border_color='#EAEDED', text_wrap=True, font_color='#B91C1C')
 st_main_num  = F(bold=True, bg_color='white', align='center', valign='vcenter', top=1, border_color='#EAEDED', num_format='#,##0.00')
 st_main_eur  = F(bold=True, bg_color='white', num_format='#,##0.00 €', align='right', valign='vcenter', top=1, border_color='#EAEDED')
 st_sub_hdr   = F(bold=True, font_size=7, color='#ABB2B9', bg_color='#FDEDEC')
@@ -168,9 +169,12 @@ def escribir_partida(item, sumar=True):
     titulo = item.get('titulo') or item.get('desc', '')
     if item.get('cambio_modelo'):
         titulo += ' *'
-    if item.get('nueva'):
-        titulo += '  [PARTIDA AÑADIDA]'
-    ws_tec.write(row, 2, titulo, st_main)
+    obligatoria = item.get('nueva') and not item.get('oculto')
+    if obligatoria:
+        titulo += '  [AÑADIDA · OBLIGATORIA]'
+    elif item.get('nueva'):
+        titulo += '  [AÑADIDA · OPCIONAL]'
+    ws_tec.write(row, 2, titulo, st_main_roja if obligatoria else st_main)
     ws_tec.set_row(row, alto(titulo, 55))
     ws_tec.write(row, 3, item.get('ud', ''), st_main)
     ws_tec.write_number(row, 4, item.get('cant', 0), st_main_num)
@@ -420,8 +424,9 @@ for cap in CAPS:
     rc += 2
     for it in items:
         c = celdas[it['id']]
-        t = f"{it['id']} — {it.get('titulo') or it.get('desc', '')}" + (' *' if it.get('cambio_modelo') else '') + ('  [añadida]' if it.get('nueva') else '')
-        ws_cli.merge_range(rc, 1, rc, 2, t, F(bold=True, font_size=10, bg_color='white', top=1, left=1, border_color='#E5E8E8', font_color='#2C3E50', text_wrap=True, valign='top'))
+        roja = it.get('nueva') and not it.get('oculto')
+        t = f"{it['id']} — {it.get('titulo') or it.get('desc', '')}" + (' *' if it.get('cambio_modelo') else '') + ('  [añadida · obligatoria]' if roja else '')
+        ws_cli.merge_range(rc, 1, rc, 2, t, F(bold=True, font_size=10, bg_color='white', top=1, left=1, border_color='#E5E8E8', font_color='#B91C1C' if roja else '#2C3E50', text_wrap=True, valign='top'))
         ws_cli.write_formula(rc, 3, f"={DT}!{c['total']}*(1+{GGc}+{BIc})", F(bold=True, font_size=10, bg_color='white', top=1, right=1, border_color='#E5E8E8', num_format='#,##0.00 €', align='right', font_color='#2C3E50'))
         ws_cli.set_row(rc, alto(t, 55, 13, 16)); rc += 1
         fmt_mid = F(bg_color='white', left=1, border_color='#E5E8E8', font_size=9, font_color='#7F8C8D', italic=True)

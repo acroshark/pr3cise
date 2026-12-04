@@ -276,10 +276,17 @@ function marcaPartida(item) {
     if (item.cambio_modelo) {
         html += `<sup class="text-amber-600 font-bold ml-0.5 cursor-help" title="${escHtml('Modelo cambiado. En la medición original: ' + (item.titulo_original || '—'))}">*</sup>`;
     }
-    if (item.nueva) {
-        html += `<span class="ml-2 text-[10px] bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded font-bold uppercase tracking-wide whitespace-nowrap" title="No figura en la solicitud de oferta de la constructora">Partida añadida</span>`;
+    if (item.nueva && !item.oculto) {
+        html += `<span class="ml-2 text-[10px] bg-red-100 text-red-700 border border-red-300 px-1.5 py-0.5 rounded font-bold uppercase tracking-wide whitespace-nowrap" title="${escHtml('No figura en la hoja de mediciones, pero es obligatoria. ' + (item.motivo || ''))}">Añadida · obligatoria</span>`;
+    } else if (item.nueva) {
+        html += `<span class="ml-2 text-[10px] bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded font-bold uppercase tracking-wide whitespace-nowrap" title="No figura en la hoja de mediciones">Añadida</span>`;
     }
     return html;
+}
+
+// Título en rojo: partidas que no están en la hoja de mediciones pero que son obligatorias
+function claseTituloPartida(item) {
+    return (item.nueva && !item.oculto) ? 'text-red-700' : '';
 }
 
 function lineaMedicion(item) {
@@ -405,7 +412,7 @@ function renderCliente() {
                                 <span id="arrow-${item.id.replace('.', '-')}" class="transition-transform duration-300">▼</span>
                             </div>
                             <div>
-                                <p class="font-semibold text-gray-900 text-sm group-hover:text-black transition-colors">${item.id} - ${iL(item,'titulo') || iL(item,'desc')}${marcaPartida(item)}</p>
+                                <p class="font-semibold ${claseTituloPartida(item) || 'text-gray-900'} text-sm group-hover:text-black transition-colors">${item.id} - ${iL(item,'titulo') || iL(item,'desc')}${marcaPartida(item)}</p>
                                 ${item.old_id ? `<p class="text-[11px] text-gray-500 font-medium mt-0.5">${window.t('item.refOrig')} ${item.old_id}</p>` : ''}
                                 ${lineaMedicion(item)}
                                 <p class="text-xs text-gray-600 font-medium mt-1">${DEC.format(item.cant)} ${item.ud} x ${EUR.format(item.pVenta)}</p>
@@ -600,7 +607,7 @@ function renderCostes() {
                         ${item.old_id ? `<div class="text-[10px] text-gray-400 mt-1" title="${window.t('item.refOrig')}">${item.old_id}</div>` : ''}
                     </td>
                     <td class="p-3 font-medium text-gray-800">
-                        <span style="${hiddenStyle}">${iL(item,'desc')}</span>${marcaPartida(item)}
+                        <span class="${claseTituloPartida(item)}" style="${hiddenStyle}">${iL(item,'desc')}</span>${marcaPartida(item)}
                         ${biModifierText}
                         ${isHidden ? `<span class="ml-2 text-xs text-red-600 font-bold uppercase tracking-wider bg-red-100 px-1 py-0.5 rounded">${item.etiqueta_oculto || window.t('costes.hidden')}</span>` : ''}
                         ${lineaMedicion(item)}

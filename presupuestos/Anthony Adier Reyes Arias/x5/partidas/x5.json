@@ -1014,7 +1014,7 @@
    "ud": "ud",
    "titulo": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
    "desc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
-   "cant": 1040,
+   "cant": 844,
    "mo": 0.71,
    "mat": 2.52,
    "mat_lineal": 0.0,
@@ -1039,7 +1039,7 @@
    "longDesc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
    "old_id": "2.3.2.9 · 3d3tt16.02.09",
    "cant_original": 844,
-   "motivo": "La descripción original es la de un latiguillo de exterior IP67 (copiada de la partida anterior); para el parcheo del rack basta uno de interior LSZH. Cada puerto ocupado del panel necesita uno: 844 tomas + 196 cámaras = 1040."
+   "motivo": "La descripción original es la de un latiguillo de exterior IP67 (copiada de la partida anterior); para el parcheo del rack basta uno de interior LSZH. Se mantiene la medición: uno por toma."
   },
   {
    "id": "02.011",
@@ -1734,7 +1734,7 @@
    "ud": "ud",
    "titulo": "Conexión de cableado Cat.6A en panel (keystone)",
    "desc": "Conexión de cableado Cat.6A en panel (keystone)",
-   "cant": 1040,
+   "cant": 844,
    "mo": 2.55,
    "mat": 5.57,
    "mat_lineal": 0.0,
@@ -1759,7 +1759,7 @@
    "longDesc": "Suministro e instalación de conector RJ45 hembra Cat.6A (keystone) en el panel de parcheo; sin incluir cable. El conector del lado de la toma ya está incluido en cada toma.",
    "old_id": "2.3.4.7 · 3d3tt16.04.06",
    "cant_original": 868,
-   "motivo": "En el panel hace falta un conector por puerto: 844 tomas + 196 cámaras = 1040. La medición (868) cuenta las tomas pero no las cámaras, que también llegan al panel (por eso hay 56 paneles de 24 puertos). Si las cámaras van directas al switch PoE, quedan 844."
+   "motivo": "En el panel hace falta un conector por toma: 844 (se miden 868). Las cámaras van directas al switch PoE, como en la medición."
   },
   {
    "id": "04.008",
@@ -2388,7 +2388,7 @@
    "desc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2 4 MP",
    "cant": 58,
    "mo": 37.09,
-   "mat": 168.98,
+   "mat": 174.56,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2404,7 +2404,7 @@
      "codigo": "B27",
      "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 2,
      "precio": 5.58
     },
     {
@@ -2432,7 +2432,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.7 · 3d3tt22.01.07",
    "cant_original": 58
   },
@@ -2444,7 +2444,7 @@
    "desc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP",
    "cant": 118,
    "mo": 32.19,
-   "mat": 176.51,
+   "mat": 182.09,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2460,7 +2460,7 @@
      "codigo": "B27",
      "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 2,
      "precio": 5.58
     },
     {
@@ -2488,7 +2488,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.8 · 3d3tt22.01.08",
    "cant_original": 118
   },
@@ -2500,7 +2500,7 @@
    "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "cant": 20,
    "mo": 37.29,
-   "mat": 266.22,
+   "mat": 271.8,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2516,7 +2516,7 @@
      "codigo": "B27",
      "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 2,
      "precio": 5.58
     },
     {
@@ -2544,7 +2544,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.9 · 3d3tt22.01.08B",
    "cant_original": 20,
    "motivo": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.",
@@ -2932,8 +2932,8 @@
    "titulo": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "desc": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "cant": 4,
-   "mo": 24.53,
-   "mat": 160.0,
+   "mo": 6.38,
+   "mat": 154.55,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2945,36 +2945,21 @@
      "precio": 154.55
     },
     {
-     "tipo": "mat",
-     "codigo": "E23",
-     "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
-     "ud": "ud",
-     "rend": 1,
-     "precio": 5.45
-    },
-    {
      "tipo": "mo",
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.5,
+     "rend": 0.25,
      "precio": 25.52
-    },
-    {
-     "tipo": "mo",
-     "codigo": "MO02",
-     "desc": "Auxiliar de instalaciones de telecomunicaciones",
-     "ud": "h",
-     "rend": 0.5,
-     "precio": 23.54
     }
    ],
-   "longDesc": "Monitor Dahua LM32-F200N de 31,5\" Full HD IPS, incluso soporte de pared VESA; instalado.",
+   "longDesc": "Monitor Dahua LM32-F200N de 31,5\" Full HD IPS; instalado, conexionado y probado.",
    "old_id": "2.9.1.20 · 3d3tt22.01.19",
    "cant_original": 4,
    "motivo": "El LM32-S200 no se encuentra a la venta en España. Se presupuesta el LM32-F200N, el monitor Dahua de 32\" disponible. Si la propiedad exige uso 24/7 o 500 nits, hay que pedir precio del S200.",
    "cambio_modelo": true,
-   "titulo_original": "Monitor LM32-S200"
+   "titulo_original": "Monitor LM32-S200",
+   "nota_cliente": "Se instala con su propia peana, como pide la medición. Si los monitores van a pared, hace falta un soporte VESA por monitor (no incluido)."
   },
   {
    "id": "06.021",
@@ -3254,11 +3239,11 @@
    "id": "06.029",
    "cap": "06",
    "ud": "ud",
-   "titulo": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
-   "desc": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
+   "titulo": "Soporte de pared exterior para cámara domo",
+   "desc": "Soporte de pared exterior para cámara domo",
    "cant": 2,
    "mo": 11.77,
-   "mat": 12.15,
+   "mat": 7.36,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3270,14 +3255,6 @@
      "precio": 7.36
     },
     {
-     "tipo": "mat",
-     "codigo": "C23B",
-     "desc": "Caja de conexiones Dahua PFA137 para domo",
-     "ud": "ud",
-     "rend": 1,
-     "precio": 4.79
-    },
-    {
      "tipo": "mo",
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
@@ -3286,7 +3263,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
+   "longDesc": "Soporte de pared exterior para cámara domo",
    "old_id": "2.9.1.28 · 3d3tt22.01.28",
    "cant_original": 2,
    "motivo": "Solo se miden 2 soportes para 138 domos. Si hay más domos en exterior o en fachada, harán falta más. Confirmar con planos."
@@ -3536,7 +3513,7 @@
    "desc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
    "cant": 1,
    "mo": 10.21,
-   "mat": 8.39,
+   "mat": 12.47,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3557,6 +3534,22 @@
     },
     {
      "tipo": "mat",
+     "codigo": "E13B",
+     "desc": "Bastidor NEW UNICA 1 elemento",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 0.94
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E13C",
+     "desc": "Marco NEW UNICA 1 elemento antracita",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 3.14
+    },
+    {
+     "tipo": "mat",
      "codigo": "E12",
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
@@ -3572,7 +3565,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
+   "longDesc": "Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.",
    "old_id": "2.9.2.1.4 · 3d3tt22.02.02.10",
    "cant_original": 1
   },
@@ -4695,7 +4688,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 3.5 meses (10.5 meses-furgoneta). Mano de obra del presupuesto: 1901 h de técnico y 1439 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 2.9 meses de trabajo; se cuentan 3.5 meses con la puesta en marcha y los remates.",
+   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 3.5 meses (10.5 meses-furgoneta). Mano de obra del presupuesto: 1880 h de técnico y 1431 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 2.8 meses de trabajo; se cuentan 3.5 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -5030,7 +5023,7 @@
    "id": "E13B",
    "desc": "Bastidor NEW UNICA 1 elemento",
    "ud": "ud",
-   "cant": 312,
+   "cant": 313,
    "precio": 0.94,
    "pvp": 1.71,
    "tipo": "mat",
@@ -5042,7 +5035,7 @@
    "id": "E13C",
    "desc": "Marco NEW UNICA 1 elemento antracita",
    "ud": "ud",
-   "cant": 312,
+   "cant": 313,
    "precio": 3.14,
    "pvp": 5.7,
    "tipo": "mat",
@@ -5181,18 +5174,6 @@
    "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado."
   },
   {
-   "id": "E23",
-   "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
-   "ud": "ud",
-   "cant": 4,
-   "precio": 5.45,
-   "pvp": 5.45,
-   "tipo": "mat",
-   "url": "https://www.pccomponentes.com/tooq-soporte-de-pared-para-monitor-tv-32-70-vesa-400x400-max-45kg",
-   "proveedor": "PcComponentes",
-   "ref_proveedor": "LP1070F-B (cód. 10491063)"
-  },
-  {
    "id": "TIT-1",
    "desc": "CAPÍTULO 2 · CABLEADO ESTRUCTURADO, FIBRA Y ARMARIOS",
    "ud": "",
@@ -5235,7 +5216,7 @@
    "id": "B04",
    "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
    "ud": "ud",
-   "cant": 1771,
+   "cant": 1575,
    "precio": 5.57,
    "pvp": 5.86,
    "tipo": "mat",
@@ -5364,7 +5345,7 @@
    "id": "B10",
    "desc": "Latiguillo Cat.6A U/UTP LSZH 1 m Openetics 67201 (parcheo en rack)",
    "ud": "ud",
-   "cant": 1040,
+   "cant": 844,
    "precio": 2.52,
    "pvp": 2.52,
    "tipo": "mat",
@@ -5604,7 +5585,7 @@
    "id": "B27",
    "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
    "ud": "ud",
-   "cant": 309,
+   "cant": 505,
    "precio": 5.58,
    "pvp": 5.58,
    "tipo": "mat",
@@ -6121,18 +6102,6 @@
    "url": "https://www.orbitadigital.com/en/cctv-accessories/brackets/4986-dahua-pfb203w-b-soporte-de-pared-para-camaras-domo-apto-para-uso-en.html",
    "proveedor": "Orbita Digital",
    "ref_proveedor": "PFB203W-B"
-  },
-  {
-   "id": "C23B",
-   "desc": "Caja de conexiones Dahua PFA137 para domo",
-   "ud": "ud",
-   "cant": 2,
-   "precio": 4.79,
-   "pvp": 4.79,
-   "tipo": "mat",
-   "url": "https://www.orbitadigital.com/en/cctv-accessories/brackets/3656-dahua-dh-pfa137-dahua-junction-box.html",
-   "proveedor": "Orbita Digital",
-   "ref_proveedor": "DH-PFA137"
   },
   {
    "id": "TIT-4",
@@ -6692,7 +6661,7 @@
   },
   {
    "titulo": "Mediciones revisadas",
-   "texto": "Se han corregido 13 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
+   "texto": "Se han corregido 12 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
   },
   {
    "titulo": "Cómo trasladarlo a la solicitud de la constructora",
@@ -6813,7 +6782,7 @@
  ],
  "notas": [
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
-  "Mediciones revisadas. Se han corregido 13 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
+  "Mediciones revisadas. Se han corregido 12 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
   "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas.",
   "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (17 ud); Repetidor de señal Ajax ReX 2 (3 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",

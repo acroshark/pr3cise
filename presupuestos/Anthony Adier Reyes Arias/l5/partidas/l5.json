@@ -867,7 +867,7 @@
    "ud": "ud",
    "titulo": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
    "desc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
-   "cant": 347,
+   "cant": 294,
    "mo": 0.71,
    "mat": 2.52,
    "mat_lineal": 0.0,
@@ -890,7 +890,7 @@
     }
    ],
    "longDesc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
-   "motivo": "X5 mide un latiguillo de parcheo de 1 m por toma; en L5 se olvidaron (0 ud). Cada puerto ocupado del panel necesita uno: 294 tomas + 53 cámaras = 347.",
+   "motivo": "X5 mide un latiguillo de parcheo de 1 m por toma; en L5 se olvidaron (0 ud). Hace falta uno por toma para conectarla a la electrónica, con el mismo criterio que X5: 294. Las cámaras van directas al switch PoE, como en la medición.",
    "nueva": true
   },
   {
@@ -1277,7 +1277,7 @@
    "ud": "ud",
    "titulo": "Tarjeta SNMP para SAI",
    "desc": "Tarjeta SNMP para SAI",
-   "cant": 3,
+   "cant": 2,
    "mo": 12.76,
    "mat": 219.87,
    "mat_lineal": 0.0,
@@ -1302,7 +1302,7 @@
    "longDesc": "Adaptador SNMP en formato tarjeta para integrar el SAI en la red (IP), con software, cable de configuración, MIB y entradas para sondas de temperatura y humedad.",
    "old_id": "2.3.3.8 · 3d3tt16.03.09",
    "cant_original": 2,
-   "motivo": "Hay 3 SAI (2 de 3 kVA y 1 de 10 kVA) y solo 2 tarjetas SNMP: falta una para supervisar todos los SAI por red."
+   "motivo": "Se presupuesta la medición: 2 tarjetas para 3 SAI (2 de 3 kVA y 1 de 10 kVA). Propuesta de mejora: una tercera tarjeta para supervisar por red el tercer SAI."
   },
   {
    "id": "03.010",
@@ -1584,7 +1584,7 @@
    "ud": "ud",
    "titulo": "Conexión de cableado Cat.6A en panel (keystone)",
    "desc": "Conexión de cableado Cat.6A en panel (keystone)",
-   "cant": 347,
+   "cant": 294,
    "mo": 2.55,
    "mat": 5.57,
    "mat_lineal": 0.0,
@@ -1609,7 +1609,7 @@
    "longDesc": "Suministro e instalación de conector RJ45 hembra Cat.6A (keystone) en el panel de parcheo; sin incluir cable. El conector del lado de la toma ya está incluido en cada toma.",
    "old_id": "2.3.4.6 · 3d3tt16.04.06",
    "cant_original": 592,
-   "motivo": "Cada toma ya incluye su conector; en el panel hace falta uno por puerto: 294 tomas + 53 cámaras = 347. La medición (592, casi dos por toma) pagaría dos veces el conector del lado de la toma. Se supone que las cámaras también se parchean en el rack (así cuadran los 19 paneles); si van directas al switch PoE, quedan 294."
+   "motivo": "Cada toma ya incluye su conector; en el panel hace falta uno por toma: 294. La medición (592, casi dos por toma) pagaría dos veces el conector del lado de la toma. Las cámaras van directas al switch PoE, como en la medición."
   },
   {
    "id": "04.008",
@@ -1954,8 +1954,8 @@
    "id": "05.001",
    "cap": "05",
    "ud": "ud",
-   "titulo": "Legalización de la instalación de voz y datos",
-   "desc": "Legalización de la instalación de voz y datos",
+   "titulo": "OPCIONAL — Legalización de la instalación de voz y datos",
+   "desc": "OPCIONAL — Legalización de la instalación de voz y datos",
    "cant": 1,
    "mo": 2116.32,
    "mat": 0.0,
@@ -1979,8 +1979,10 @@
     }
    ],
    "longDesc": "Proyecto, visado colegial, presentación y seguimiento ante Industria y entidades colaboradoras, tasas, pruebas reglamentarias y documentación final de obra (planos as-built, protocolos, certificados y garantías).",
-   "motivo": "L5 no incluye la legalización ni la certificación, que X5 sí mide (2.3.5.2 y 2.3.5.3). La instalación hay que legalizarla y certificarla igual: se añaden.",
-   "nueva": true
+   "motivo": "No figura en la hoja de L5 (X5 sí la mide, 2.3.5.2). La legalización de la red de voz y datos ante Industria es obligatoria en los edificios sujetos al reglamento de ICT (viviendas), no en un hotel: se deja como opcional por si la constructora o la propiedad la piden.",
+   "nueva": true,
+   "oculto": true,
+   "etiqueta_oculto": "OPCIONAL · no suma en el total"
   },
   {
    "id": "05.002",
@@ -2011,7 +2013,7 @@
     }
    ],
    "longDesc": "Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.",
-   "motivo": "Se certifican 347 enlaces de cobre y 80 fibras, con certificador propio del instalador.",
+   "motivo": "L5 no tiene partida de certificación, pero sus tomas se piden «verificadas y certificadas» (2.3.2.4 a 2.3.2.7): la certificación es obligatoria y se valora aquí. Se certifican 347 enlaces de cobre y 80 fibras, con certificador propio del instalador.",
    "nueva": true
   },
   {
@@ -2236,7 +2238,7 @@
    "desc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2 4 MP",
    "cant": 4,
    "mo": 37.09,
-   "mat": 168.98,
+   "mat": 174.56,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2252,7 +2254,7 @@
      "codigo": "B27",
      "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 2,
      "precio": 5.58
     },
     {
@@ -2280,7 +2282,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.7 · 3d3tt22.01.07",
    "cant_original": 4
   },
@@ -2292,7 +2294,7 @@
    "desc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP",
    "cant": 45,
    "mo": 32.19,
-   "mat": 176.51,
+   "mat": 182.09,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2308,7 +2310,7 @@
      "codigo": "B27",
      "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 2,
      "precio": 5.58
     },
     {
@@ -2336,7 +2338,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.8 · 3d3tt22.01.08",
    "cant_original": 45
   },
@@ -2348,7 +2350,7 @@
    "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "cant": 4,
    "mo": 37.29,
-   "mat": 266.22,
+   "mat": 271.8,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2364,7 +2366,7 @@
      "codigo": "B27",
      "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 2,
      "precio": 5.58
     },
     {
@@ -2392,7 +2394,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conector RJ45 de campo. Instalada, orientada y configurada.",
+   "longDesc": "Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.9 · 3d3tt22.01.08B",
    "cant_original": 4,
    "motivo": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.",
@@ -2780,8 +2782,8 @@
    "titulo": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "desc": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "cant": 4,
-   "mo": 24.53,
-   "mat": 160.0,
+   "mo": 6.38,
+   "mat": 154.55,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2793,36 +2795,21 @@
      "precio": 154.55
     },
     {
-     "tipo": "mat",
-     "codigo": "E23",
-     "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
-     "ud": "ud",
-     "rend": 1,
-     "precio": 5.45
-    },
-    {
      "tipo": "mo",
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.5,
+     "rend": 0.25,
      "precio": 25.52
-    },
-    {
-     "tipo": "mo",
-     "codigo": "MO02",
-     "desc": "Auxiliar de instalaciones de telecomunicaciones",
-     "ud": "h",
-     "rend": 0.5,
-     "precio": 23.54
     }
    ],
-   "longDesc": "Monitor Dahua LM32-F200N de 31,5\" Full HD IPS, incluso soporte de pared VESA; instalado.",
+   "longDesc": "Monitor Dahua LM32-F200N de 31,5\" Full HD IPS; instalado, conexionado y probado.",
    "old_id": "2.9.1.20 · 3d3tt22.01.19",
    "cant_original": 4,
    "motivo": "El LM32-S200 no se encuentra a la venta en España. Se presupuesta el LM32-F200N, el monitor Dahua de 32\" disponible. Si la propiedad exige uso 24/7 o 500 nits, hay que pedir precio del S200.",
    "cambio_modelo": true,
-   "titulo_original": "Monitor LM32-S200"
+   "titulo_original": "Monitor LM32-S200",
+   "nota_cliente": "Se instala con su propia peana, como pide la medición. Si los monitores van a pared, hace falta un soporte VESA por monitor (no incluido)."
   },
   {
    "id": "06.021",
@@ -3102,11 +3089,11 @@
    "id": "06.029",
    "cap": "06",
    "ud": "ud",
-   "titulo": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
-   "desc": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
+   "titulo": "Soporte de pared exterior para cámara domo",
+   "desc": "Soporte de pared exterior para cámara domo",
    "cant": 4,
    "mo": 11.77,
-   "mat": 12.15,
+   "mat": 7.36,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3118,14 +3105,6 @@
      "precio": 7.36
     },
     {
-     "tipo": "mat",
-     "codigo": "C23B",
-     "desc": "Caja de conexiones Dahua PFA137 para domo",
-     "ud": "ud",
-     "rend": 1,
-     "precio": 4.79
-    },
-    {
      "tipo": "mo",
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
@@ -3134,7 +3113,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
+   "longDesc": "Soporte de pared exterior para cámara domo",
    "old_id": "2.9.1.28 · 3d3tt22.01.28",
    "cant_original": 4,
    "motivo": "Solo se miden 4 soportes para 49 domos. Si hay más domos en exterior o en fachada, harán falta más. Confirmar con planos."
@@ -3401,7 +3380,7 @@
    "desc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
    "cant": 1,
    "mo": 10.21,
-   "mat": 8.39,
+   "mat": 12.47,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3422,6 +3401,22 @@
     },
     {
      "tipo": "mat",
+     "codigo": "E13B",
+     "desc": "Bastidor NEW UNICA 1 elemento",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 0.94
+    },
+    {
+     "tipo": "mat",
+     "codigo": "E13C",
+     "desc": "Marco NEW UNICA 1 elemento antracita",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 3.14
+    },
+    {
+     "tipo": "mat",
      "codigo": "E12",
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
@@ -3437,7 +3432,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
+   "longDesc": "Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.",
    "old_id": "2.9.2.1.4 · 3d3tt22.02.02.10",
    "cant_original": 1
   },
@@ -3602,7 +3597,7 @@
    "titulo": "Cabecera IPTV Ekselans (satélite y TDT a IP)",
    "desc": "Cabecera IPTV Ekselans (satélite y TDT a IP)",
    "cant": 1,
-   "mo": 153.12,
+   "mo": 204.16,
    "mat": 4460.3,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -3659,11 +3654,11 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 6,
+     "rend": 8,
      "precio": 25.52
     }
    ],
-   "longDesc": "Cabecera IPTV Ekselans formada por chasis de rack CHR TR, fuente modular FA 524 KEY con telecontrol, transmodulador DVB-S/S2 a IP CM 8SH-IP (con entrada HDMI y reproductor USB, que hacen de módulo A/V) y transmodulador DVB-T/T2 a IP CM 8TC-IP (los módulos llevan la salida IP integrada); instalada y programada.",
+   "longDesc": "Cabecera IPTV Ekselans formada por chasis de rack CHR TR, fuente modular FA 524 KEY con telecontrol, transmodulador DVB-S/S2 a IP CM 8SH-IP (con entrada HDMI y reproductor USB, que hacen de módulo A/V) y transmodulador DVB-T/T2 a IP CM 8TC-IP (los módulos llevan la salida IP integrada); instalada, programada y puesta en marcha.",
    "old_id": "2.9.2.2.1 · 3d3tt22.02.02.1",
    "cant_original": 1,
    "motivo": "La medición nombra un «chasis EKS-IP-HE», un «módulo A/V» y un «módulo de salida IP» que no figuran en el catálogo actual de Ekselans. En la gama actual, la salida IP va dentro de cada transmodulador y la entrada de audio y vídeo propia la da el CM 8SH-IP (ficha de Ekselans: «1 HDMI input», «1 USB 2.0 input»): con él se puede emitir un canal propio del hotel sin módulos añadidos."
@@ -3747,8 +3742,8 @@
    "id": "07.010",
    "cap": "07",
    "ud": "ud",
-   "titulo": "Configuración remota del sistema IPTV",
-   "desc": "Configuración remota del sistema IPTV",
+   "titulo": "OPCIONAL — Configuración remota del sistema IPTV",
+   "desc": "OPCIONAL — Configuración remota del sistema IPTV",
    "cant": 1,
    "mo": 153.12,
    "mat": 0.0,
@@ -3763,16 +3758,18 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Configuración remota del sistema IPTV",
-   "motivo": "L5 no incluye el capítulo de puesta en marcha de IPTV que sí tiene X5 (2.9.2.3). Sin él, la cabecera no da servicio a los televisores.",
-   "nueva": true
+   "longDesc": "OPCIONAL — Configuración remota del sistema IPTV",
+   "motivo": "X5 la mide (2.9.2.3); en L5 no figura. La programación y la puesta en marcha de la cabecera ya van en su partida (2.9.2.2.1). Solo se añade si la constructora pide además la configuración remota del sistema.",
+   "nueva": true,
+   "oculto": true,
+   "etiqueta_oculto": "OPCIONAL · no suma en el total"
   },
   {
    "id": "07.011",
    "cap": "07",
    "ud": "ud",
-   "titulo": "Configuración de Smart TV de habitación",
-   "desc": "Configuración de Smart TV de habitación",
+   "titulo": "OPCIONAL — Configuración de Smart TV de habitación",
+   "desc": "OPCIONAL — Configuración de Smart TV de habitación",
    "cant": 73,
    "mo": 3.83,
    "mat": 0.0,
@@ -3787,16 +3784,18 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Configuración de Smart TV de habitación",
-   "motivo": "73 habitaciones (2 tomas RJ45 por habitación = 146): se supone un televisor por habitación.",
-   "nueva": true
+   "longDesc": "OPCIONAL — Configuración de Smart TV de habitación",
+   "motivo": "X5 la mide; en L5 no figura. Los televisores no están en esta oferta y su configuración la suele hacer quien los suministra. Si la constructora la pide: 73 televisores, uno por habitación.",
+   "nueva": true,
+   "oculto": true,
+   "etiqueta_oculto": "OPCIONAL · no suma en el total"
   },
   {
    "id": "07.012",
    "cap": "07",
    "ud": "ud",
-   "titulo": "Puesta en marcha del sistema IPTV",
-   "desc": "Puesta en marcha del sistema IPTV",
+   "titulo": "OPCIONAL — Puesta en marcha del sistema IPTV con los televisores",
+   "desc": "OPCIONAL — Puesta en marcha del sistema IPTV con los televisores",
    "cant": 1,
    "mo": 223.74,
    "mat": 0.0,
@@ -3819,8 +3818,11 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Puesta en marcha del sistema IPTV",
-   "nueva": true
+   "longDesc": "OPCIONAL — Puesta en marcha del sistema IPTV con los televisores",
+   "motivo": "X5 la mide; en L5 no figura. La puesta en marcha de la cabecera ya va en su partida; esta es la prueba con todos los televisores, si la constructora la pide.",
+   "nueva": true,
+   "oculto": true,
+   "etiqueta_oculto": "OPCIONAL · no suma en el total"
   },
   {
    "id": "08.001",
@@ -4236,7 +4238,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "2 furgonetas de carga mediana en alquiler de larga duración durante 2.0 meses (4.0 meses-furgoneta). Mano de obra del presupuesto: 668 h de técnico y 474 h de auxiliar. Con un equipo de 3 técnicos y 2 auxiliares (8 h/día, 21 días/mes) son 1.4 meses de trabajo; se cuentan 2.0 meses con la puesta en marcha y los remates.",
+   "longDesc": "2 furgonetas de carga mediana en alquiler de larga duración durante 2.0 meses (4.0 meses-furgoneta). Mano de obra del presupuesto: 624 h de técnico y 468 h de auxiliar. Con un equipo de 3 técnicos y 2 auxiliares (8 h/día, 21 días/mes) son 1.4 meses de trabajo; se cuentan 2.0 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4520,7 +4522,7 @@
    "id": "E13B",
    "desc": "Bastidor NEW UNICA 1 elemento",
    "ud": "ud",
-   "cant": 146,
+   "cant": 147,
    "precio": 0.94,
    "pvp": 1.71,
    "tipo": "mat",
@@ -4532,7 +4534,7 @@
    "id": "E13C",
    "desc": "Marco NEW UNICA 1 elemento antracita",
    "ud": "ud",
-   "cant": 146,
+   "cant": 147,
    "precio": 3.14,
    "pvp": 5.7,
    "tipo": "mat",
@@ -4671,18 +4673,6 @@
    "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado."
   },
   {
-   "id": "E23",
-   "desc": "Soporte de pared TooQ VESA para monitor de 32\"",
-   "ud": "ud",
-   "cant": 4,
-   "precio": 5.45,
-   "pvp": 5.45,
-   "tipo": "mat",
-   "url": "https://www.pccomponentes.com/tooq-soporte-de-pared-para-monitor-tv-32-70-vesa-400x400-max-45kg",
-   "proveedor": "PcComponentes",
-   "ref_proveedor": "LP1070F-B (cód. 10491063)"
-  },
-  {
    "id": "TIT-1",
    "desc": "CAPÍTULO 2 · CABLEADO ESTRUCTURADO, FIBRA Y ARMARIOS",
    "ud": "",
@@ -4725,7 +4715,7 @@
    "id": "B04",
    "desc": "Conector keystone RJ45 Cat.6A UTP sin herramienta WP",
    "ud": "ud",
-   "cant": 618,
+   "cant": 565,
    "precio": 5.57,
    "pvp": 5.86,
    "tipo": "mat",
@@ -4854,7 +4844,7 @@
    "id": "B10",
    "desc": "Latiguillo Cat.6A U/UTP LSZH 1 m Openetics 67201 (parcheo en rack)",
    "ud": "ud",
-   "cant": 347,
+   "cant": 294,
    "precio": 2.52,
    "pvp": 2.52,
    "tipo": "mat",
@@ -5094,7 +5084,7 @@
    "id": "B27",
    "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
    "ud": "ud",
-   "cant": 76,
+   "cant": 129,
    "precio": 5.58,
    "pvp": 5.58,
    "tipo": "mat",
@@ -5217,7 +5207,7 @@
    "id": "D09",
    "desc": "Tarjeta SNMP Salicru GX5 CS141MINI (663AA002207)",
    "ud": "ud",
-   "cant": 3,
+   "cant": 2,
    "precio": 219.87,
    "pvp": 258.67,
    "tipo": "mat",
@@ -5611,18 +5601,6 @@
    "url": "https://www.orbitadigital.com/en/cctv-accessories/brackets/4986-dahua-pfb203w-b-soporte-de-pared-para-camaras-domo-apto-para-uso-en.html",
    "proveedor": "Orbita Digital",
    "ref_proveedor": "PFB203W-B"
-  },
-  {
-   "id": "C23B",
-   "desc": "Caja de conexiones Dahua PFA137 para domo",
-   "ud": "ud",
-   "cant": 4,
-   "precio": 4.79,
-   "pvp": 4.79,
-   "tipo": "mat",
-   "url": "https://www.orbitadigital.com/en/cctv-accessories/brackets/3656-dahua-dh-pfa137-dahua-junction-box.html",
-   "proveedor": "Orbita Digital",
-   "ref_proveedor": "DH-PFA137"
   },
   {
    "id": "TIT-4",
@@ -6067,18 +6045,6 @@
    "proveedor": "",
    "estimado": true,
    "sin_ficha": "Servicio: no tiene ficha de producto."
-  },
-  {
-   "id": "LEG01",
-   "desc": "Legalización: honorarios de ingeniero, visado colegial y tasas",
-   "ud": "ud",
-   "cant": 1,
-   "precio": 1708.0,
-   "pvp": 1708.0,
-   "tipo": "maq",
-   "url": "https://www.coit.es/sites/default/files/20221205_tarifas_2024_visado.pdf",
-   "proveedor": "COIT (visado) + estimación de honorarios",
-   "estimado": true
   }
  ],
  "notasCliente": [
@@ -6088,7 +6054,7 @@
   },
   {
    "titulo": "Mediciones revisadas",
-   "texto": "Se han corregido 13 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
+   "texto": "Se han corregido 12 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
   },
   {
    "titulo": "Cómo trasladarlo a la solicitud de la constructora",
@@ -6096,11 +6062,11 @@
   },
   {
    "titulo": "Partidas añadidas",
-   "texto": "9 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Legalización de la instalación de voz y datos; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro); Configuración remota del sistema IPTV; Configuración de Smart TV de habitación; Puesta en marcha del sistema IPTV."
+   "texto": "5 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro)."
   },
   {
    "titulo": "No incluido en el total (opcional)",
-   "texto": "Switches de acceso adicionales Cisco C1300-48MGP-4X (6 ud); Repetidor de señal Ajax ReX 2 (2 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide."
+   "texto": "Switches de acceso adicionales Cisco C1300-48MGP-4X (6 ud); Legalización de la instalación de voz y datos (1 ud); Repetidor de señal Ajax ReX 2 (2 ud); Configuración remota del sistema IPTV (1 ud); Configuración de Smart TV de habitación (73 ud); Puesta en marcha del sistema IPTV con los televisores (1 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide."
   },
   {
    "titulo": "Partidas suprimidas",
@@ -6209,10 +6175,10 @@
  ],
  "notas": [
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
-  "Mediciones revisadas. Se han corregido 13 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
+  "Mediciones revisadas. Se han corregido 12 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
-  "Partidas añadidas. 9 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Legalización de la instalación de voz y datos; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro); Configuración remota del sistema IPTV; Configuración de Smart TV de habitación; Puesta en marcha del sistema IPTV.",
-  "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (6 ud); Repetidor de señal Ajax ReX 2 (2 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
+  "Partidas añadidas. 5 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro).",
+  "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (6 ud); Legalización de la instalación de voz y datos (1 ud); Repetidor de señal Ajax ReX 2 (2 ud); Configuración remota del sistema IPTV (1 ud); Configuración de Smart TV de habitación (73 ud); Puesta en marcha del sistema IPTV con los televisores (1 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
   "Partidas suprimidas. Ninguna.",
   "Exclusiones. Ayudas de albañilería (rozas, taladros y recibidos, salvo los pasos de forjado de la fibra), canalizaciones no medidas, obra civil y tubo del garaje, alimentación eléctrica hasta racks y SAI, suministro de televisores, cuotas mensuales (CRA de alarmas, SIM de datos, línea de internet), licencias de mantenimiento de software y mantenimiento posterior.",
   "Partidas a tanto alzado. La red de distribución vertical de TV, la distribución de llamadas de aseos y la semaforización vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán.",
