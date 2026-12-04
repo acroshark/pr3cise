@@ -1,9 +1,6 @@
 <?php
-// Contraseña de la descarga del Excel, distinta de la de la web.
-// No se guarda en git (el repositorio es público): vive en clave_excel.php,
-// que la acción «Subir presupuestos» crea a partir del secreto
-// CLAVE_EXCEL_<CLIENTE> (o CLAVE_EXCEL_<CLIENTE>_<OBRA>). Sin ese secreto,
-// clave_excel.php queda vacío y la descarga está bloqueada.
+// Descarga del Excel: misma contraseña que la web (clave.php), pero solo si
+// el interruptor excel_activo.php está en true. Si no, está bloqueada.
 require __DIR__ . '/sesion.php';
 header('Content-Type: application/json; charset=utf-8');
 
@@ -17,18 +14,19 @@ if (!pr3_autenticado()) {
     echo json_encode(['success' => false, 'message' => 'Introduce primero la contraseña del presupuesto.']);
     exit;
 }
-$clave_excel = is_file(__DIR__ . '/clave_excel.php') ? (string) (include __DIR__ . '/clave_excel.php') : '';
-if ($clave_excel === '') {
+$activo = is_file(__DIR__ . '/excel_activo.php') && (include __DIR__ . '/excel_activo.php') === true;
+if (!$activo) {
     echo json_encode(['success' => false, 'bloqueado' => true,
         'message' => 'La descarga del Excel está desactivada mientras se revisa el presupuesto.']);
     exit;
 }
+$clave = is_file(__DIR__ . '/clave.php') ? (string) (include __DIR__ . '/clave.php') : '';
 $input = json_decode(file_get_contents('php://input'), true);
 $password = is_array($input) ? (string) ($input['password'] ?? '') : '';
-if (hash_equals($clave_excel, $password)) {
+if ($clave !== '' && hash_equals($clave, $password)) {
     pr3_marcar_excel();
     echo json_encode(['success' => true]);
 } else {
     usleep(400000); // frena los intentos por fuerza bruta
-    echo json_encode(['success' => false, 'message' => 'Contraseña de Excel incorrecta']);
+    echo json_encode(['success' => false, 'message' => 'Contraseña incorrecta']);
 }

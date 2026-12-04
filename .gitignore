@@ -38,7 +38,6 @@ _deploy-*.zip
 # Contraseñas de los presupuestos (el repositorio es público). En el servidor
 # las crea la acción "Subir presupuestos" desde los secretos de GitHub.
 presupuestos/**/clave.php
-presupuestos/**/clave_excel.php
 
 # Documentos de la constructora (solicitudes de oferta) y copias rellenas: no van al repositorio público
 presupuestos/**/*Solicitud de oferta*.xlsx
