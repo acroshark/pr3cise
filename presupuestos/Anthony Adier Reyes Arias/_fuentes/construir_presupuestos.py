@@ -494,7 +494,9 @@ def partidas_comunes(E):
     a(P('08', '2.9.4.6', '3d3tt22.04.06', 'ud', 'Dispositivo empotrable de presencia y anulación', n, [('T22F', 1), ('E12', 1), ('MO01', 0.5)]))
     a(P('08', '2.9.4.7', '3d3tt22.04.07', 'ud', 'Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834', n,
         [('T22G', 1), ('E19', 20), ('E11', 20), ('E21', 5), ('MO01', 2), ('MO02', 2)], cant=z['fuentes'],
-        motivo=f"La constructora mide una fuente de 9 A por aseo ({n}). Cada dispositivo Medicall consume unos pocos mA: {'una fuente basta' if z['fuentes'] == 1 else str(z['fuentes']) + ' fuentes (una por zona de plantas) bastan'} para los {n} aseos. El circuito desde el cuadro de planta queda incluido.",
+        motivo=(f"Se presupuesta la medición: una fuente de 9 A por aseo ({n}), con su circuito desde el cuadro de planta. Propuesta de mejora, a criterio de la DF: cada dispositivo Medicall consume unos pocos mA, así que {'una fuente bastaría' if z['propuesta'] == 1 else str(z['propuesta']) + ' fuentes (una por zona de plantas) bastarían'} para los {n} aseos."
+                if z['fuentes'] == n else
+                f"La constructora mide una fuente de 9 A por aseo ({n}). Cada dispositivo Medicall consume unos pocos mA: {'una fuente basta' if z['fuentes'] == 1 else str(z['fuentes']) + ' fuentes (una por zona de plantas) bastan'} para los {n} aseos. El circuito desde el cuadro de planta queda incluido."),
         long_desc='Fuente de alimentación Zettler ref. 015.070, 230 Vca/27 Vcc 9 A, SELV clase III, con filtro EN 61000-3-2 y alojamiento para baterías (VDE 0834), incluso circuito de alimentación desde el cuadro secundario de planta; instalada.'))
     a(P('08', '2.9.4.8', '3d3tt22.04.08', 'ud', 'Batería plomo-ácido 12 V 12 Ah VDE 0834', n,
         [('T23', 1), ('MO01', 0.25)], cant=z['fuentes'] * 2,
@@ -522,17 +524,22 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
     a(P('06', '2.9.1.1', '3d3tt22.01.01', 'ud', 'Central de grabación NVR Dahua 64 canales 4K', 1,
         [('C02', 1), ('E21', 3), ('MO01', 3)], cant=nvr,
         titulo_original='CENTRAL DE GRABACIÓN NVR5432-16P-I (32 canales)',
-        motivo=f"Se miden {cams} cámaras ({n_bullet} bullet + {n_d3441} domo 3441 + {n_d5442} domo 5442) y un solo NVR de 32 canales: {cams - 32} cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales y 8 discos: {nvr} ud = {nvr * 64} canales.",
+        motivo=f"Se miden {cams} cámaras ({n_bullet} bullet + {n_d3441} domo 3441 + {n_d5442} domo 5442) y un solo NVR de 32 canales: {cams - 32} cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales: {nvr} ud = {nvr * 64} canales.",
         long_desc='Grabador NVR Dahua DHI-NVR5864-EI2 de 64 canales, 4K, H.265, 8 bahías de disco, 2 HDMI, con analítica; instalado, configurado y funcionando.',
         nota='El NVR5864-EI2 admite RAID 1 pero no RAID 5. Si la propiedad exige redundancia de grabación (RAID 5/6), el modelo es el NVR5864-XI, unos 900 € más por equipo.'))
     a(P('06', '2.9.1.2', '3d3tt22.01.02', 'ud', 'Disco Seagate SkyHawk 4 TB para videovigilancia', hdd_orig,
         [('C03', 1), ('MO01', 0.1)], cant=hdd,
         titulo_original='HDD SATA 4TB Seagate SATA4000SV35',
-        motivo=f"4 discos de 4 TB no bastan para {cams} cámaras de 4 MP. Con 8 discos por NVR hay {nvr * 8 * 4} TB: unos {round(nvr * 8 * 4 * 1e12 / (cams * 2e6 / 8 * 86400))} días de grabación continua a 2 Mbps por cámara (la AEPD permite hasta 30). Además, «SATA4000SV35» no es un modelo de Seagate (es un código interno de un distribuidor): el SkyHawk de 4 TB es el ST4000VX016.",
+        motivo=("«SATA4000SV35» no es un modelo de Seagate (es un código interno de un distribuidor): el SkyHawk de 4 TB es el ST4000VX016. " +
+                (f"Se presupuesta la medición: {hdd} discos ({hdd * 4} TB) dan unos {round(hdd * 4 * 1e12 / (cams * 2e6 / 8 * 86400))} días de grabación continua a 2 Mbps por cámara. Propuesta de mejora, a criterio de la propiedad: con 8 discos por NVR ({nvr * 8}) se llega a unos {round(nvr * 8 * 4 * 1e12 / (cams * 2e6 / 8 * 86400))} días (la AEPD permite hasta 30)."
+                 if hdd == hdd_orig else
+                 f"4 discos de 4 TB no bastan para {cams} cámaras de 4 MP. Con 8 discos por NVR hay {nvr * 8 * 4} TB: unos {round(nvr * 8 * 4 * 1e12 / (cams * 2e6 / 8 * 86400))} días de grabación continua a 2 Mbps por cámara (la AEPD permite hasta 30).")),
         long_desc='Disco duro Seagate SkyHawk 4 TB (ST4000VX016) especial videovigilancia; instalado en el NVR.'))
     a(P('06', '2.9.1.3', '3d3tt22.01.03', 'ud', 'Switch de agregación Dahua S5436-24GF8GT4XF', agr_orig,
         [('C04', 1), ('MO01', 3)], cant=agr, titulo_original='Switch 24 puertos PFS5936-24GF8GT4XF',
-        motivo=f"Se mide un switch de agregación por cada switch PoE ({agr_orig}). Un solo equipo de 24 puertos SFP agrupa la fibra de todos los switches de planta ({poe} enlaces).",
+        motivo=(f"Se presupuesta la medición: un switch de agregación por cada switch PoE medido ({agr_orig}). Propuesta de mejora, a criterio de la DF: un solo equipo de 24 puertos SFP agruparía la fibra de todos los switches de planta ({poe} enlaces)."
+                if agr == agr_orig else
+                f"Se mide un switch de agregación por cada switch PoE ({agr_orig}). Un solo equipo de 24 puertos SFP agrupa la fibra de todos los switches de planta ({poe} enlaces)."),
         long_desc='Switch Dahua S5436-24GF8GT4XF (24 SFP, 8 RJ45, 4 SFP+ 10G), sustituto del PFS5936-24GF8GT4XF, capa 2+, VLAN, agregación, STP/RSTP/MSTP/ERPS; instalado y configurado.'))
     a(P('06', '2.9.1.4', '3d3tt22.01.04', 'ud', 'Switch PoE Dahua PFS4226-24ET-360', poe_orig,
         [('C05', 1), ('MO01', 1.0)], cant=poe,
@@ -542,7 +549,9 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         long_desc='Switch PoE Dahua PFS4226-24ET-360: 24 puertos PoE (2 de 90 W), 2 uplink combo RJ45/SFP, 360 W; instalado.'))
     a(P('06', '2.9.1.5', '3d3tt22.01.05', 'ud', 'Módulo SFP Dahua GSFP-1310T-20-SMF', sfp_orig,
         [('C06', 1), ('MO01', 0.1)], cant=sfp,
-        motivo=f"Cada enlace switch PoE ↔ agregación lleva un módulo T y uno R: {poe} enlaces = {sfp} pares (se medían {sfp_orig}). Ojo: son módulos monomodo; si el troncal de planta es OM4 (multimodo), hay que cambiarlos por SFP multimodo (más baratos).",
+        motivo=(f"Se presupuesta la medición ({sfp_orig} de cada), coherente con los {agr} switches de agregación medidos. Si se agrupa todo en un solo switch de agregación (propuesta de mejora), bastan {poe}: un módulo T y uno R por switch PoE."
+                if sfp == sfp_orig else
+                f"Cada enlace switch PoE ↔ agregación lleva un módulo T y uno R: {poe} enlaces = {sfp} pares (se medían {sfp_orig})."),
         long_desc='Módulo SFP Dahua GSFP-1310T-20-SMF, BiDi monomodo LC 1 Gbps 20 km; instalado.',
         nota='Los módulos medidos son monomodo y la fibra que llega a los racks de planta es multimodo OM4: un SFP monomodo no debe usarse sobre fibra multimodo. Antes de pedirlos, la dirección facultativa debe confirmar por qué fibra van los enlaces del CCTV; si es la OM4, se cambian por SFP multimodo (más baratos).'))
     a(P('06', '2.9.1.6', '3d3tt22.01.06', 'ud', 'Módulo SFP Dahua GSFP-1310R-20-SMF', sfp_orig,

@@ -106,11 +106,11 @@ L5 = dict(
     cctv=None,  # se rellena abajo
     tv=tv_l5(),
     aseos=3,
-    zettler=dict(fuentes=1, m_4x2=120, m_2x2=60, m_tubo=150, cajas=10, h_tec=8, h_aux=12),
+    zettler=dict(fuentes=3, propuesta=1, m_4x2=120, m_2x2=60, m_tubo=150, cajas=10, h_tec=8, h_aux=12),
     equipo=dict(tecnicos=3, auxiliares=2, furgonetas=2),   # 04/12/2026: con el reparto revisado, 3+2 equilibra las horas (antes 2+2)
     portes=10,
 )
-L5['cctv'] = cctv(L5, 4, 45, 4, nvr=1, hdd_orig=4, hdd=8, agr_orig=3, agr=1, poe_orig=3, poe=3, sfp_orig=8, sfp=3,
+L5['cctv'] = cctv(L5, 4, 45, 4, nvr=1, hdd_orig=4, hdd=4, agr_orig=3, agr=3, poe_orig=3, poe=3, sfp_orig=8, sfp=8,
                   lic_extra=lic_video(L5_CAMS), vdp=VDP, soporte=4, soporte_orig=4,
                   ajax=dict(door=22, pir=21, rex=2))
 
@@ -177,7 +177,7 @@ X5 = dict(
     cctv=None,
     tv=tv_x5(),
     aseos=9,
-    zettler=dict(fuentes=2, m_4x2=300, m_2x2=180, m_tubo=400, cajas=25, h_tec=20, h_aux=30),
+    zettler=dict(fuentes=9, propuesta=2, m_4x2=300, m_2x2=180, m_tubo=400, cajas=25, h_tec=20, h_aux=30),
     semaforos=[P('09', '2.9.6.1', '3d3tt22.07.01', 'ud', 'Semaforización de la rampa del aparcamiento', 1,
                  [('T24', 4), ('T25', 2), ('T25B', 2), ('T26', 2), ('T26B', 2), ('SUB01', 2), ('E19', 120), ('E21', 20), ('MO01', 16), ('MO02', 16)],
                  motivo='Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte. La medición pide el cuadro de maniobra en armario estanco y la placa de control Aprimatic se vende sin caja: se añade una caja estanca IP66 por placa. A confirmar con el distribuidor antes del pedido: grado IP65 de los semáforos, lógica de paso alternativo y entradas de detector de la placa, y existencias (figuraban agotados el 04/12/2026).',
@@ -185,7 +185,7 @@ X5 = dict(
     equipo=dict(tecnicos=4, auxiliares=3, furgonetas=3),
     portes=20,
 )
-X5['cctv'] = cctv(X5, 58, 118, 20, nvr=4, hdd_orig=4, hdd=32, agr_orig=7, agr=1, poe_orig=7, poe=9, sfp_orig=12, sfp=9,
+X5['cctv'] = cctv(X5, 58, 118, 20, nvr=4, hdd_orig=4, hdd=4, agr_orig=7, agr=7, poe_orig=7, poe=9, sfp_orig=12, sfp=12,
                   lic_extra=lic_video(X5_CAMS), vdp=VDP, soporte=2, soporte_orig=2,
                   ajax=dict(door=46, pir=23, rex=3))
 
@@ -224,7 +224,7 @@ def notas_para(bid, E, plazo, dataCoste):
         {'titulo': 'Seguro de responsabilidad civil', 'texto': 'La constructora pedirá una póliza de RC con un capital mínimo (suele ser de 300.000 € a 600.000 €). Si la tuya no llega, la ampliación es un gasto más.'},
         {'titulo': 'Medios de elevación', 'texto': 'No se incluye plataforma elevadora. Las cámaras del garaje y de fachada y la torreta de antenas en cubierta pueden necesitarla (alquiler aproximado de 80 € a 150 € al día). Pregunta si la constructora la pone a disposición.'},
         {'titulo': 'Tiempos muertos', 'texto': 'El plazo calculado supone trabajo continuo. Si hay que esperar a otros gremios o volver por fases, sube el coste de furgonetas y desplazamientos (partidas del capítulo 10) y las horas improductivas.'},
-        {'titulo': 'Partidas medidas de menos', 'texto': f"Al corregir la medición, algunas partidas suben (NVR, discos, licencias, switches PoE, empalmes y latiguillos). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."},
+        {'titulo': 'Partidas medidas de menos', 'texto': f"Al corregir la medición, algunas partidas suben (NVR, licencias, switches PoE, empalmes y latiguillos). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."},
         {'titulo': 'Garantía y postventa', 'texto': 'Durante el año de garantía habrá visitas (ajuste de cámaras, discos, configuraciones de TV). Reserva entre un 1 % y un 2 % para ello; no está en el precio.'},
         {'titulo': 'Herramienta propia', 'texto': 'No se incluye alquiler de fusionadora de fibra ni de certificador de cableado: se suponen propios, como el resto de herramienta (crimpadoras, comprobadores, escaleras, taladros). Si no los tienes, el alquiler ronda 90-100 €/día la fusionadora y 150-170 €/día el certificador, y el certificador debe tener la calibración en vigor para que el certificado valga.'},
         {'titulo': 'Coordinación con el otro edificio', 'texto': f"Este presupuesto ({bid.upper()}) y el de {otro} comparten obra: si te adjudican los dos, el plazo y las furgonetas se pueden compartir y bajar algo el precio. Aquí se calculan por separado."},

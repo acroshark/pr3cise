@@ -2205,7 +2205,7 @@
    "longDesc": "Grabador NVR Dahua DHI-NVR5864-EI2 de 64 canales, 4K, H.265, 8 bahías de disco, 2 HDMI, con analítica; instalado, configurado y funcionando.",
    "old_id": "2.9.1.1 · 3d3tt22.01.01",
    "cant_original": 1,
-   "motivo": "Se miden 196 cámaras (58 bullet + 118 domo 3441 + 20 domo 5442) y un solo NVR de 32 canales: 164 cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales y 8 discos: 4 ud = 256 canales.",
+   "motivo": "Se miden 196 cámaras (58 bullet + 118 domo 3441 + 20 domo 5442) y un solo NVR de 32 canales: 164 cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales: 4 ud = 256 canales.",
    "cambio_modelo": true,
    "titulo_original": "CENTRAL DE GRABACIÓN NVR5432-16P-I (32 canales)",
    "nota_cliente": "El NVR5864-EI2 admite RAID 1 pero no RAID 5. Si la propiedad exige redundancia de grabación (RAID 5/6), el modelo es el NVR5864-XI, unos 900 € más por equipo."
@@ -2216,7 +2216,7 @@
    "ud": "ud",
    "titulo": "Disco Seagate SkyHawk 4 TB para videovigilancia",
    "desc": "Disco Seagate SkyHawk 4 TB para videovigilancia",
-   "cant": 32,
+   "cant": 4,
    "mo": 2.55,
    "mat": 149.13,
    "mat_lineal": 0.0,
@@ -2241,7 +2241,7 @@
    "longDesc": "Disco duro Seagate SkyHawk 4 TB (ST4000VX016) especial videovigilancia; instalado en el NVR.",
    "old_id": "2.9.1.2 · 3d3tt22.01.02",
    "cant_original": 4,
-   "motivo": "4 discos de 4 TB no bastan para 196 cámaras de 4 MP. Con 8 discos por NVR hay 128 TB: unos 30 días de grabación continua a 2 Mbps por cámara (la AEPD permite hasta 30). Además, «SATA4000SV35» no es un modelo de Seagate (es un código interno de un distribuidor): el SkyHawk de 4 TB es el ST4000VX016.",
+   "motivo": "«SATA4000SV35» no es un modelo de Seagate (es un código interno de un distribuidor): el SkyHawk de 4 TB es el ST4000VX016. Se presupuesta la medición: 4 discos (16 TB) dan unos 4 días de grabación continua a 2 Mbps por cámara. Propuesta de mejora, a criterio de la propiedad: con 8 discos por NVR (32) se llega a unos 30 días (la AEPD permite hasta 30).",
    "cambio_modelo": true,
    "titulo_original": "HDD SATA 4TB Seagate SATA4000SV35"
   },
@@ -2251,7 +2251,7 @@
    "ud": "ud",
    "titulo": "Switch de agregación Dahua S5436-24GF8GT4XF",
    "desc": "Switch de agregación Dahua S5436-24GF8GT4XF",
-   "cant": 1,
+   "cant": 7,
    "mo": 76.56,
    "mat": 920.31,
    "mat_lineal": 0.0,
@@ -2276,7 +2276,7 @@
    "longDesc": "Switch Dahua S5436-24GF8GT4XF (24 SFP, 8 RJ45, 4 SFP+ 10G), sustituto del PFS5936-24GF8GT4XF, capa 2+, VLAN, agregación, STP/RSTP/MSTP/ERPS; instalado y configurado.",
    "old_id": "2.9.1.3 · 3d3tt22.01.03",
    "cant_original": 7,
-   "motivo": "Se mide un switch de agregación por cada switch PoE (7). Un solo equipo de 24 puertos SFP agrupa la fibra de todos los switches de planta (9 enlaces).",
+   "motivo": "Se presupuesta la medición: un switch de agregación por cada switch PoE medido (7). Propuesta de mejora, a criterio de la DF: un solo equipo de 24 puertos SFP agruparía la fibra de todos los switches de planta (9 enlaces).",
    "cambio_modelo": true,
    "titulo_original": "Switch 24 puertos PFS5936-24GF8GT4XF"
   },
@@ -2319,7 +2319,7 @@
    "ud": "ud",
    "titulo": "Módulo SFP Dahua GSFP-1310T-20-SMF",
    "desc": "Módulo SFP Dahua GSFP-1310T-20-SMF",
-   "cant": 9,
+   "cant": 12,
    "mo": 2.55,
    "mat": 33.65,
    "mat_lineal": 0.0,
@@ -2344,7 +2344,7 @@
    "longDesc": "Módulo SFP Dahua GSFP-1310T-20-SMF, BiDi monomodo LC 1 Gbps 20 km; instalado.",
    "old_id": "2.9.1.5 · 3d3tt22.01.05",
    "cant_original": 12,
-   "motivo": "Cada enlace switch PoE ↔ agregación lleva un módulo T y uno R: 9 enlaces = 9 pares (se medían 12). Ojo: son módulos monomodo; si el troncal de planta es OM4 (multimodo), hay que cambiarlos por SFP multimodo (más baratos).",
+   "motivo": "Se presupuesta la medición (12 de cada), coherente con los 7 switches de agregación medidos. Si se agrupa todo en un solo switch de agregación (propuesta de mejora), bastan 9: un módulo T y uno R por switch PoE.",
    "nota_cliente": "Los módulos medidos son monomodo y la fibra que llega a los racks de planta es multimodo OM4: un SFP monomodo no debe usarse sobre fibra multimodo. Antes de pedirlos, la dirección facultativa debe confirmar por qué fibra van los enlaces del CCTV; si es la OM4, se cambian por SFP multimodo (más baratos)."
   },
   {
@@ -2353,7 +2353,7 @@
    "ud": "ud",
    "titulo": "Módulo SFP Dahua GSFP-1310R-20-SMF",
    "desc": "Módulo SFP Dahua GSFP-1310R-20-SMF",
-   "cant": 9,
+   "cant": 12,
    "mo": 2.55,
    "mat": 33.65,
    "mat_lineal": 0.0,
@@ -4414,7 +4414,7 @@
    "ud": "ud",
    "titulo": "Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834",
    "desc": "Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834",
-   "cant": 2,
+   "cant": 9,
    "mo": 98.12,
    "mat": 422.7,
    "mat_lineal": 50.2,
@@ -4471,7 +4471,7 @@
    "longDesc": "Fuente de alimentación Zettler ref. 015.070, 230 Vca/27 Vcc 9 A, SELV clase III, con filtro EN 61000-3-2 y alojamiento para baterías (VDE 0834), incluso circuito de alimentación desde el cuadro secundario de planta; instalada.",
    "old_id": "2.9.4.7 · 3d3tt22.04.07",
    "cant_original": 9,
-   "motivo": "La constructora mide una fuente de 9 A por aseo (9). Cada dispositivo Medicall consume unos pocos mA: 2 fuentes (una por zona de plantas) bastan para los 9 aseos. El circuito desde el cuadro de planta queda incluido."
+   "motivo": "Se presupuesta la medición: una fuente de 9 A por aseo (9), con su circuito desde el cuadro de planta. Propuesta de mejora, a criterio de la DF: cada dispositivo Medicall consume unos pocos mA, así que 2 fuentes (una por zona de plantas) bastarían para los 9 aseos."
   },
   {
    "id": "08.008",
@@ -4479,7 +4479,7 @@
    "ud": "ud",
    "titulo": "Batería plomo-ácido 12 V 12 Ah VDE 0834",
    "desc": "Batería plomo-ácido 12 V 12 Ah VDE 0834",
-   "cant": 4,
+   "cant": 18,
    "mo": 6.38,
    "mat": 25.2,
    "mat_lineal": 0.0,
@@ -4504,7 +4504,7 @@
    "longDesc": "Batería recargable sin mantenimiento 12 V 12 Ah de plomo-ácido AGM Upower BATT-1212-U (equivalente a la Power Sonic PS-12120 de la medición), para cumplimiento de VDE 0834, instalada en la fuente de alimentación (2 en serie por fuente).",
    "old_id": "2.9.4.8 · 3d3tt22.04.08",
    "cant_original": 9,
-   "motivo": "La fuente trabaja a 27 Vcc: necesita dos baterías de 12 V en serie (24 V). Se miden 2 por fuente (4) en lugar de 1 por aseo (9)."
+   "motivo": "La fuente trabaja a 27 Vcc: necesita dos baterías de 12 V en serie (24 V). Se miden 2 por fuente (18) en lugar de 1 por aseo (9)."
   },
   {
    "id": "08.009",
@@ -4695,7 +4695,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 3.5 meses (10.5 meses-furgoneta). Mano de obra del presupuesto: 1867 h de técnico y 1425 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 2.8 meses de trabajo; se cuentan 3.5 meses con la puesta en marcha y los remates.",
+   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 3.5 meses (10.5 meses-furgoneta). Mano de obra del presupuesto: 1901 h de técnico y 1439 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 2.9 meses de trabajo; se cuentan 3.5 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4994,7 +4994,7 @@
    "id": "E11",
    "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
    "ud": "m",
-   "cant": 7209,
+   "cant": 7349,
    "precio": 1.03,
    "pvp": 2.29,
    "tipo": "mat",
@@ -5129,7 +5129,7 @@
    "id": "E19",
    "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm² General Cable",
    "ud": "m",
-   "cant": 160,
+   "cant": 300,
    "precio": 1.48,
    "pvp": 1.48,
    "tipo": "mat",
@@ -5156,7 +5156,7 @@
    "id": "E21",
    "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
    "ud": "ud",
-   "cant": 2790.614,
+   "cant": 2825.614,
    "precio": 1.0,
    "pvp": 1.0,
    "tipo": "mat",
@@ -5847,7 +5847,7 @@
    "id": "C03",
    "desc": "Disco Seagate SkyHawk 4 TB para videovigilancia (ST4000VX016)",
    "ud": "ud",
-   "cant": 32,
+   "cant": 4,
    "precio": 149.13,
    "pvp": 156.98,
    "tipo": "mat",
@@ -5862,7 +5862,7 @@
    "id": "C04",
    "desc": "Switch de agregación Dahua S5436-24GF8GT4XF (24 SFP, 8 RJ45, 4 SFP+)",
    "ud": "ud",
-   "cant": 1,
+   "cant": 7,
    "precio": 920.31,
    "pvp": 920.31,
    "tipo": "mat",
@@ -5892,7 +5892,7 @@
    "id": "C06",
    "desc": "Módulo SFP Dahua GSFP-1310T-20-SMF (BiDi monomodo 20 km)",
    "ud": "ud",
-   "cant": 9,
+   "cant": 12,
    "precio": 33.65,
    "pvp": 33.65,
    "tipo": "mat",
@@ -5904,7 +5904,7 @@
    "id": "C07",
    "desc": "Módulo SFP Dahua GSFP-1310R-20-SMF (BiDi monomodo 20 km)",
    "ud": "ud",
-   "cant": 9,
+   "cant": 12,
    "precio": 33.65,
    "pvp": 33.65,
    "tipo": "mat",
@@ -6519,7 +6519,7 @@
    "id": "T22G",
    "desc": "Zettler fuente de alimentación 230 Vca/27 Vcc 9 A 015.070",
    "ud": "ud",
-   "cant": 2,
+   "cant": 9,
    "precio": 367.5,
    "pvp": 490.0,
    "tipo": "mat",
@@ -6532,7 +6532,7 @@
    "id": "T23",
    "desc": "Batería AGM 12 V 12 Ah Upower",
    "ud": "ud",
-   "cant": 4,
+   "cant": 18,
    "precio": 25.2,
    "pvp": 25.2,
    "tipo": "mat",
@@ -6692,7 +6692,7 @@
   },
   {
    "titulo": "Mediciones revisadas",
-   "texto": "Se han corregido 18 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
+   "texto": "Se han corregido 13 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
   },
   {
    "titulo": "Cómo trasladarlo a la solicitud de la constructora",
@@ -6758,7 +6758,7 @@
   },
   {
    "titulo": "Partidas medidas de menos",
-   "texto": "Al corregir la medición, algunas partidas suben (NVR, discos, licencias, switches PoE, empalmes y latiguillos). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."
+   "texto": "Al corregir la medición, algunas partidas suben (NVR, licencias, switches PoE, empalmes y latiguillos). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."
   },
   {
    "titulo": "Garantía y postventa",
@@ -6813,7 +6813,7 @@
  ],
  "notas": [
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
-  "Mediciones revisadas. Se han corregido 18 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
+  "Mediciones revisadas. Se han corregido 13 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
   "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas.",
   "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (17 ud); Repetidor de señal Ajax ReX 2 (3 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
