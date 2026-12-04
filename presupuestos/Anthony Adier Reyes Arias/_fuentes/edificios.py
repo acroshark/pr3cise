@@ -26,7 +26,7 @@ def lic_video(cams):
     return {'cant': extra, 'motivo': motivo}
 
 
-VDP = {'cant': 4, 'motivo': 'Se licencia cada dispositivo de videoportero dado de alta en DSS: 3 placas exteriores (la del kit + 2 VTO2202F-P-S2) y el monitor interior del kit = 4 licencias (la constructora mide 1).'}
+VDP = {'cant': 4, 'motivo': 'Se licencia cada dispositivo de videoportero dado de alta en DSS: 3 placas exteriores (la del kit + 2 VTO2202F-P-S3) y el monitor interior del kit = 4 licencias (la constructora mide 1).'}
 
 ORD_L5 = dict(cat6a='2.3.2.3', toma_meca='2.3.2.4', toma_ind='2.3.2.5', toma_ip66='2.3.2.6', toma_hab='2.3.2.7', lat2='2.3.2.8',
               sw48='2.3.3.1', sw12='2.3.3.2', sfp10='2.3.3.3', router='2.3.3.4', sai3='2.3.3.6', sai10='2.3.3.7', snmp='2.3.3.8', rck='2.3.3.10',
@@ -39,9 +39,11 @@ ORD_X5 = dict(cat6a='2.3.2.3', toma_meca='2.3.2.4', toma_ind='2.3.2.5', toma_ip6
               con_cat6='2.3.4.7', con_lc='2.3.4.8', con_sc='2.3.4.9', pdu='2.3.4.10', fijacion='2.3.4.11', autocierre='2.3.4.12',
               pasamuros='2.3.4.13', bandeja800='2.3.4.14', bandeja1000='2.3.4.15', bateria='2.3.4.16')
 
-FIBRA_OS2_DESC = ('Manguera de fibra monomodo OS2 9/125 armada metálica, G657A2, LSZH, no propagadora de la llama; totalmente instalada y comprobada. '
+FIBRA_OS2_DESC = ('Manguera de fibra monomodo OS2 9/125 para interior y exterior, libre de halógenos (clase Dca), con armadura dieléctrica de hilos de vidrio antirroedores '
+                  '(no hay cable con armadura metálica libre de halógenos en distribución) y fibra G.657A1/G.652D; totalmente instalada y comprobada. '
                   'Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Rendimiento con un 5 % de recortes.')
-FIBRA_OM4_DESC = ('Cable de 8 fibras multimodo OM4 de interior, armado dieléctrico, tubo seco, clase B2ca (EN 50575), LSZH; instalado. '
+FIBRA_OM4_DESC = ('Cable de 8 fibras multimodo OM4 para interior y exterior, con armadura dieléctrica de hilos de vidrio antirroedores, libre de halógenos (clase Dca; '
+                  'la medición pide B2ca, que se suministra bajo pedido si la DF lo exige); instalado. '
                   'La conexión en paneles se mide aparte. Rendimiento con un 5 % de recortes.')
 
 # ---------------------------------------------------------------------
@@ -63,7 +65,7 @@ L5 = dict(
                     'telefono': '—', 'email': '—'},
     },
     o=ORD_L5,
-    bandejas=[('2.3.1.5', '3d3tt16.01.05', '100', 'E04', 0.15), ('2.3.1.6', '3d3tt16.01.06', '200', 'E05', 0.18),
+    bandejas=[('2.3.1.5', '3d3tt16.01.05', '100', 'E04', 0.13), ('2.3.1.6', '3d3tt16.01.06', '200', 'E05', 0.16),
               ('2.3.1.7', '3d3tt16.01.07', '300', 'E06', 0.20)],
     bandeja_100=82, bandeja_200=125, bandeja_300=206,
     punto_orden='2.3.1.8', puntos=288,
@@ -74,13 +76,14 @@ L5 = dict(
           [('B03', 1.05), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
     ],
     cat6a=9802.4, toma_meca=16, toma_ind=109, toma_ip66=23, toma_hab=146, tomas_total=L5_TOMAS,
-    lat1=P('02', None, None, 'ud', 'Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)', None, [('B10', 1), ('MO01', 0.03)],
+    lat1=P('02', None, None, 'ud', 'Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)', None, [('B10', 1), ('MO02', 0.03)],
            cant=L5_TOMAS + L5_CAMS, nueva=True,
            motivo=f"X5 mide un latiguillo de parcheo de 1 m por toma; en L5 se olvidaron (0 ud). Cada puerto ocupado del panel necesita uno: {L5_TOMAS} tomas + {L5_CAMS} cámaras = {L5_TOMAS + L5_CAMS}."),
     pigtails=[
         P('02', '2.3.2.9', '3d3tt16.02.10', 'ud', 'Pigtail OS2 9/125 LC 1 m', 16, [('B11', 1), ('MO01', 0.02)], cant=48,
           motivo='El cable OS2 de 24 fibras, terminado en sus dos extremos, lleva 48 pigtails, no 16.'),
-        P('02', '2.3.2.10', '3d3tt16.02.11', 'ud', 'Pigtail OM4 50/125 LC/UPC 1 m', 32, [('B12', 1), ('MO01', 0.02)]),
+        P('02', '2.3.2.10', '3d3tt16.02.11', 'ud', 'Pigtail OM4 50/125 LC/UPC 1 m', 32, [('B12', 1), ('MO01', 0.02)],
+          long_desc='Pigtail OM4 50/125 LC/UPC de 1,5 m con recubrimiento de 0,9 mm (la medición pide 1 m: es la longitud con precio público y el sobrante se recoge en la bandeja de empalmes).'),
     ],
     sw_extra=math.ceil(L5_TOMAS / 48) - 1,
     sfp_mk=P('03', '2.3.3.5', '3d3tt16.03.06', 'ud', 'Módulo MikroTik S+85DLC03D (10G SR)', 2, [('D06', 1), ('MO01', 0.1)]),
@@ -103,8 +106,8 @@ L5 = dict(
     cctv=None,  # se rellena abajo
     tv=tv_l5(),
     aseos=3,
-    zettler=dict(fuentes=1, m_4x2=120, m_2x2=60, m_tubo=150, cajas=10, h=12),
-    equipo=dict(tecnicos=2, auxiliares=2, furgonetas=2),
+    zettler=dict(fuentes=1, m_4x2=120, m_2x2=60, m_tubo=150, cajas=10, h_tec=8, h_aux=12),
+    equipo=dict(tecnicos=3, auxiliares=2, furgonetas=2),   # 04/12/2026: con el reparto revisado, 3+2 equilibra las horas (antes 2+2)
     portes=10,
 )
 L5['cctv'] = cctv(L5, 4, 45, 4, nvr=1, hdd_orig=4, hdd=8, agr_orig=3, agr=1, poe_orig=3, poe=3, sfp_orig=8, sfp=3,
@@ -130,7 +133,7 @@ X5 = dict(
                     'telefono': '—', 'email': '—'},
     },
     o=ORD_X5,
-    bandejas=[('2.3.1.5', '3d3tt16.01.05', '100', 'E04', 0.15), ('2.3.1.6', '3d3tt16.01.06', '200', 'E05', 0.18),
+    bandejas=[('2.3.1.5', '3d3tt16.01.05', '100', 'E04', 0.13), ('2.3.1.6', '3d3tt16.01.06', '200', 'E05', 0.16),
               ('2.3.1.7', '3d3tt16.01.07', '300', 'E06', 0.20), ('2.3.1.8', '3d3tt16.01.07S', '400', 'E07', 0.22),
               ('2.3.1.9', '3d3tt16.01.08', '500', 'E08', 0.25)],
     bandeja_100=204, bandeja_200=680, bandeja_300=340, bandeja_400=136, bandeja_500=68,
@@ -143,13 +146,14 @@ X5 = dict(
     ],
     cat6a=32453.2, toma_meca=23, toma_ind=396, toma_ip66=113, toma_hab=312, tomas_total=X5_TOMAS,
     motivo_ip66_extra=' Además, la propia descripción de X5 se contradice: pide base FTP y al final incluye un conector «Cat. 6A UTP ref. 5854».',
-    lat1=P('02', '2.3.2.9', '3d3tt16.02.09', 'ud', 'Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)', 844, [('B10', 1), ('MO01', 0.03)],
+    lat1=P('02', '2.3.2.9', '3d3tt16.02.09', 'ud', 'Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)', 844, [('B10', 1), ('MO02', 0.03)],
            cant=X5_TOMAS + X5_CAMS,
            motivo=f"La descripción original es la de un latiguillo de exterior IP67 (copiada de la partida anterior); para el parcheo del rack basta uno de interior LSZH. Cada puerto ocupado del panel necesita uno: {X5_TOMAS} tomas + {X5_CAMS} cámaras = {X5_TOMAS + X5_CAMS}."),
     pigtails=[
         P('02', '2.3.2.10', '3d3tt16.02.10', 'ud', 'Pigtail OS2 9/125 LC 1 m', 32, [('B11', 1), ('MO01', 0.02)], cant=16,
           motivo='El cable OS2 de 8 fibras, terminado en sus dos extremos, lleva 16 pigtails (se medían 32).'),
-        P('02', '2.3.2.11', '3d3tt16.02.11', 'ud', 'Pigtail OM4 50/125 LC/UPC 1 m', 336, [('B12', 1), ('MO01', 0.02)]),
+        P('02', '2.3.2.11', '3d3tt16.02.11', 'ud', 'Pigtail OM4 50/125 LC/UPC 1 m', 336, [('B12', 1), ('MO01', 0.02)],
+          long_desc='Pigtail OM4 50/125 LC/UPC de 1,5 m con recubrimiento de 0,9 mm (la medición pide 1 m: es la longitud con precio público y el sobrante se recoge en la bandeja de empalmes).'),
     ],
     sw_extra=math.ceil(X5_TOMAS / 48) - 1,
     motivo_12xs=' Además, el título pide un C1300-12XS y la descripción un C1300-24XS: se presupuesta el 12XS (el del título y el de L5), suficiente para los enlaces 10G del edificio.',
@@ -173,11 +177,11 @@ X5 = dict(
     cctv=None,
     tv=tv_x5(),
     aseos=9,
-    zettler=dict(fuentes=2, m_4x2=300, m_2x2=180, m_tubo=400, cajas=25, h=30),
+    zettler=dict(fuentes=2, m_4x2=300, m_2x2=180, m_tubo=400, cajas=25, h_tec=20, h_aux=30),
     semaforos=[P('09', '2.9.6.1', '3d3tt22.07.01', 'ud', 'Semaforización de la rampa del aparcamiento', 1,
-                 [('T24', 4), ('T25', 2), ('T26', 2), ('T26B', 2), ('SUB01', 2), ('E19', 120), ('E21', 20), ('MO01', 16), ('MO02', 16)],
-                 motivo='Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte.',
-                 long_desc='4 semáforos LED rojo/verde de 230 V con soportes, 2 cuadros de control (cada uno gobierna 2 semáforos), 2 detectores de lazo magnético con su espira, corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.')],
+                 [('T24', 4), ('T25', 2), ('T25B', 2), ('T26', 2), ('T26B', 2), ('SUB01', 2), ('E19', 120), ('E21', 20), ('MO01', 16), ('MO02', 16)],
+                 motivo='Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte. La medición pide el cuadro de maniobra en armario estanco y la placa de control Aprimatic se vende sin caja: se añade una caja estanca IP66 por placa. A confirmar con el distribuidor antes del pedido: grado IP65 de los semáforos, lógica de paso alternativo y entradas de detector de la placa, y existencias (figuraban agotados el 04/12/2026).',
+                 long_desc='4 semáforos LED rojo/verde de 230 V con soportes, 2 cuadros de control (cada uno gobierna 2 semáforos) en caja estanca IP66, 2 detectores de lazo magnético con su espira, corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.')],
     equipo=dict(tecnicos=4, auxiliares=3, furgonetas=3),
     portes=20,
 )

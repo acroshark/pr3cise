@@ -42,3 +42,7 @@ presupuestos/**/clave.php
 # Documentos de la constructora (solicitudes de oferta) y copias rellenas: no van al repositorio público
 presupuestos/**/*Solicitud de oferta*.xlsx
 presupuestos/**/Comparaci*n con el presupuesto*.xlsx
+
+# Documento de justificación para el cliente (se entrega aparte, no va al repositorio público)
+Justificaci*n de cambios*.docx
+Justificaci*n de cambios*.pdf

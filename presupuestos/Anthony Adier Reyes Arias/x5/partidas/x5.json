@@ -113,9 +113,10 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Conductor de cobre desnudo de 50 mm², línea principal RV-K 0,6/1 kV, electrodo de puesta a tierra según configuración UNESA, 2 puentes de comprobación y cajas de seccionamiento, accesorios de unión, fijación y montaje; instalada.",
+   "longDesc": "Conductor de cobre desnudo de 50 mm², línea principal RZ1-K 0,6/1 kV de 16 mm² (libre de halógenos, en lugar del RV-K de la medición), electrodo de puesta a tierra según configuración UNESA, 2 puentes de comprobación y cajas de seccionamiento, accesorios de unión, fijación y montaje; instalada.",
    "old_id": "2.3.1.4 · 3d3tt16.01.04",
-   "cant_original": 1
+   "cant_original": 1,
+   "motivo": "La medición pide la línea principal de tierra en cable RV-K. El hotel y la residencia son locales de pública concurrencia (ITC-BT-28): sus cables deben ser no propagadores del incendio y de baja emisión de humos, así que se pone RZ1-K, la versión libre de halógenos del mismo cable (0,6/1 kV)."
   },
   {
    "id": "01.002",
@@ -124,8 +125,8 @@
    "titulo": "Bandeja de rejilla Rejiband 100x100",
    "desc": "Bandeja de rejilla Rejiband 100x100",
    "cant": 204,
-   "mo": 7.36,
-   "mat": 17.01,
+   "mo": 6.38,
+   "mat": 17.36,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -164,7 +165,7 @@
      "codigo": "E21",
      "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
      "ud": "ud",
-     "rend": 0.25,
+     "rend": 0.6,
      "precio": 1.0
     },
     {
@@ -172,7 +173,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.15,
+     "rend": 0.13,
      "precio": 25.52
     },
     {
@@ -180,11 +181,11 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.15,
+     "rend": 0.13,
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 100x100 con parte proporcional de accesorios y soportes de suspensión cada 1,5 m, incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 100x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión central con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
    "old_id": "2.3.1.5 · 3d3tt16.01.05",
    "cant_original": 204
   },
@@ -195,8 +196,8 @@
    "titulo": "Bandeja de rejilla Rejiband 200x100",
    "desc": "Bandeja de rejilla Rejiband 200x100",
    "cant": 680,
-   "mo": 8.83,
-   "mat": 20.84,
+   "mo": 7.85,
+   "mat": 21.19,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -235,7 +236,7 @@
      "codigo": "E21",
      "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
      "ud": "ud",
-     "rend": 0.25,
+     "rend": 0.6,
      "precio": 1.0
     },
     {
@@ -243,7 +244,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.18,
+     "rend": 0.16,
      "precio": 25.52
     },
     {
@@ -251,11 +252,11 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.18,
+     "rend": 0.16,
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 200x100 con parte proporcional de accesorios y soportes de suspensión cada 1,5 m, incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 200x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión central con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
    "old_id": "2.3.1.6 · 3d3tt16.01.06",
    "cant_original": 680
   },
@@ -267,7 +268,7 @@
    "desc": "Bandeja de rejilla Rejiband 300x100",
    "cant": 340,
    "mo": 9.81,
-   "mat": 25.99,
+   "mat": 29.34,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -279,11 +280,11 @@
     },
     {
      "tipo": "mat",
-     "codigo": "E09",
-     "desc": "Soporte de suspensión central PEMSA para Rejiband",
+     "codigo": "E09C",
+     "desc": "Suspensión Omega S-PLUS GS PEMSA 63022304 para Rejiband de 300 mm",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 0.74
+     "precio": 5.03
     },
     {
      "tipo": "mat",
@@ -306,7 +307,7 @@
      "codigo": "E21",
      "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
      "ud": "ud",
-     "rend": 0.25,
+     "rend": 0.6,
      "precio": 1.0
     },
     {
@@ -326,9 +327,10 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 300x100 con parte proporcional de accesorios y soportes de suspensión cada 1,5 m, incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 300x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
    "old_id": "2.3.1.7 · 3d3tt16.01.07",
-   "cant_original": 340
+   "cant_original": 340,
+   "motivo": "El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para 300 mm se pone la suspensión Omega S-PLUS de su ancho, con una varilla central."
   },
   {
    "id": "01.005",
@@ -338,7 +340,7 @@
    "desc": "Bandeja de rejilla Rejiband 400x100",
    "cant": 136,
    "mo": 10.79,
-   "mat": 33.24,
+   "mat": 40.49,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -350,18 +352,18 @@
     },
     {
      "tipo": "mat",
-     "codigo": "E09",
-     "desc": "Soporte de suspensión central PEMSA para Rejiband",
+     "codigo": "E09D",
+     "desc": "Suspensión Omega S-PLUS GS PEMSA 63022404 para Rejiband de 400 mm",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 0.74
+     "precio": 6.45
     },
     {
      "tipo": "mat",
      "codigo": "E09B",
      "desc": "Varilla roscada M10 de 1 m",
      "ud": "ud",
-     "rend": 0.7,
+     "rend": 1.4,
      "precio": 3.72
     },
     {
@@ -377,7 +379,7 @@
      "codigo": "E21",
      "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
      "ud": "ud",
-     "rend": 0.25,
+     "rend": 0.9,
      "precio": 1.0
     },
     {
@@ -397,9 +399,10 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 400x100 con parte proporcional de accesorios y soportes de suspensión cada 1,5 m, incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 400x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con dos varillas roscadas M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
    "old_id": "2.3.1.8 · 3d3tt16.01.07S",
-   "cant_original": 136
+   "cant_original": 136,
+   "motivo": "El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para 400 mm se pone la suspensión Omega S-PLUS de su ancho, que se cuelga de dos varillas."
   },
   {
    "id": "01.006",
@@ -409,7 +412,7 @@
    "desc": "Bandeja de rejilla Rejiband 500x100",
    "cant": 68,
    "mo": 12.27,
-   "mat": 39.2,
+   "mat": 47.13,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -421,18 +424,18 @@
     },
     {
      "tipo": "mat",
-     "codigo": "E09",
-     "desc": "Soporte de suspensión central PEMSA para Rejiband",
+     "codigo": "E09E",
+     "desc": "Suspensión Omega S-PLUS GS PEMSA 63022504 para Rejiband de 500 mm",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 0.74
+     "precio": 7.41
     },
     {
      "tipo": "mat",
      "codigo": "E09B",
      "desc": "Varilla roscada M10 de 1 m",
      "ud": "ud",
-     "rend": 0.7,
+     "rend": 1.4,
      "precio": 3.72
     },
     {
@@ -448,7 +451,7 @@
      "codigo": "E21",
      "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
      "ud": "ud",
-     "rend": 0.25,
+     "rend": 0.9,
      "precio": 1.0
     },
     {
@@ -468,9 +471,10 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 500x100 con parte proporcional de accesorios y soportes de suspensión cada 1,5 m, incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 500x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con dos varillas roscadas M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
    "old_id": "2.3.1.9 · 3d3tt16.01.08",
-   "cant_original": 68
+   "cant_original": 68,
+   "motivo": "El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para 500 mm se pone la suspensión Omega S-PLUS de su ancho, que se cuelga de dos varillas."
   },
   {
    "id": "01.007",
@@ -479,8 +483,8 @@
    "titulo": "Punto de canalización de comunicaciones",
    "desc": "Punto de canalización de comunicaciones",
    "cant": 843,
-   "mo": 14.72,
-   "mat": 9.5,
+   "mo": 10.79,
+   "mat": 9.15,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -489,14 +493,6 @@
      "ud": "m",
      "rend": 8.4,
      "precio": 1.03
-    },
-    {
-     "tipo": "mat",
-     "codigo": "E12",
-     "desc": "Caja universal enlazable Solera 6625",
-     "ud": "ud",
-     "rend": 1,
-     "precio": 0.35
     },
     {
      "tipo": "mat",
@@ -511,7 +507,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.3,
+     "rend": 0.1,
      "precio": 25.52
     },
     {
@@ -519,13 +515,14 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.3,
+     "rend": 0.35,
      "precio": 23.54
     }
    ],
-   "longDesc": "Punto de canalización para una o dos tomas de voz y datos desde la bandeja de pasillo, en tubo flexible reforzado libre de halógenos (8 m de media más un 5 % de recortes) y caja de empotrar; instalado.",
+   "longDesc": "Punto de canalización para una o dos tomas de voz y datos desde la bandeja de pasillo, en tubo flexible reforzado libre de halógenos (8 m de media más un 5 % de recortes), hasta la caja de la toma (la caja se mide con cada toma); instalado.",
    "old_id": "2.3.1.10 · 3d3tt16.01.09",
-   "cant_original": 843
+   "cant_original": 843,
+   "motivo": "La medición incluye aquí «cajas de empotrar», pero la caja de cada toma ya está en su propia partida: la toma de habitación (NEW UNICA) la incluye, la toma en caja de mecanismos usa la caja del capítulo de electricidad y las tomas de superficie y las estancas llevan su caja. Se quita de aquí para no pagarla dos veces."
   },
   {
    "id": "02.001",
@@ -535,15 +532,15 @@
    "desc": "Cable de fibra OS2 8 fibras monomodo armado",
    "cant": 27,
    "mo": 3.92,
-   "mat": 3.41,
+   "mat": 5.22,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B02",
-     "desc": "Cable de fibra 12 fibras monomodo armado Bitel (corte)",
+     "desc": "Cable de fibra OS2 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032503",
      "ud": "m",
      "rend": 1.05,
-     "precio": 0.81
+     "precio": 2.53
     },
     {
      "tipo": "mat",
@@ -578,7 +575,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Manguera de fibra monomodo OS2 9/125 armada metálica, G657A2, LSZH, no propagadora de la llama; totalmente instalada y comprobada. Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Rendimiento con un 5 % de recortes.",
+   "longDesc": "Manguera de fibra monomodo OS2 9/125 para interior y exterior, libre de halógenos (clase Dca), con armadura dieléctrica de hilos de vidrio antirroedores (no hay cable con armadura metálica libre de halógenos en distribución) y fibra G.657A1/G.652D; totalmente instalada y comprobada. Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Rendimiento con un 5 % de recortes.",
    "old_id": "2.3.2.1 · 3d3tt16.02.01",
    "cant_original": 27
   },
@@ -590,15 +587,15 @@
    "desc": "Cable de fibra OM4 8 fibras de interior",
    "cant": 332,
    "mo": 2.94,
-   "mat": 6.52,
+   "mat": 4.48,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B03",
-     "desc": "Cable de fibra OM4 8 fibras exterior armado LSZH Legrand 032547",
+     "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
      "ud": "m",
      "rend": 1.05,
-     "precio": 6.16
+     "precio": 4.22
     },
     {
      "tipo": "mat",
@@ -625,7 +622,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cable de 8 fibras multimodo OM4 de interior, armado dieléctrico, tubo seco, clase B2ca (EN 50575), LSZH; instalado. La conexión en paneles se mide aparte. Rendimiento con un 5 % de recortes.",
+   "longDesc": "Cable de 8 fibras multimodo OM4 para interior y exterior, con armadura dieléctrica de hilos de vidrio antirroedores, libre de halógenos (clase Dca; la medición pide B2ca, que se suministra bajo pedido si la DF lo exige); instalado. La conexión en paneles se mide aparte. Rendimiento con un 5 % de recortes.",
    "old_id": "2.3.2.2 · 3d3tt16.02.02",
    "cant_original": 332
   },
@@ -636,7 +633,7 @@
    "titulo": "Cable Cat.6A U/UTP LSZH 4 pares",
    "desc": "Cable Cat.6A U/UTP LSZH 4 pares",
    "cant": 32453.2,
-   "mo": 0.98,
+   "mo": 0.74,
    "mat": 0.84,
    "descompuesto": [
     {
@@ -660,7 +657,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.02,
+     "rend": 0.015,
      "precio": 25.52
     },
     {
@@ -668,11 +665,11 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.02,
+     "rend": 0.015,
      "precio": 23.54
     }
    ],
-   "longDesc": "Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Openetics o equivalente, clase Cca (EN 50575), LSZH; instalado, conexionado, etiquetado, verificado y certificado. Incluye un 5 % de recortes.",
+   "longDesc": "Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado. Incluye un 5 % de recortes.",
    "old_id": "2.3.2.3 · 3d3tt16.02.03",
    "cant_original": 32453.2,
    "motivo": "Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma."
@@ -684,7 +681,7 @@
    "titulo": "Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos",
    "desc": "Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos",
    "cant": 23,
-   "mo": 6.38,
+   "mo": 5.1,
    "mat": 7.99,
    "descompuesto": [
     {
@@ -724,7 +721,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.25,
+     "rend": 0.2,
      "precio": 25.52
     }
    ],
@@ -739,7 +736,7 @@
    "titulo": "Toma RJ45 Cat.6A UTP en caja independiente",
    "desc": "Toma RJ45 Cat.6A UTP en caja independiente",
    "cant": 396,
-   "mo": 7.66,
+   "mo": 6.38,
    "mat": 9.49,
    "descompuesto": [
     {
@@ -787,7 +784,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.3,
+     "rend": 0.25,
      "precio": 25.52
     }
    ],
@@ -802,7 +799,7 @@
    "titulo": "Toma RJ45 Cat.6A con conector IP67 en caja estanca",
    "desc": "Toma RJ45 Cat.6A con conector IP67 en caja estanca",
    "cant": 113,
-   "mo": 11.48,
+   "mo": 10.21,
    "mat": 8.24,
    "descompuesto": [
     {
@@ -834,7 +831,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.45,
+     "rend": 0.4,
      "precio": 25.52
     }
    ],
@@ -923,7 +920,7 @@
    "titulo": "Latiguillo Cat.6A U/UTP LSZH 2 m (lado usuario, tomas interiores)",
    "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m (lado usuario, tomas interiores)",
    "cant": 731,
-   "mo": 0.77,
+   "mo": 0.71,
    "mat": 3.74,
    "descompuesto": [
     {
@@ -936,11 +933,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.03,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Latiguillo RJ45/RJ45 U/UTP Cat.6A de 2 m, LSZH, para conectar equipos en las tomas interiores; instalado.",
@@ -1002,7 +999,7 @@
    "titulo": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
    "desc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
    "cant": 1040,
-   "mo": 0.77,
+   "mo": 0.71,
    "mat": 2.52,
    "descompuesto": [
     {
@@ -1015,11 +1012,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.03,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
@@ -1086,7 +1083,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Pigtail OM4 50/125 LC/UPC 1 m",
+   "longDesc": "Pigtail OM4 50/125 LC/UPC de 1,5 m con recubrimiento de 0,9 mm (la medición pide 1 m: es la longitud con precio público y el sobrante se recoge en la bandeja de empalmes).",
    "old_id": "2.3.2.11 · 3d3tt16.02.11",
    "cant_original": 336
   },
@@ -1305,7 +1302,7 @@
    "titulo": "SAI Salicru SLC-3000-TWIN RT3 (3 kVA / 3 kW)",
    "desc": "SAI Salicru SLC-3000-TWIN RT3 (3 kVA / 3 kW)",
    "cant": 7,
-   "mo": 73.59,
+   "mo": 49.06,
    "mat": 917.07,
    "descompuesto": [
     {
@@ -1329,7 +1326,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 1.5,
+     "rend": 1.0,
      "precio": 25.52
     },
     {
@@ -1337,7 +1334,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 1.5,
+     "rend": 1.0,
      "precio": 23.54
     }
    ],
@@ -1468,16 +1465,16 @@
    "titulo": "Armario rack de suelo 19\" 42U 2000x800x1000",
    "desc": "Armario rack de suelo 19\" 42U 2000x800x1000",
    "cant": 2,
-   "mo": 147.18,
-   "mat": 793.64,
+   "mo": 122.65,
+   "mat": 745.9,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B19",
-     "desc": "Armario rack de suelo 19\" 42U 800x1000 puertas perforadas Powergreen RAC-42810-MST",
+     "desc": "Armario rack de suelo 19\" 42U 800x1000 Gaestopas VS1801042 (puerta delantera de cristal, trasera ciega)",
      "ud": "ud",
      "rend": 1,
-     "precio": 788.64
+     "precio": 740.9
     },
     {
      "tipo": "mat",
@@ -1492,7 +1489,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 3,
+     "rend": 2.5,
      "precio": 25.52
     },
     {
@@ -1500,14 +1497,14 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 3,
+     "rend": 2.5,
      "precio": 23.54
     }
    ],
-   "longDesc": "Armario rack de suelo de 19\" y 42U, 2000x800x1000 mm, Openetics ref. 4281DPDP, para paneles de parcheo y electrónica; completamente instalado y comprobado.",
+   "longDesc": "Armario rack de suelo de 19\" y 42U, 2000x800x1000 mm, Gaestopas VS1801042 (equivalente al Openetics 4281DPDP de la medición; se entrega montado), con puerta delantera de cristal y trasera ciega, para paneles de parcheo y electrónica; completamente instalado y comprobado.",
    "old_id": "2.3.4.17 · 3d3tt16.04.16",
    "cant_original": 2,
-   "motivo": "La constructora lo describe como «rack mural» y deja la unidad en blanco: un armario de 2 m es de suelo. Se fija la unidad (ud)."
+   "motivo": "La constructora lo describe como «rack mural» y deja la unidad en blanco: un armario de 2 m es de suelo. Se fija la unidad (ud). Se presupuesta la serie VS de Gaestopas, la única con kit de unión en batería y bandejas a juego con precio público (ver la partida del kit)."
   },
   {
    "id": "04.002",
@@ -1516,7 +1513,7 @@
    "titulo": "Armario rack de suelo 19\" 42U 2000x800x800",
    "desc": "Armario rack de suelo 19\" 42U 2000x800x800",
    "cant": 7,
-   "mo": 147.18,
+   "mo": 122.65,
    "mat": 1235.25,
    "descompuesto": [
     {
@@ -1540,7 +1537,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 3,
+     "rend": 2.5,
      "precio": 25.52
     },
     {
@@ -1548,7 +1545,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 3,
+     "rend": 2.5,
      "precio": 23.54
     }
    ],
@@ -1605,7 +1602,7 @@
    "titulo": "Pasahilos 19\" 1U",
    "desc": "Pasahilos 19\" 1U",
    "cant": 33,
-   "mo": 2.55,
+   "mo": 2.35,
    "mat": 6.33,
    "descompuesto": [
     {
@@ -1618,11 +1615,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.1,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Pasahilos de 19\" y 1U para ordenar los latiguillos del rack, Openetics ref. 5526; instalado.",
@@ -1657,7 +1654,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Bandeja de fibra extraíble 19\" y 1U Openetics 50402 (hasta 24 LC dúplex), para fibra OM4, con organizador de empalmes; los adaptadores se miden aparte; instalada.",
+   "longDesc": "Bandeja de fibra extraíble 19\" y 1U Televés 533152 (24 huecos SC simplex, en los que encajan 24 adaptadores LC dúplex; equivalente al Openetics 50402 de la medición), para fibra OM4, con organizador de empalmes; los adaptadores se miden aparte; instalada.",
    "old_id": "2.3.4.5 · 3d3tt16.04.04",
    "cant_original": 16,
    "motivo": "La descripción habla de paneles de 12 puertos, pero la referencia de la medición (Openetics 50402) admite 24 LC dúplex (48 fibras). Para las 336 fibras OM4 repartidas en 9 racks bastan 12 bandejas: 4 en el rack principal (168 fibras) y 1 en cada uno de los 8 racks de planta."
@@ -1689,7 +1686,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Bandeja de fibra extraíble 19\" y 1U Openetics 50402 (hasta 24 LC dúplex) para fibra monomodo OS2; los adaptadores se miden aparte; instalada.",
+   "longDesc": "Bandeja de fibra extraíble 19\" y 1U Televés 533152 (24 huecos SC simplex, en los que encajan 24 adaptadores LC dúplex) para fibra monomodo OS2; los adaptadores se miden aparte; instalada.",
    "old_id": "2.3.4.6 · 3d3tt16.04.05",
    "cant_original": 1,
    "motivo": "El original pide paneles con conector SC, pero los pigtails monomodo medidos son LC (ref. 50567): un pigtail LC no encaja en un panel SC. Se unifica todo en LC. El cable OS2 de 8 fibras llega a dos racks: hace falta un panel en cada extremo (2, no 1).",
@@ -1703,7 +1700,7 @@
    "titulo": "Conexión de cableado Cat.6A en panel (keystone)",
    "desc": "Conexión de cableado Cat.6A en panel (keystone)",
    "cant": 1040,
-   "mo": 3.06,
+   "mo": 2.55,
    "mat": 5.57,
    "descompuesto": [
     {
@@ -1719,7 +1716,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.12,
+     "rend": 0.1,
      "precio": 25.52
     }
    ],
@@ -1735,7 +1732,7 @@
    "titulo": "Conexión de fibra OM4 en panel (empalme por fusión)",
    "desc": "Conexión de fibra OM4 en panel (empalme por fusión)",
    "cant": 336,
-   "mo": 5.1,
+   "mo": 3.83,
    "mat": 0.33,
    "descompuesto": [
     {
@@ -1751,7 +1748,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.2,
+     "rend": 0.15,
      "precio": 25.52
     }
    ],
@@ -1767,7 +1764,7 @@
    "titulo": "Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)",
    "desc": "Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)",
    "cant": 16,
-   "mo": 5.1,
+   "mo": 3.83,
    "mat": 0.33,
    "descompuesto": [
     {
@@ -1783,7 +1780,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.2,
+     "rend": 0.15,
      "precio": 25.52
     }
    ],
@@ -1801,7 +1798,7 @@
    "titulo": "PDU regleta 19\" 8 schuko con interruptor",
    "desc": "PDU regleta 19\" 8 schuko con interruptor",
    "cant": 18,
-   "mo": 6.38,
+   "mo": 5.89,
    "mat": 15.91,
    "descompuesto": [
     {
@@ -1814,11 +1811,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.25,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "PDU regleta 19\" 8 schuko con interruptor",
@@ -1832,7 +1829,7 @@
    "titulo": "Conjunto de fijación para rack (tuerca, tornillo y arandela)",
    "desc": "Conjunto de fijación para rack (tuerca, tornillo y arandela)",
    "cant": 500,
-   "mo": 0.26,
+   "mo": 0.24,
    "mat": 0.26,
    "descompuesto": [
     {
@@ -1845,11 +1842,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.01,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Conjunto de fijación para rack (tuerca, tornillo y arandela)",
@@ -1864,29 +1861,30 @@
    "titulo": "Sistema de autocierre 13 mm negro, rollo 25 m",
    "desc": "Sistema de autocierre 13 mm negro, rollo 25 m",
    "cant": 18,
-   "mo": 2.55,
-   "mat": 12.19,
+   "mo": 2.35,
+   "mat": 19.05,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B23",
      "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
      "ud": "ud",
-     "rend": 1,
+     "rend": 1.5625,
      "precio": 12.19
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.1,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Sistema de autocierre 13 mm negro, rollo 25 m",
    "old_id": "2.3.4.12 · 3d3tt16.04.11",
-   "cant_original": 18
+   "cant_original": 18,
+   "motivo": "La medición cuenta rollos de 25 m. La cinta presupuestada va en bolsas de 2 rollos de 8 m (16 m): por cada rollo medido hacen falta 25 / 16 = 1,5625 bolsas."
   },
   {
    "id": "04.013",
@@ -1895,7 +1893,7 @@
    "titulo": "Adaptador OM4 LC dúplex con aletas",
    "desc": "Adaptador OM4 LC dúplex con aletas",
    "cant": 168,
-   "mo": 1.28,
+   "mo": 0.77,
    "mat": 0.4,
    "descompuesto": [
     {
@@ -1911,7 +1909,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.05,
+     "rend": 0.03,
      "precio": 25.52
     }
    ],
@@ -1926,7 +1924,7 @@
    "titulo": "Adaptador OS2 monomodo LC dúplex con aletas",
    "desc": "Adaptador OS2 monomodo LC dúplex con aletas",
    "cant": 8,
-   "mo": 1.28,
+   "mo": 0.77,
    "mat": 0.9,
    "descompuesto": [
     {
@@ -1942,7 +1940,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.05,
+     "rend": 0.03,
      "precio": 25.52
     }
    ],
@@ -1957,7 +1955,7 @@
    "titulo": "Bandeja fija 1U con 4 soportes para rack de 800 mm",
    "desc": "Bandeja fija 1U con 4 soportes para rack de 800 mm",
    "cant": 7,
-   "mo": 6.38,
+   "mo": 5.89,
    "mat": 33.88,
    "descompuesto": [
     {
@@ -1970,11 +1968,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.25,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Bandeja fija 1U con 4 soportes para rack de 800 mm",
@@ -1989,27 +1987,27 @@
    "titulo": "Bandeja regulable con 4 soportes para rack de 1000 mm",
    "desc": "Bandeja regulable con 4 soportes para rack de 1000 mm",
    "cant": 2,
-   "mo": 6.38,
-   "mat": 49.38,
+   "mo": 5.89,
+   "mat": 28.89,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B25",
-     "desc": "Bandeja deslizante 19\" 1U Televés 533169 para rack 800x1000",
+     "desc": "Bandeja fija 19\" de 4 puntos Gaestopas BF10VS para armario VS de 1000 mm",
      "ud": "ud",
      "rend": 1,
-     "precio": 49.38
+     "precio": 28.89
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.25,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja regulable con 4 soportes para rack de 1000 mm",
+   "longDesc": "Bandeja fija de 4 puntos Gaestopas BF10VS, hecha para el armario VS de 1000 mm de fondo (la regulable Openetics 2553 de la medición ya no se fabrica); instalada.",
    "old_id": "2.3.4.15 · 3d3tt16.04.14",
    "cant_original": 2
   },
@@ -2051,7 +2049,7 @@
    "longDesc": "Kit de unión en batería de armarios rack",
    "old_id": "2.3.4.16 · 3d3tt16.04.15",
    "cant_original": 1,
-   "motivo": "La referencia 2560 no existe en los catálogos de Openetics. Se presupuesta un kit de unión equivalente; hay que pedir la referencia correcta al distribuidor.",
+   "motivo": "La referencia 2560 no existe en los catálogos de Openetics. Se presupuesta el kit de unión GCR4 de Gaestopas, de la misma serie VS que los dos armarios de 800x1000 que se unen.",
    "cambio_modelo": true,
    "titulo_original": "Conjunto montaje en batería para Smart Rack Pack (REF: 2560)"
   },
@@ -2093,7 +2091,7 @@
    "titulo": "Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra",
    "desc": "Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra",
    "cant": 1,
-   "mo": 5102.24,
+   "mo": 3532.32,
    "mat": 0.0,
    "descompuesto": [
     {
@@ -2101,7 +2099,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 104,
+     "rend": 72,
      "precio": 25.52
     },
     {
@@ -2109,14 +2107,14 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 104,
+     "rend": 72,
      "precio": 23.54
     }
    ],
    "longDesc": "Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.",
    "old_id": "2.3.5.3 · 3d3tt16.05.03",
    "cant_original": 1,
-   "motivo": "La medición pide certificar en clase E (Cat.6, 250 MHz) y toda la red es Cat.6A: hay que certificar en clase EA (500 MHz). Se calculan 1040 enlaces de cobre y 352 fibras: 13 días de certificación con un técnico y un auxiliar, con certificador propio del instalador.",
+   "motivo": "La medición pide certificar en clase E (Cat.6, 250 MHz) y toda la red es Cat.6A: hay que certificar en clase EA (500 MHz). Se certifican 1040 enlaces de cobre y 352 fibras, con certificador propio del instalador.",
    "cambio_modelo": true,
    "titulo_original": "Certificación clase E según 2ª revisión ISO/IEC 11801"
   },
@@ -2127,7 +2125,7 @@
    "titulo": "Central de grabación NVR Dahua 64 canales 4K",
    "desc": "Central de grabación NVR Dahua 64 canales 4K",
    "cant": 4,
-   "mo": 102.08,
+   "mo": 76.56,
    "mat": 901.48,
    "descompuesto": [
     {
@@ -2151,7 +2149,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 4,
+     "rend": 3,
      "precio": 25.52
     }
    ],
@@ -2170,7 +2168,7 @@
    "titulo": "Disco Seagate SkyHawk 4 TB para videovigilancia",
    "desc": "Disco Seagate SkyHawk 4 TB para videovigilancia",
    "cant": 32,
-   "mo": 6.38,
+   "mo": 2.55,
    "mat": 149.13,
    "descompuesto": [
     {
@@ -2186,7 +2184,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.25,
+     "rend": 0.1,
      "precio": 25.52
     }
    ],
@@ -2238,7 +2236,7 @@
    "titulo": "Switch PoE Dahua PFS4226-24ET-360",
    "desc": "Switch PoE Dahua PFS4226-24ET-360",
    "cant": 9,
-   "mo": 38.28,
+   "mo": 25.52,
    "mat": 115.4,
    "descompuesto": [
     {
@@ -2254,7 +2252,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 1.5,
+     "rend": 1.0,
      "precio": 25.52
     }
    ],
@@ -2293,7 +2291,8 @@
    "longDesc": "Módulo SFP Dahua GSFP-1310T-20-SMF, BiDi monomodo LC 1 Gbps 20 km; instalado.",
    "old_id": "2.9.1.5 · 3d3tt22.01.05",
    "cant_original": 12,
-   "motivo": "Cada enlace switch PoE ↔ agregación lleva un módulo T y uno R: 9 enlaces = 9 pares (se medían 12). Ojo: son módulos monomodo; si el troncal de planta es OM4 (multimodo), hay que cambiarlos por SFP multimodo (más baratos)."
+   "motivo": "Cada enlace switch PoE ↔ agregación lleva un módulo T y uno R: 9 enlaces = 9 pares (se medían 12). Ojo: son módulos monomodo; si el troncal de planta es OM4 (multimodo), hay que cambiarlos por SFP multimodo (más baratos).",
+   "nota_cliente": "Los módulos medidos son monomodo y la fibra que llega a los racks de planta es multimodo OM4: un SFP monomodo no debe usarse sobre fibra multimodo. Antes de pedirlos, la dirección facultativa debe confirmar por qué fibra van los enlaces del CCTV; si es la OM4, se cambian por SFP multimodo (más baratos)."
   },
   {
    "id": "06.006",
@@ -2334,7 +2333,7 @@
    "titulo": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2 4 MP",
    "desc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2 4 MP",
    "cant": 58,
-   "mo": 49.06,
+   "mo": 37.09,
    "mat": 168.98,
    "descompuesto": [
     {
@@ -2366,7 +2365,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 1.0,
+     "rend": 0.9,
      "precio": 25.52
     },
     {
@@ -2374,7 +2373,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 1.0,
+     "rend": 0.6,
      "precio": 23.54
     }
    ],
@@ -2389,7 +2388,7 @@
    "titulo": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP",
    "desc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP",
    "cant": 118,
-   "mo": 44.15,
+   "mo": 32.19,
    "mat": 176.51,
    "descompuesto": [
     {
@@ -2421,7 +2420,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.9,
+     "rend": 0.8,
      "precio": 25.52
     },
     {
@@ -2429,7 +2428,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.9,
+     "rend": 0.5,
      "precio": 23.54
     }
    ],
@@ -2444,7 +2443,7 @@
    "titulo": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "cant": 20,
-   "mo": 49.06,
+   "mo": 37.29,
    "mat": 266.22,
    "descompuesto": [
     {
@@ -2484,7 +2483,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 1.0,
+     "rend": 0.5,
      "precio": 23.54
     }
    ],
@@ -2502,7 +2501,7 @@
    "titulo": "Kit videoportero IP 2 hilos de superficie Dahua KTD01L(S)",
    "desc": "Kit videoportero IP 2 hilos de superficie Dahua KTD01L(S)",
    "cant": 1,
-   "mo": 149.16,
+   "mo": 100.1,
    "mat": 341.55,
    "descompuesto": [
     {
@@ -2526,7 +2525,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 4,
+     "rend": 3,
      "precio": 25.52
     },
     {
@@ -2534,7 +2533,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 2,
+     "rend": 1,
      "precio": 23.54
     }
    ],
@@ -2549,7 +2548,7 @@
    "titulo": "Placa exterior de videoportero Dahua VTO2202F-P-S3",
    "desc": "Placa exterior de videoportero Dahua VTO2202F-P-S3",
    "cant": 2,
-   "mo": 74.58,
+   "mo": 50.05,
    "mat": 134.95,
    "descompuesto": [
     {
@@ -2573,7 +2572,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 2,
+     "rend": 1.5,
      "precio": 25.52
     },
     {
@@ -2581,7 +2580,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 1,
+     "rend": 0.5,
      "precio": 23.54
     }
    ],
@@ -2598,7 +2597,7 @@
    "titulo": "Caja de superficie Dahua VTM115",
    "desc": "Caja de superficie Dahua VTM115",
    "cant": 2,
-   "mo": 12.76,
+   "mo": 11.77,
    "mat": 15.69,
    "descompuesto": [
     {
@@ -2611,11 +2610,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.5,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Caja de superficie Dahua VTM115",
@@ -2660,7 +2659,7 @@
    "titulo": "Licencia DSS Pro V8 de 1 canal de vídeo",
    "desc": "Licencia DSS Pro V8 de 1 canal de vídeo",
    "cant": 180,
-   "mo": 3.83,
+   "mo": 2.04,
    "mat": 23.46,
    "descompuesto": [
     {
@@ -2676,7 +2675,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.15,
+     "rend": 0.08,
      "precio": 25.52
     }
    ],
@@ -2692,7 +2691,7 @@
    "titulo": "Licencia base DSS Pro V8 control de accesos",
    "desc": "Licencia base DSS Pro V8 control de accesos",
    "cant": 1,
-   "mo": 51.04,
+   "mo": 12.76,
    "mat": 150.55,
    "descompuesto": [
     {
@@ -2708,7 +2707,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 2,
+     "rend": 0.5,
      "precio": 25.52
     }
    ],
@@ -2747,7 +2746,7 @@
    "longDesc": "Licencia DSS Pro V8 de 1 videoportero",
    "old_id": "2.9.1.16 · 3d3tt22.01.15",
    "cant_original": 1,
-   "motivo": "Se licencia cada dispositivo de videoportero dado de alta en DSS: 3 placas exteriores (la del kit + 2 VTO2202F-P-S2) y el monitor interior del kit = 4 licencias (la constructora mide 1)."
+   "motivo": "Se licencia cada dispositivo de videoportero dado de alta en DSS: 3 placas exteriores (la del kit + 2 VTO2202F-P-S3) y el monitor interior del kit = 4 licencias (la constructora mide 1)."
   },
   {
    "id": "06.017",
@@ -2798,7 +2797,7 @@
    "titulo": "Estación cliente Windows 11 Pro para videovigilancia",
    "desc": "Estación cliente Windows 11 Pro para videovigilancia",
    "cant": 1,
-   "mo": 102.08,
+   "mo": 76.56,
    "mat": 1152.42,
    "descompuesto": [
     {
@@ -2814,7 +2813,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 4,
+     "rend": 3,
      "precio": 25.52
     }
    ],
@@ -2866,7 +2865,7 @@
    "titulo": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "desc": "Monitor Dahua LM32-F200N 31,5\" Full HD",
    "cant": 4,
-   "mo": 36.8,
+   "mo": 24.53,
    "mat": 160.0,
    "descompuesto": [
     {
@@ -2890,7 +2889,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.75,
+     "rend": 0.5,
      "precio": 25.52
     },
     {
@@ -2898,7 +2897,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.75,
+     "rend": 0.5,
      "precio": 23.54
     }
    ],
@@ -2916,7 +2915,7 @@
    "titulo": "Central Ajax Hub 2 (4G)",
    "desc": "Central Ajax Hub 2 (4G)",
    "cant": 1,
-   "mo": 76.56,
+   "mo": 51.04,
    "mat": 223.75,
    "descompuesto": [
     {
@@ -2932,7 +2931,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 3,
+     "rend": 2,
      "precio": 25.52
     }
    ],
@@ -2978,7 +2977,7 @@
    "titulo": "Contacto magnético Ajax DoorProtect Plus",
    "desc": "Contacto magnético Ajax DoorProtect Plus",
    "cant": 46,
-   "mo": 10.21,
+   "mo": 7.66,
    "mat": 42.33,
    "descompuesto": [
     {
@@ -2994,7 +2993,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.4,
+     "rend": 0.3,
      "precio": 25.52
     }
    ],
@@ -3009,7 +3008,7 @@
    "titulo": "Detector PIR Ajax MotionProtect",
    "desc": "Detector PIR Ajax MotionProtect",
    "cant": 23,
-   "mo": 10.21,
+   "mo": 7.66,
    "mat": 45.96,
    "descompuesto": [
     {
@@ -3025,7 +3024,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.4,
+     "rend": 0.3,
      "precio": 25.52
     }
    ],
@@ -3102,7 +3101,7 @@
    "titulo": "Sirena exterior Ajax StreetSiren",
    "desc": "Sirena exterior Ajax StreetSiren",
    "cant": 1,
-   "mo": 49.06,
+   "mo": 36.8,
    "mat": 93.92,
    "descompuesto": [
     {
@@ -3126,7 +3125,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 1,
+     "rend": 0.75,
      "precio": 25.52
     },
     {
@@ -3134,7 +3133,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 1,
+     "rend": 0.75,
      "precio": 23.54
     }
    ],
@@ -3182,7 +3181,7 @@
    "titulo": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
    "desc": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
    "cant": 2,
-   "mo": 12.76,
+   "mo": 11.77,
    "mat": 12.15,
    "descompuesto": [
     {
@@ -3203,11 +3202,11 @@
     },
     {
      "tipo": "mo",
-     "codigo": "MO01",
-     "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
      "rend": 0.5,
-     "precio": 25.52
+     "precio": 23.54
     }
    ],
    "longDesc": "Soporte de pared exterior para cámara domo (con caja de conexiones)",
@@ -3325,7 +3324,7 @@
    "longDesc": "Antena UHF Ekselans EK BLUE y antena combinada FM + DAB Ekselans (en lugar de las FM IN y DAB IN separadas); mástil de 3 m Ø45 y torreta autoestable serie 180, incluso cable coaxial hasta la cabecera; instalado.",
    "old_id": "2.9.2.1.1 · 3d3tt22.02.02.01",
    "cant_original": 1,
-   "motivo": "La descripción mezcla referencias de mástil y torreta de Televés con antenas Ekselans. Se presupuestan las antenas Ekselans indicadas y un conjunto de mástil y torreta equivalente."
+   "motivo": "La descripción mezcla referencias de mástil y torreta de Televés con antenas Ekselans. Se presupuestan la antena UHF Ekselans EK BLUE indicada, una antena combinada FM + DAB de Ekselans en lugar de las dos separadas, y el mástil y la torreta Televés con las mismas referencias de la medición (3010, 3029, 3031, 3032 y 3038)."
   },
   {
    "id": "07.002",
@@ -3442,9 +3441,12 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Punto de distribución a toma de TV",
+   "longDesc": "Punto de distribución a toma de televisión desde la red de distribución de planta, con cable coaxial Televés T100plus 214122 libre de halógenos (en lugar del T-100 215101 de la medición, ya descatalogado), canalizado en tubo flexible libre de halógenos, incluso conectores F de compresión; instalado.",
    "old_id": "2.9.2.1.3 · 3d3tt22.02.02.09",
-   "cant_original": 1
+   "cant_original": 1,
+   "motivo": "La medición pide el cable Televés T-100 gris ref. 215101, que ya no figura en el catálogo de Televés ni se vende. Se usa el mismo cable de la red vertical, Televés T100plus 214122 (blanco, libre de halógenos, clase Dca).",
+   "cambio_modelo": true,
+   "titulo_original": "Punto de distribución a toma TV (cable Televés T-100 ref. 215101)"
   },
   {
    "id": "07.004",
@@ -3573,7 +3575,7 @@
    "titulo": "Sistema de captación de satélite (parabólica 82 cm y LNB quattro)",
    "desc": "Sistema de captación de satélite (parabólica 82 cm y LNB quattro)",
    "cant": 1,
-   "mo": 196.24,
+   "mo": 147.18,
    "mat": 151.99,
    "descompuesto": [
     {
@@ -3629,7 +3631,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 4,
+     "rend": 3,
      "precio": 25.52
     },
     {
@@ -3637,7 +3639,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 4,
+     "rend": 3,
      "precio": 23.54
     }
    ],
@@ -3674,7 +3676,8 @@
    ],
    "longDesc": "Fuente de alimentación Ekselans FA 2600P 12 V",
    "old_id": "2.9.2.2.1 · 3d3tt22.02.2.1",
-   "cant_original": 1
+   "cant_original": 1,
+   "nota_cliente": "El multiswitch MS QCF 916 ya trae su propia fuente de alimentación (la ficha del distribuidor lo indica: «con FA incluida»). Esta segunda fuente la mide la constructora y se mantiene; si la dirección facultativa confirma que no hace falta, se puede quitar."
   },
   {
    "id": "07.008",
@@ -3943,8 +3946,8 @@
    "id": "07.016",
    "cap": "07",
    "ud": "ud",
-   "titulo": "Carga terminal F 75 ohm Ekselans CF 2150",
-   "desc": "Carga terminal F 75 ohm Ekselans CF 2150",
+   "titulo": "Carga terminal F 75 ohm",
+   "desc": "Carga terminal F 75 ohm",
    "cant": 50,
    "mo": 0.51,
    "mat": 0.19,
@@ -3966,16 +3969,19 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Carga terminal F 75 ohm Ekselans CF 2150",
+   "longDesc": "Carga terminal F 75 ohm",
    "old_id": "2.9.2.2.10 · 3d3tt22.02.2.10",
-   "cant_original": 50
+   "cant_original": 50,
+   "motivo": "Se presupuesta una carga F de 75 ohm equivalente (Tecatel), de un proveedor que ya se usa en esta obra.",
+   "cambio_modelo": true,
+   "titulo_original": "Carga terminal F 75 Ohm Ekselans CF 2150"
   },
   {
    "id": "07.017",
    "cap": "07",
    "ud": "ud",
-   "titulo": "Repartidor 2 salidas Ekselans RF 12",
-   "desc": "Repartidor 2 salidas Ekselans RF 12",
+   "titulo": "Repartidor de 2 salidas 5-2400 MHz con paso de corriente",
+   "desc": "Repartidor de 2 salidas 5-2400 MHz con paso de corriente",
    "cant": 1,
    "mo": 6.38,
    "mat": 4.21,
@@ -3997,9 +4003,12 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Repartidor 2 salidas Ekselans RF 12",
+   "longDesc": "Repartidor de 2 salidas Televés 519502 (equivalente al Ekselans RF 12 de la medición), 5-2400 MHz, conectores F, con paso de corriente continua; instalado.",
    "old_id": "2.9.2.2.11 · 3d3tt22.02.2.11",
-   "cant_original": 1
+   "cant_original": 1,
+   "motivo": "Se presupuesta el repartidor Televés 519502 (serie 5150): 5-2400 MHz, conector F y paso de corriente de las salidas a la entrada, como pide la medición. Sus pérdidas (4-5 dB) son parecidas a las del RF 12 (3,8 dB a 862 MHz y 4,9 dB a 2400 MHz); la ficha del distribuidor no indica la clase de apantallamiento.",
+   "cambio_modelo": true,
+   "titulo_original": "Repartidor clase A de 2 salidas Ekselans RF 12"
   },
   {
    "id": "07.018",
@@ -4031,7 +4040,7 @@
    "titulo": "Configuración de Smart TV de habitación",
    "desc": "Configuración de Smart TV de habitación",
    "cant": 156,
-   "mo": 6.38,
+   "mo": 3.83,
    "mat": 0.0,
    "descompuesto": [
     {
@@ -4039,7 +4048,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.25,
+     "rend": 0.15,
      "precio": 25.52
     }
    ],
@@ -4186,7 +4195,7 @@
    "titulo": "Cuadro de pasillo 4 LED con electrónica",
    "desc": "Cuadro de pasillo 4 LED con electrónica",
    "cant": 9,
-   "mo": 25.52,
+   "mo": 19.14,
    "mat": 172.85,
    "descompuesto": [
     {
@@ -4210,7 +4219,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 1,
+     "rend": 0.75,
      "precio": 25.52
     }
    ],
@@ -4225,7 +4234,7 @@
    "titulo": "Pulsador de llamada de tirón desde WC",
    "desc": "Pulsador de llamada de tirón desde WC",
    "cant": 9,
-   "mo": 19.14,
+   "mo": 12.76,
    "mat": 86.6,
    "descompuesto": [
     {
@@ -4249,7 +4258,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.75,
+     "rend": 0.5,
      "precio": 25.52
     }
    ],
@@ -4264,7 +4273,7 @@
    "titulo": "Dispositivo empotrable de presencia y anulación",
    "desc": "Dispositivo empotrable de presencia y anulación",
    "cant": 9,
-   "mo": 19.14,
+   "mo": 12.76,
    "mat": 75.35,
    "descompuesto": [
     {
@@ -4288,7 +4297,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.75,
+     "rend": 0.5,
      "precio": 25.52
     }
    ],
@@ -4303,7 +4312,7 @@
    "titulo": "Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834",
    "desc": "Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834",
    "cant": 2,
-   "mo": 147.18,
+   "mo": 98.12,
    "mat": 422.7,
    "descompuesto": [
     {
@@ -4343,7 +4352,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 3,
+     "rend": 2,
      "precio": 25.52
     },
     {
@@ -4351,7 +4360,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 3,
+     "rend": 2,
      "precio": 23.54
     }
    ],
@@ -4387,7 +4396,7 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Batería recargable sin mantenimiento 12 V 12 Ah Power Sonic PS-12120 o equivalente, plomo-ácido, para cumplimiento de VDE 0834, instalada en la fuente de alimentación (2 en serie por fuente).",
+   "longDesc": "Batería recargable sin mantenimiento 12 V 12 Ah de plomo-ácido AGM Upower BATT-1212-U (equivalente a la Power Sonic PS-12120 de la medición), para cumplimiento de VDE 0834, instalada en la fuente de alimentación (2 en serie por fuente).",
    "old_id": "2.9.4.8 · 3d3tt22.04.08",
    "cant_original": 9,
    "motivo": "La fuente trabaja a 27 Vcc: necesita dos baterías de 12 V en serie (24 V). Se miden 2 por fuente (4) en lugar de 1 por aseo (9)."
@@ -4399,7 +4408,7 @@
    "titulo": "Distribución para llamadas normales (red completa del edificio)",
    "desc": "Distribución para llamadas normales (red completa del edificio)",
    "cant": 1,
-   "mo": 1471.8,
+   "mo": 1216.6,
    "mat": 1118.95,
    "descompuesto": [
     {
@@ -4447,7 +4456,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 30,
+     "rend": 20,
      "precio": 25.52
     },
     {
@@ -4459,10 +4468,10 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Canalización y cableado de distribución para llamadas normales sin intercomunicación, en tubo flexible reforzado libre de halógenos, cajas de paso y derivación empotradas, manguera apantallada J-H(St)H 4x2x0,8 y 2x2x0,6 mm; verificado e instalado.",
+   "longDesc": "Canalización y cableado de distribución para llamadas normales sin intercomunicación, en tubo flexible reforzado libre de halógenos, cajas de paso y derivación empotradas, manguera apantallada J-H(St)H 4x2x0,8 y cable de bus apantallado libre de halógenos 2x2x0,8 (en lugar del J-H(St)H 2x2x0,6 de la medición: misma función y conductor de más sección); verificado e instalado.",
    "old_id": "2.9.4.9 · 3d3tt22.04.09",
    "cant_original": 1,
-   "motivo": "Partida a tanto alzado (1 ud) sin medición. Se presupuesta con una estimación propia: 300 m de J-H(St)H 4x2x0,8, 180 m de 2x2x0,6, 400 m de tubo y 25 cajas de registro. Si los planos dan más recorrido, hay que revisarla."
+   "motivo": "Partida a tanto alzado (1 ud) sin medición. Se presupuesta con una estimación propia: 300 m de J-H(St)H 4x2x0,8, 180 m de cable apantallado 2x2, 400 m de tubo y 25 cajas de registro. Si los planos dan más recorrido, hay que revisarla."
   },
   {
    "id": "09.001",
@@ -4472,7 +4481,7 @@
    "desc": "Semaforización de la rampa del aparcamiento",
    "cant": 1,
    "mo": 1164.96,
-   "mat": 1542.88,
+   "mat": 1674.12,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4489,6 +4498,14 @@
      "ud": "ud",
      "rend": 2,
      "precio": 173.9
+    },
+    {
+     "tipo": "mat",
+     "codigo": "T25B",
+     "desc": "Caja estanca de ABS IP66 400x300x200 con placa base Bysecur AWB403020",
+     "ud": "ud",
+     "rend": 2,
+     "precio": 65.62
     },
     {
      "tipo": "mat",
@@ -4547,10 +4564,10 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "4 semáforos LED rojo/verde de 230 V con soportes, 2 cuadros de control (cada uno gobierna 2 semáforos), 2 detectores de lazo magnético con su espira, corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.",
+   "longDesc": "4 semáforos LED rojo/verde de 230 V con soportes, 2 cuadros de control (cada uno gobierna 2 semáforos) en caja estanca IP66, 2 detectores de lazo magnético con su espira, corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.",
    "old_id": "2.9.6.1 · 3d3tt22.07.01",
    "cant_original": 1,
-   "motivo": "Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte."
+   "motivo": "Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte. La medición pide el cuadro de maniobra en armario estanco y la placa de control Aprimatic se vende sin caja: se añade una caja estanca IP66 por placa. A confirmar con el distribuidor antes del pedido: grado IP65 de los semáforos, lógica de paso alternativo y entradas de detector de la placa, y existencias (figuraban agotados el 04/12/2026)."
   },
   {
    "id": "10.001",
@@ -4558,7 +4575,7 @@
    "ud": "mes",
    "titulo": "Alquiler de furgonetas de obra",
    "desc": "Alquiler de furgonetas de obra",
-   "cant": 13.5,
+   "cant": 10.5,
    "mo": 857.63,
    "mat": 0,
    "descompuesto": [
@@ -4571,7 +4588,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 4.5 meses (13.5 meses-furgoneta). Mano de obra del presupuesto: 2489 h de técnico y 1618 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 3.7 meses de trabajo; se cuentan 4.5 meses con la puesta en marcha y los remates.",
+   "longDesc": "3 furgonetas de carga mediana en alquiler de larga duración durante 3.5 meses (10.5 meses-furgoneta). Mano de obra del presupuesto: 1867 h de técnico y 1425 h de auxiliar. Con un equipo de 4 técnicos y 3 auxiliares (8 h/día, 21 días/mes) son 2.8 meses de trabajo; se cuentan 3.5 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4581,7 +4598,7 @@
    "ud": "mes",
    "titulo": "Combustible, aparcamiento y peajes en Madrid",
    "desc": "Combustible, aparcamiento y peajes en Madrid",
-   "cant": 13.5,
+   "cant": 10.5,
    "mo": 361.0,
    "mat": 0,
    "descompuesto": [
@@ -4594,7 +4611,7 @@
      "precio": 361.0
     }
    ],
-   "longDesc": "Combustible, aparcamiento regulado (SER) y peajes de 3 furgonetas durante 4.5 meses. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid.",
+   "longDesc": "Combustible, aparcamiento regulado (SER) y peajes de 3 furgonetas durante 3.5 meses. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4681,7 +4698,10 @@
    "tipo": "mat",
    "url": "https://www.luxtock.com/cable/cable-flexible-de-energia-y-control/unipolar/libre-halogeno/1x16mm/verde/cbllibre-halog-cpr-rz1-k-06-1kv-1x16-bob-general-cable-20302881.html",
    "proveedor": "Luxtock",
-   "ref_proveedor": "20302881"
+   "ref_proveedor": "20302881",
+   "cambio": true,
+   "nombre_original": "Cable RV-K 0,6/1 kV (línea principal de tierra)",
+   "motivo_cambio": "Hotel y residencia son locales de pública concurrencia (ITC-BT-28): se usa RZ1-K, la versión libre de halógenos del RV-K."
   },
   {
    "id": "E03A",
@@ -4795,7 +4815,7 @@
    "id": "E09",
    "desc": "Soporte de suspensión central PEMSA para Rejiband",
    "ud": "ud",
-   "cant": 999.6,
+   "cant": 618.8,
    "precio": 0.74,
    "pvp": 2.97,
    "tipo": "mat",
@@ -4807,13 +4827,49 @@
    "id": "E09B",
    "desc": "Varilla roscada M10 de 1 m",
    "ud": "ud",
-   "cant": 999.6,
+   "cant": 1142.4,
    "precio": 3.72,
    "pvp": 6.2,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/107921/1",
    "proveedor": "Grupo Elektra",
    "ref_proveedor": "CELO 10975 (Cód. Elektra 0107921)"
+  },
+  {
+   "id": "E09C",
+   "desc": "Suspensión Omega S-PLUS GS PEMSA 63022304 para Rejiband de 300 mm",
+   "ud": "ud",
+   "cant": 238.0,
+   "precio": 5.03,
+   "pvp": 20.12,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285046/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 63022304 (cód. Elektra 0285046)"
+  },
+  {
+   "id": "E09D",
+   "desc": "Suspensión Omega S-PLUS GS PEMSA 63022404 para Rejiband de 400 mm",
+   "ud": "ud",
+   "cant": 95.2,
+   "precio": 6.45,
+   "pvp": 25.78,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285047/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 63022404 (cód. Elektra 0285047)"
+  },
+  {
+   "id": "E09E",
+   "desc": "Suspensión Omega S-PLUS GS PEMSA 63022504 para Rejiband de 500 mm",
+   "ud": "ud",
+   "cant": 47.6,
+   "precio": 7.41,
+   "pvp": 29.63,
+   "tipo": "mat",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285048/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "PEMSA 63022504 (cód. Elektra 0285048)"
   },
   {
    "id": "E10",
@@ -4843,7 +4899,7 @@
    "id": "E12",
    "desc": "Caja universal enlazable Solera 6625",
    "ud": "ud",
-   "cant": 1209,
+   "cant": 366,
    "precio": 0.35,
    "pvp": 0.63,
    "tipo": "mat",
@@ -4993,7 +5049,7 @@
    "id": "E21",
    "desc": "Pequeño material de instalación (bridas, tacos, tornillería, etiquetas)",
    "ud": "ud",
-   "cant": 2229.614,
+   "cant": 2790.614,
    "precio": 1.0,
    "pvp": 1.0,
    "tipo": "mat",
@@ -5040,33 +5096,33 @@
   },
   {
    "id": "B02",
-   "desc": "Cable de fibra 12 fibras monomodo armado Bitel (corte)",
+   "desc": "Cable de fibra OS2 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032503",
    "ud": "m",
    "cant": 28.35,
-   "precio": 0.81,
-   "pvp": 0.81,
+   "precio": 2.53,
+   "pvp": 3.61,
    "tipo": "mat",
-   "url": "https://www.tdtprofesional.com/en/cable-12-f-o-singlemode-with-metal-armor-cut-500m.html",
-   "proveedor": "TDT Profesional",
-   "ref_proveedor": "BIT12FOSMEXT",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653481/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Legrand 032503 (cód. Elektra 0653481)",
    "cambio": true,
-   "nombre_original": "Manguera 8 fibras monomodo armado OS2 (Openetics 05212 / 05242)",
-   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional, con 12 fibras en lugar de 8."
+   "nombre_original": "Manguera 8 fibras monomodo armado metálico OS2 G657A2 (Openetics 05212 / 05242)",
+   "motivo_cambio": "Openetics no lo vende con precio público. No hay cable con armadura metálica y libre de halógenos con precio público: se pone el Legrand 032503, libre de halógenos (Dca), con armadura dieléctrica de hilos de vidrio antirroedores y fibra G.657A1/G.652D."
   },
   {
    "id": "B03",
-   "desc": "Cable de fibra OM4 8 fibras exterior armado LSZH Legrand 032547",
+   "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
    "ud": "m",
    "cant": 348.6,
-   "precio": 6.16,
-   "pvp": 10.27,
+   "precio": 4.22,
+   "pvp": 7.03,
    "tipo": "mat",
-   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653507/1",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653504/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Legrand 032547 (cód. Elektra 0653507)",
+   "ref_proveedor": "Legrand 032544 (cód. Elektra 0653504)",
    "cambio": true,
-   "nombre_original": "Cable 8 f.o. OM4 interior (Openetics 05152 / 05222)",
-   "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra (más caro que el de Lantec)."
+   "nombre_original": "Cable 8 f.o. OM4 interior armado dieléctrico B2ca (Openetics 05152 / 05222)",
+   "motivo_cambio": "Openetics no lo vende con precio público. Equivalente libre de halógenos con armadura dieléctrica de hilos de vidrio (antirroedores). Es de clase Dca: la medición pide B2ca, que solo hay bajo consulta (Gaestopas GF206OM408-B2CA); si la DF la exige, se pide ese."
   },
   {
    "id": "B04",
@@ -5322,18 +5378,18 @@
   },
   {
    "id": "B19",
-   "desc": "Armario rack de suelo 19\" 42U 800x1000 puertas perforadas Powergreen RAC-42810-MST",
+   "desc": "Armario rack de suelo 19\" 42U 800x1000 Gaestopas VS1801042 (puerta delantera de cristal, trasera ciega)",
    "ud": "ud",
    "cant": 2,
-   "precio": 788.64,
-   "pvp": 788.64,
+   "precio": 740.9,
+   "pvp": 1234.83,
    "tipo": "mat",
-   "url": "https://www.tdtprofesional.com/es/rack-suelo-19-42u-800x1000-puertas-perforadas-de-powergreen-rac-42810-mst.html",
-   "proveedor": "TDT Profesional",
-   "ref_proveedor": "RAC-42810-MST (EAN 8436539919162)",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/680456/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Gaestopas VS1801042 (cód. Elektra 0680456)",
    "cambio": true,
-   "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP (puertas perforadas)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público. Se toma la serie VS de Gaestopas porque el kit de unión en batería (GCR4) y las bandejas solo encajan en armarios de esa serie. Diferencia: el VS1 lleva puerta delantera de cristal y trasera ciega, y la medición pide perforadas; si la DF las exige, Gaestopas fabrica el VS3801042 (puertas delantera y trasera perforadas), que hay que pedir al distribuidor."
   },
   {
    "id": "B20",
@@ -5381,7 +5437,7 @@
    "id": "B23",
    "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
    "ud": "ud",
-   "cant": 18,
+   "cant": 28.125,
    "precio": 12.19,
    "pvp": 20.31,
    "tipo": "mat",
@@ -5409,18 +5465,18 @@
   },
   {
    "id": "B25",
-   "desc": "Bandeja deslizante 19\" 1U Televés 533169 para rack 800x1000",
+   "desc": "Bandeja fija 19\" de 4 puntos Gaestopas BF10VS para armario VS de 1000 mm",
    "ud": "ud",
    "cant": 2,
-   "precio": 49.38,
-   "pvp": 49.38,
+   "precio": 28.89,
+   "pvp": 48.15,
    "tipo": "mat",
-   "url": "https://www.tdtprofesional.com/es/bandeja-19-deslizante-1u-800x1000mm-de-televes-tel533169.html",
-   "proveedor": "TDT Profesional",
-   "ref_proveedor": "Televés 533169 (SKU TEL533169, EAN 8424450271933)",
+   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/721101/1",
+   "proveedor": "Grupo Elektra",
+   "ref_proveedor": "Gaestopas BF10VS (cód. Elektra 0721101)",
    "cambio": true,
-   "nombre_original": "Bandeja regulable para rack de 1000 mm (Openetics 2553)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "nombre_original": "Bandeja regulable con 4 soportes para rack de 1000 mm (Openetics 2553)",
+   "motivo_cambio": "La 2553 ya no está en el catálogo de Openetics. Se pone la bandeja de 4 puntos de la serie VS para fondo 1000 mm, la que encaja en el armario presupuestado (no es regulable en fondo: está hecha a la medida de ese armario)."
   },
   {
    "id": "B26",
@@ -5435,7 +5491,7 @@
    "ref_proveedor": "Gaestopas GCR4 (cód. Elektra 0726597)",
    "cambio": true,
    "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
-   "motivo_cambio": "La referencia 2560 no existe. Kit de Grupo Elektra pensado para racks Gaestopas: confirmar que encaja."
+   "motivo_cambio": "La referencia 2560 no existe en los catálogos de Openetics. El GCR4 es el kit de unión de la serie VS de Gaestopas, la de los dos armarios de 800x1000 que se unen («Para unión de armarios SERIE VS de GAESTOPAS»)."
   },
   {
    "id": "B27",
@@ -6393,7 +6449,7 @@
    "ref_proveedor": "APRI-ACC-SEM-RV-230V",
    "cambio": true,
    "nombre_original": "Semáforo LED rojo/verde IP65 (medición X5 2.9.6.1)",
-   "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital."
+   "motivo_cambio": "Para reducir proveedores: semáforo LED rojo/verde de 230 V de Aprimatic en Orbita Digital. La ficha no indica el grado IP (la medición pide IP65) ni si trae visera y soporte, y figuraba agotado el 04/12/2026: hay que confirmarlo con el distribuidor antes del pedido."
   },
   {
    "id": "T25",
@@ -6408,7 +6464,19 @@
    "ref_proveedor": "APRI-ACC-SEM-PLACA",
    "cambio": true,
    "nombre_original": "Cuadro de maniobra y control de semáforos (medición X5 2.9.6.1)",
-   "motivo_cambio": "Para reducir proveedores: cuadro de Orbita Digital; gobierna 2 semáforos, así que se ponen 2 para los 4 semáforos."
+   "motivo_cambio": "Para reducir proveedores: placa de control Aprimatic de Orbita Digital («cuadro electrónico de control para 2 semáforos de 2 o 3 colores 220VAC»); se ponen 2 para los 4 semáforos, cada una en una caja estanca IP66 (la medición pide el cuadro en armario estanco). La ficha no detalla la lógica de prioridad ni las entradas de detector, y figuraba agotada el 04/12/2026: confirmarlo con Aprimatic antes del pedido."
+  },
+  {
+   "id": "T25B",
+   "desc": "Caja estanca de ABS IP66 400x300x200 con placa base Bysecur AWB403020",
+   "ud": "ud",
+   "cant": 2,
+   "precio": 65.62,
+   "pvp": 65.62,
+   "tipo": "mat",
+   "url": "https://www.orbitadigital.com/es/accesorios-cctv/soportes/techo/59076-bysecur-awb403020-caja-de-abs-400x300x200-impermeable-con-bisagras-plasticas-de-cierre-y-placa-base.html",
+   "proveedor": "Orbita Digital",
+   "ref_proveedor": "Bysecur AWB403020"
   },
   {
    "id": "T26",
@@ -6463,7 +6531,7 @@
    "id": "S03",
    "desc": "Alquiler de furgoneta de carga mediana (larga duración)",
    "ud": "mes",
-   "cant": 13.5,
+   "cant": 10.5,
    "precio": 857.63,
    "pvp": 857.63,
    "tipo": "maq",
@@ -6475,7 +6543,7 @@
    "id": "S04",
    "desc": "Combustible, aparcamiento y peajes de furgoneta en Madrid",
    "ud": "mes",
-   "cant": 13.5,
+   "cant": 10.5,
    "precio": 361.0,
    "pvp": 361.0,
    "tipo": "maq",
@@ -6517,7 +6585,7 @@
   },
   {
    "titulo": "Mediciones revisadas",
-   "texto": "Se han corregido 18 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
+   "texto": "Se han corregido 18 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud."
   },
   {
    "titulo": "Cómo trasladarlo a la solicitud de la constructora",
@@ -6545,7 +6613,7 @@
   },
   {
    "titulo": "Plazo estimado",
-   "texto": "Unos 4.5 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada."
+   "texto": "Unos 3.5 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada."
   },
   {
    "titulo": "IVA",
@@ -6638,14 +6706,14 @@
  ],
  "notas": [
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
-  "Mediciones revisadas. Se han corregido 18 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
+  "Mediciones revisadas. Se han corregido 18 mediciones y 21 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
   "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas.",
   "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (17 ud); Repetidor de señal Ajax ReX 2 (3 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
   "Partidas suprimidas. Chasis rack Ekselans CHR TR; Fuente modular Ekselans FA 524 KEY. Están medidas por error (duplicadas o innecesarias) y no se cobran.",
   "Exclusiones. Ayudas de albañilería (rozas, taladros y recibidos, salvo los pasos de forjado de la fibra), canalizaciones no medidas, obra civil y tubo del garaje, alimentación eléctrica hasta racks y SAI, suministro de televisores, cuotas mensuales (CRA de alarmas, SIM de datos, línea de internet), licencias de mantenimiento de software y mantenimiento posterior.",
   "Partidas a tanto alzado. La red de distribución vertical de TV, la distribución de llamadas de aseos y la semaforización vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán.",
-  "Plazo estimado. Unos 4.5 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada.",
+  "Plazo estimado. Unos 3.5 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada.",
   "IVA. La factura va sin IVA, con la mención «inversión del sujeto pasivo»: es una subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio (art. 84.Uno.2.º f de la Ley del IVA), y en ese caso el IVA lo declara la constructora, no el instalador. El tipo que declara es el 21 %: la Agencia Tributaria excluye a las subcontratas del 10 % y, además, un hotel no es vivienda. Si alguna parte no fuera ejecución de obra (por ejemplo, venta de equipos sin instalar), esa parte sí llevaría un 21 % de IVA en factura. Confírmalo con tu asesor.",
   "Validez. 30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar; conviene confirmarlos con el distribuidor antes de cerrar el pedido."
  ]

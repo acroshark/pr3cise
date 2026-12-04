@@ -730,38 +730,38 @@
  "B01": {
   "pvp": 5.53,
   "descuento": 0.3,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653496/1",
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653510/1",
   "proveedor": "Grupo Elektra",
-  "ref": "Legrand 032525 (cód. Elektra 0653496)",
-  "desc": "Cable de fibra OS2 24 fibras monomodo armado Legrand 032525",
+  "ref": "Legrand 032551 (cód. Elektra 0653510)",
+  "desc": "Cable de fibra OS2 24 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032551",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 5.53 sin IVA (€/m)",
-  "nombre_original": "Manguera 24 fibras monomodo armado OS2 (Openetics 05245)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público. Ojo: pedir la versión LSZH."
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 5,53 sin IVA (m). Ficha Legrand: «LSZH sheathing», «Euroclass: Dca s2, d2, a1», armadura de hilos de vidrio",
+  "nombre_original": "Manguera 24 fibras monomodo armado metálico OS2 G657A2 (Openetics 05245)",
+  "motivo_cambio": "Openetics no vende esta referencia con precio público. El Legrand 032525 que se había puesto tiene cubierta de polietileno (no es libre de halógenos): se cambia por el 032551, libre de halógenos (Dca), con armadura de hilos de vidrio antirroedores en lugar de metálica y fibra G.657A1/G.652D (no hay en el mercado un 24 fibras G.657A2 armado y libre de halógenos con precio público)."
  },
  "B02": {
-  "pvp": 0.813,
-  "descuento": 0.0,
-  "url": "https://www.tdtprofesional.com/en/cable-12-f-o-singlemode-with-metal-armor-cut-500m.html",
-  "proveedor": "TDT Profesional",
-  "ref": "BIT12FOSMEXT",
-  "desc": "Cable de fibra 12 fibras monomodo armado Bitel (corte)",
+  "pvp": 3.61,
+  "descuento": 0.3,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653481/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Legrand 032503 (cód. Elektra 0653481)",
+  "desc": "Cable de fibra OS2 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032503",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 491.87 con IVA (corte de 500 m)",
-  "nombre_original": "Manguera 8 fibras monomodo armado OS2 (Openetics 05212 / 05242)",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional, con 12 fibras en lugar de 8."
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 3,61 sin IVA (m), bobina de 2000 m; «Cubierta LSZH», «Sin halógenos … Sí», «Dca»; hoja de Legrand: «Strength member: Glass yarns», G.657A1/G.652D",
+  "nombre_original": "Manguera 8 fibras monomodo armado metálico OS2 G657A2 (Openetics 05212 / 05242)",
+  "motivo_cambio": "Openetics no lo vende con precio público. No hay cable con armadura metálica y libre de halógenos con precio público: se pone el Legrand 032503, libre de halógenos (Dca), con armadura dieléctrica de hilos de vidrio antirroedores y fibra G.657A1/G.652D."
  },
  "B03": {
-  "pvp": 10.27,
+  "pvp": 7.03,
   "descuento": 0.4,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653507/1",
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653504/1",
   "proveedor": "Grupo Elektra",
-  "ref": "Legrand 032547 (cód. Elektra 0653507)",
-  "desc": "Cable de fibra OM4 8 fibras exterior armado LSZH Legrand 032547",
+  "ref": "Legrand 032544 (cód. Elektra 0653504)",
+  "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 10.27 sin IVA (€/m)",
-  "nombre_original": "Cable 8 f.o. OM4 interior (Openetics 05152 / 05222)",
-  "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra (más caro que el de Lantec)."
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 7,03 sin IVA (m), bobina de 2000 m; «Cubierta LSZH», «Sin halógenos … Sí», «Dca»; hoja de Legrand: «E-Glass fibre elements», protección antirroedores",
+  "nombre_original": "Cable 8 f.o. OM4 interior armado dieléctrico B2ca (Openetics 05152 / 05222)",
+  "motivo_cambio": "Openetics no lo vende con precio público. Equivalente libre de halógenos con armadura dieléctrica de hilos de vidrio (antirroedores). Es de clase Dca: la medición pide B2ca, que solo hay bajo consulta (Gaestopas GF206OM408-B2CA); si la DF la exige, se pide ese."
  },
  "B04": {
   "pvp": 5.86,
@@ -872,16 +872,16 @@
   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex."
  },
  "B19": {
-  "pvp": 788.64,
-  "descuento": 0.0,
-  "url": "https://www.tdtprofesional.com/es/rack-suelo-19-42u-800x1000-puertas-perforadas-de-powergreen-rac-42810-mst.html",
-  "proveedor": "tdtprofesional.com",
-  "ref": "RAC-42810-MST (EAN 8436539919162)",
-  "desc": "Armario rack de suelo 19\" 42U 800x1000 puertas perforadas Powergreen RAC-42810-MST",
+  "pvp": 1234.83,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/680456/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Gaestopas VS1801042 (cód. Elektra 0680456)",
+  "desc": "Armario rack de suelo 19\" 42U 800x1000 Gaestopas VS1801042 (puerta delantera de cristal, trasera ciega)",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: tdtprofesional.com, 954.25 con IVA (ud)",
-  "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 123.483,00 €/C = 1.234,83 € sin IVA (ud); se envía montado, con laterales, ruedas y pies. Descuento de instalador estimado (40 %), el mismo que el kit GCR4",
+  "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP (puertas perforadas)",
+  "motivo_cambio": "Openetics no vende esta referencia con precio público. Se toma la serie VS de Gaestopas porque el kit de unión en batería (GCR4) y las bandejas solo encajan en armarios de esa serie. Diferencia: el VS1 lleva puerta delantera de cristal y trasera ciega, y la medición pide perforadas; si la DF las exige, Gaestopas fabrica el VS3801042 (puertas delantera y trasera perforadas), que hay que pedir al distribuidor."
  },
  "B22": {
   "pvp": 0.2642,
@@ -920,16 +920,16 @@
   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
  },
  "B25": {
-  "pvp": 49.38,
-  "descuento": 0.0,
-  "url": "https://www.tdtprofesional.com/es/bandeja-19-deslizante-1u-800x1000mm-de-televes-tel533169.html",
-  "proveedor": "tdtprofesional.com",
-  "ref": "Televés 533169 (SKU TEL533169, EAN 8424450271933)",
-  "desc": "Bandeja deslizante 19\" 1U Televés 533169 para rack 800x1000",
+  "pvp": 48.153,
+  "descuento": 0.4,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/721101/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "Gaestopas BF10VS (cód. Elektra 0721101)",
+  "desc": "Bandeja fija 19\" de 4 puntos Gaestopas BF10VS para armario VS de 1000 mm",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: tdtprofesional.com, 59.75 con IVA (ud)",
-  "nombre_original": "Bandeja regulable para rack de 1000 mm (Openetics 2553)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 4.815,30 €/C = 48,15 € sin IVA (ud); «racks VS 1000mm», 4 puntos, 90 kg",
+  "nombre_original": "Bandeja regulable con 4 soportes para rack de 1000 mm (Openetics 2553)",
+  "motivo_cambio": "La 2553 ya no está en el catálogo de Openetics. Se pone la bandeja de 4 puntos de la serie VS para fondo 1000 mm, la que encaja en el armario presupuestado (no es regulable en fondo: está hecha a la medida de ese armario)."
  },
  "B26": {
   "pvp": 15.402,
@@ -939,9 +939,9 @@
   "ref": "Gaestopas GCR4 (cód. Elektra 0726597)",
   "desc": "Kit de unión de racks Gaestopas GCR4",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 1540.2 sin IVA (€/ud (convertido de €/C = 100 uds))",
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 1.540,20 €/C = 15,40 € sin IVA (ud). Descuento de instalador estimado (40 %)",
   "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
-  "motivo_cambio": "La referencia 2560 no existe. Kit de Grupo Elektra pensado para racks Gaestopas: confirmar que encaja."
+  "motivo_cambio": "La referencia 2560 no existe en los catálogos de Openetics. El GCR4 es el kit de unión de la serie VS de Gaestopas, la de los dos armarios de 800x1000 que se unen («Para unión de armarios SERIE VS de GAESTOPAS»)."
  },
  "E17": {
   "pvp": 1.9267,
@@ -1187,7 +1187,7 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 214.2 con IVA (ud)",
   "nombre_original": "Semáforo LED rojo/verde IP65 (medición X5 2.9.6.1)",
-  "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital."
+  "motivo_cambio": "Para reducir proveedores: semáforo LED rojo/verde de 230 V de Aprimatic en Orbita Digital. La ficha no indica el grado IP (la medición pide IP65) ni si trae visera y soporte, y figuraba agotado el 04/12/2026: hay que confirmarlo con el distribuidor antes del pedido."
  },
  "T25": {
   "pvp": 173.9,
@@ -1199,7 +1199,7 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 210.42 con IVA (ud)",
   "nombre_original": "Cuadro de maniobra y control de semáforos (medición X5 2.9.6.1)",
-  "motivo_cambio": "Para reducir proveedores: cuadro de Orbita Digital; gobierna 2 semáforos, así que se ponen 2 para los 4 semáforos."
+  "motivo_cambio": "Para reducir proveedores: placa de control Aprimatic de Orbita Digital («cuadro electrónico de control para 2 semáforos de 2 o 3 colores 220VAC»); se ponen 2 para los 4 semáforos, cada una en una caja estanca IP66 (la medición pide el cuadro en armario estanco). La ficha no detalla la lógica de prioridad ni las entradas de detector, y figuraba agotada el 04/12/2026: confirmarlo con Aprimatic antes del pedido."
  },
  "T26": {
   "pvp": 115.04,
@@ -1547,5 +1547,48 @@
   "desc": "Espira JCM DMS-W10 precableada de hasta 10 m",
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 35,89 € con IVA"
+ },
+ "E09C": {
+  "pvp": 20.12,
+  "descuento": 0.75,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285046/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "PEMSA 63022304 (cód. Elektra 0285046)",
+  "desc": "Suspensión Omega S-PLUS GS PEMSA 63022304 para Rejiband de 300 mm",
+  "estimado": false,
+  "unidad_precio": "ud",
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2012.00 €/C = 20.12 € sin IVA (ud), «Ancho 300 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja"
+ },
+ "E09D": {
+  "pvp": 25.78,
+  "descuento": 0.75,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285047/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "PEMSA 63022404 (cód. Elektra 0285047)",
+  "desc": "Suspensión Omega S-PLUS GS PEMSA 63022404 para Rejiband de 400 mm",
+  "estimado": false,
+  "unidad_precio": "ud",
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2578.00 €/C = 25.78 € sin IVA (ud), «Ancho 400 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja"
+ },
+ "E09E": {
+  "pvp": 29.63,
+  "descuento": 0.75,
+  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285048/1",
+  "proveedor": "Grupo Elektra",
+  "ref": "PEMSA 63022504 (cód. Elektra 0285048)",
+  "desc": "Suspensión Omega S-PLUS GS PEMSA 63022504 para Rejiband de 500 mm",
+  "estimado": false,
+  "unidad_precio": "ud",
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2963.00 €/C = 29.63 € sin IVA (ud), «Ancho 500 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja"
+ },
+ "T25B": {
+  "pvp": 65.62,
+  "descuento": 0,
+  "url": "https://www.orbitadigital.com/es/accesorios-cctv/soportes/techo/59076-bysecur-awb403020-caja-de-abs-400x300x200-impermeable-con-bisagras-plasticas-de-cierre-y-placa-base.html",
+  "proveedor": "Orbita Digital",
+  "ref": "Bysecur AWB403020",
+  "desc": "Caja estanca de ABS IP66 400x300x200 con placa base Bysecur AWB403020",
+  "estimado": false,
+  "fuente": "Ficha comprobada el 04/12/2026 en Orbita Digital: 79,40 € con IVA (ud); «IP 66», placa de 235 x 335 mm"
  }
 }
