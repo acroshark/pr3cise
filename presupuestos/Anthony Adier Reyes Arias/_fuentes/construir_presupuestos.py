@@ -33,7 +33,8 @@ from decimal import Decimal, ROUND_HALF_UP
 
 def r2(x):
     """Redondeo a céntimos como ROUND de Excel (mitades hacia arriba), para que web y Excel cuadren."""
-    return float(Decimal(repr(x)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
+    # round(x, 9) quita el ruido de coma flotante (6,8149999… → 6,815), como hace Excel con sus 15 cifras
+    return float(Decimal(repr(round(x, 9))).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP))
 
 FUENTES = os.path.dirname(os.path.abspath(__file__))
 AQUI = os.path.dirname(FUENTES)   # carpeta del cliente (contiene l5/ y x5/)
@@ -129,6 +130,7 @@ CAT = {
     'C17': ('Licencia base Dahua DSS Pro V8 control de accesos (DSSPro8-Door-Base)', 'ud', 400.0, 0.15, ''),
     'C18': ('Licencia Dahua DSS Pro V8 1 videoportero (DSSPro8-VDP-License)', 'ud', 25.0, 0.15, ''),
     'C19': ('Servidor rack HPE ProLiant DL360 Gen11, Xeon Silver 4510 (12 núcleos), 64 GB', 'ud', 4500.0, 0.15, ''),
+    'C19C': ('Kit de raíles para montar el servidor en rack', 'ud', 300.0, 0, ''),
     'C19B': ('Licencia Microsoft Windows Server 2022 Standard (16 núcleos)', 'ud', 1050.0, 0.10, ''),
     'C20': ('Estación cliente PC Windows 11 Pro con gráfica de 4 salidas', 'ud', 1300.0, 0.10, ''),
     'C21': ('Decodificador Dahua NVD0405DU-2I-8K (4 salidas HDMI)', 'ud', 1379.59, 0.0, 'Orbita Digital'),
@@ -203,7 +205,7 @@ CAT = {
     'MQ01': ('Alquiler de fusionadora de fibra óptica', 'día', 95.0, 0, ''),
     'MQ02': ('Alquiler de certificador de cableado Cat.6A y fibra (tipo Fluke Versiv)', 'día', 160.0, 0, ''),
     'S03': ('Alquiler de furgoneta de carga mediana (larga duración)', 'mes', 780.0, 0, ''),
-    'S04': ('Combustible, aparcamiento y peajes de furgoneta en Madrid', 'mes', 420.0, 0, ''),
+    'S04': ('Combustible y aparcamiento de furgoneta en Madrid', 'mes', 205.0, 0, ''),
     'S05': ('Portes de material desde distribuidor a obra', 'ud', 60.0, 0, ''),
     'LEG01': ('Legalización: honorarios de ingeniero, visado colegial y tasas', 'ud', 1900.0, 0, ''),
 }
@@ -225,7 +227,7 @@ CAMBIOS = {
     'C13': ('Estación exterior Dahua VTO2202F-P-S2',
             'Sustituida por la versión S3, que no trae caja de superficie (va en la partida VTM115).'),
     'C19': ('Servidor 4U 12 cores marca DAHUA modelo ADVANCE-SERVER-R3',
-            'El ADVANCE-SERVER-R3 ya no se fabrica (plataforma i7 de 6.ª generación con Windows 10). Se cambia por un servidor rack actual de 12 núcleos.'),
+            'El ADVANCE-SERVER-R3 ya no se fabrica (plataforma i7 de 6.ª generación con Windows 10). Se cambia por un servidor actual de 12 núcleos montado en rack.'),
     'C21': ('Decodificador Dahua NVD1805DH-4I-4K',
             'El NVD1805DH-4I-4K es un decodificador de 18 salidas HDMI para videowall y solo hay 4 monitores; además no tiene precio en Europa. El NVD0405DU-2I-8K da 4 salidas.'),
     'C22': ('Monitor Dahua LM32-S200 32" FHD',
@@ -350,7 +352,7 @@ def partidas_comunes(E):
     for f in E['fibras']:
         a(f)
     a(P('02', E['o']['cat6a'], '3d3tt16.02.03', 'm', 'Cable Cat.6A U/UTP LSZH 4 pares', E['cat6a'],
-        [('E20', 1), ('E21', 0.02), ('MO01', 0.015), ('MO02', 0.015)],
+        [('E20', 1), ('E21', 0.02), ('MO01', 0.012), ('MO02', 0.012)],
         motivo='Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma.',
         long_desc='Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.'))
     a(P('02', E['o']['toma_meca'], '3d3tt16.02.04', 'ud', 'Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos', E['toma_meca'],
@@ -383,7 +385,7 @@ def partidas_comunes(E):
         [('D01', 1), ('D03', 1), ('MO01', 3)],
         long_desc='Switch gestionable Cisco C1300-48MGP-4X (48 puertos PoE+ multigigabit y 4 SFP+ 10G), incluso módulo de fibra 10G SFP multimodo; instalado, configurado y funcionando.'))
     a(P('03', None, None, 'ud', 'OPCIONAL — Switches de acceso adicionales Cisco C1300-48MGP-4X', None,
-        [('D01', 1), ('D03', 1), ('MO01', 3)], cant=E['sw_extra'], nueva=True, oculto=True,
+        [('D01', 1), ('D03', 1), ('MO01', 3)] + ([('B10', E['lat_por_switch']), ('MO02', round(0.03 * E['lat_por_switch'], 2))] if E.get('lat_por_switch') else []), cant=E['sw_extra'], nueva=True, oculto=True,
         etiqueta='OPCIONAL · no suma en el total',
         motivo=f"Hay {E['tomas_total']} tomas RJ45 y solo 1 switch de 48 puertos: faltan unos {E['tomas_total'] - 48} puertos. Si la electrónica de las habitaciones la aporta la propiedad o el operador, no hace falta; si no, son {E['sw_extra']} switches más. Confirmar con la constructora antes de ofertar.",
         long_desc='Switches de acceso adicionales para dar servicio al resto de tomas RJ45 del edificio. Partida a confirmar con la constructora.'))
@@ -423,9 +425,9 @@ def partidas_comunes(E):
         [('B20', 1), ('E21', 5), ('MO01', 2.5), ('MO02', 2.5)],
         titulo_original='RACK DE 19", 42U 2000x800x800 OPENETICS (REF: 4281DPDP)',
         motivo='Se describe como «rack mural» (es de suelo), con la unidad en blanco y con la misma referencia 4281DPDP que el de fondo 1000 mm. Se corrige la referencia al modelo de 800 mm de fondo.',
-        long_desc='Armario rack de suelo de 19" y 42U, 2000x800x800 mm, Openetics, para paneles de parcheo y electrónica; completamente instalado y comprobado.'))
+        long_desc='Armario rack de suelo de 19" y 42U, 2000x800x800 mm, Aiten Data AI8842 (equivalente al Openetics de la medición, a aprobar por la DF), con puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta, para paneles de parcheo y electrónica; completamente instalado y comprobado.'))
     a(P('04', E['o']['panel24'], '3d3tt16.04.02', 'ud', 'Panel de parcheo 19" 1U 24 puertos Cat.6A', E['panel24'],
-        [('B16', 1), ('E21', 0.5), ('MO01', 0.5)],
+        [('B16', 1), ('E21', 0.5), ('MO01', 0.35)],
         long_desc='Panel de parcheo de 24 puertos Cat.6A para keystone, 19" y 1U, Openetics o equivalente. Los conectores del panel se miden en la partida «Conexión cableado Cat.6A».'))
     a(P('04', E['o']['pasahilos'], '3d3tt16.04.03', 'ud', 'Pasahilos 19" 1U', E['pasahilos'],
         [('B17', 1), ('MO02', 0.1)],
@@ -443,10 +445,10 @@ def partidas_comunes(E):
         [('B04', 1), ('MO01', 0.1)], cant=E['con_cat6'], motivo=E['motivo_con_cat6'],
         long_desc='Suministro e instalación de conector RJ45 hembra Cat.6A (keystone) en el panel de parcheo; sin incluir cable. El conector del lado de la toma ya está incluido en cada toma.'))
     a(P('04', E['o']['con_lc'], '3d3tt16.04.07', 'ud', 'Conexión de fibra OM4 en panel (empalme por fusión)', E['con_lc_orig'],
-        [('B18', 1), ('MO01', 0.15)], cant=E['con_lc'], motivo=E['motivo_con_lc'],
+        [('B18', 1), ('MO01', 0.12)], cant=E['con_lc'], motivo=E['motivo_con_lc'],
         long_desc='Empalme por fusión de pigtail LC en fibra multimodo OM4, con protector de empalme y organización en bandeja; probado. Con fusionadora propia del instalador.'))
     a(P('04', E['o']['con_sc'], '3d3tt16.04.08', 'ud', 'Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)', E['con_sc_orig'],
-        [('B18', 1), ('MO01', 0.15)], cant=E['con_sc'],
+        [('B18', 1), ('MO01', 0.12)], cant=E['con_sc'],
         titulo_original='CONEXIÓN FO SC',
         motivo='Pasa de SC a LC, igual que los paneles. ' + E['motivo_con_sc'],
         long_desc='Empalme por fusión de pigtail LC en fibra monomodo OS2, con protector de empalme y organización en bandeja; probado. Con fusionadora propia del instalador.'))
@@ -465,7 +467,7 @@ def partidas_comunes(E):
         motivo='No está medido: los paneles monomodo necesitan sus adaptadores (uno por cada par de fibras).'))
     a(P('04', E['o']['bandeja800'], '3d3tt16.04.13', 'ud', 'Bandeja fija 1U con 4 soportes para rack de 800 mm', E['bandeja800'],
         [('B24', 1), ('MO02', 0.25)],
-        nota='Los armarios Smart Rack Plus de Openetics ya traen una bandeja fija de 1U de serie: estas son adicionales. Si basta con la de serie, se puede quitar.'))
+        nota='El armario Aiten trae 2 bandejas fijas de serie, pero su ficha no dice si son de 4 soportes como pide la medición: estas se mantienen. Si la DF acepta las de serie, se pueden quitar.'))
     a(P('04', E['o']['bandeja1000'], '3d3tt16.04.14', 'ud', 'Bandeja regulable con 4 soportes para rack de 1000 mm', E['bandeja1000'],
         [('B25', 1), ('MO02', 0.25)],
         long_desc='Bandeja fija de 4 puntos Gaestopas BF10VS, hecha para el armario VS de 1000 mm de fondo (la regulable Openetics 2553 de la medición ya no se fabrica); instalada.'))
@@ -562,10 +564,10 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         [('C09', 1), ('B27', 2), ('E21', 2), ('MO01', 0.9), ('MO02', 0.6)],
         long_desc='Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.8', '3d3tt22.01.08', 'ud', 'Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP', n_d3441,
-        [('C10', 1), ('B27', 2), ('E21', 2), ('MO01', 0.8), ('MO02', 0.5)],
+        [('C10', 1), ('B27', 2), ('E21', 2), ('MO01', 0.7), ('MO02', 0.4)],
         long_desc='Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.9', '3d3tt22.01.08B', 'ud', 'Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind', n_d5442,
-        [('C11', 1), ('B27', 2), ('E21', 2), ('MO01', 1.0), ('MO02', 0.5)], titulo_original='Domo IP DAHUA IPC-HDBW5442E-ZE',
+        [('C11', 1), ('B27', 2), ('E21', 2), ('MO01', 0.9), ('MO02', 0.4)], titulo_original='Domo IP DAHUA IPC-HDBW5442E-ZE',
         motivo='El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.',
         long_desc='Cámara domo Dahua IPC-HDBW5441E-ZE, 4 MP WizMind, óptica motorizada 2,7-13,5 mm; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.'))
     a(P('06', '2.9.1.10', '3d3tt22.01.09', 'ud', 'Kit videoportero IP 2 hilos de superficie Dahua KTD01L(S)', 1,
@@ -580,10 +582,10 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         long_desc='Software base Dahua DSS Professional V8 vídeo (DSSPro8-Video-Base), instalado en el servidor, con alta de grabadores, cámaras y usuarios.'))
     if lic_extra['cant'] > 0:
         a(P('06', '2.9.1.14', '3d3tt22.01.13', 'ud', 'Licencia DSS Pro V8 de 1 canal de vídeo', 1,
-            [('C16', 1), ('MO01', 0.08)], cant=lic_extra['cant'], motivo=lic_extra['motivo']))
+            [('C16', 1), ('MO01', 0.05)], cant=lic_extra['cant'], motivo=lic_extra['motivo']))
     else:
         a(P('06', '2.9.1.14', '3d3tt22.01.13', 'ud', 'Licencia DSS Pro V8 de 1 canal de vídeo', 1,
-            [('C16', 1), ('MO01', 0.08)], oculto=True, etiqueta='SUPRIMIDA · incluida en la licencia base',
+            [('C16', 1), ('MO01', 0.05)], oculto=True, etiqueta='SUPRIMIDA · incluida en la licencia base',
             motivo=lic_extra['motivo']))
     a(P('06', '2.9.1.15', '3d3tt22.01.14', 'ud', 'Licencia base DSS Pro V8 control de accesos', 1,
         [('C17', 1), ('MO01', 0.5)],
@@ -591,10 +593,10 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
     a(P('06', '2.9.1.16', '3d3tt22.01.15', 'ud', 'Licencia DSS Pro V8 de 1 videoportero', 1,
         [('C18', 1), ('MO01', 0.25)], cant=vdp['cant'], motivo=vdp['motivo']))
     a(P('06', '2.9.1.17', '3d3tt22.01.16', 'ud', 'Servidor rack de 12 núcleos para DSS Pro', 1,
-        [('C19', 1), ('C19B', 1), ('MO01', 6)],
+        [('C19', 1), ('C19C', 1), ('C19B', 1), ('MO01', 6)],
         titulo_original='Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3',
-        motivo='El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor rack actual de 12 núcleos (HPE DL360 Gen11) con su licencia de Windows Server, que el modelo original traía y el nuevo no.',
-        long_desc='Servidor para montaje en rack HPE ProLiant DL360 Gen11 (Xeon Silver 4510, 12 núcleos, 64 GB) con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.'))
+        motivo='El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y su licencia de Windows Server, que el modelo original traía y el nuevo no. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.',
+        long_desc='Servidor HPE ProLiant ML110 Gen11 (Xeon Silver 4510, 12 núcleos, 32 GB, 8 TB, fuente redundante), montado en rack con kit de raíles, con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.'))
     a(P('06', '2.9.1.18', '3d3tt22.01.17', 'ud', 'Estación cliente Windows 11 Pro para videovigilancia', 1,
         [('C20', 1), ('MO01', 3)],
         titulo_original='Estac.Cliente Win10 PRO 4Mon',
@@ -645,7 +647,7 @@ def tv_l5():
         [('E14A', 1), ('E14B', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('MO01', 0.4)],
         long_desc='Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.'))
     a(P('07', '2.9.2.1.5', '3d3tt22.02.02.11', 'ud', 'Red de distribución vertical de TV (todo el edificio)', 1,
-        [('E15', 60), ('T21', 6), ('T18', 6), ('E16', 20), ('E21', 10), ('MO01', 6), ('MO02', 6)],
+        [('E15', 60), ('T21', 6), ('T18', 6), ('E16', 20), ('E21', 10), ('MO01', 5), ('MO02', 4)],
         motivo='Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (red de datos), así que se presupuesta solo el coaxial hasta la cabecera y las zonas comunes: 60 m de T100 y 6 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.',
         nota='Partida sin medición en el proyecto: el precio cubre una red vertical de coaxial de unos 60 m. Si hubiera que llevar coaxial a cada habitación, se revisaría.'))
     a(P('07', None, None, 'ud', 'Sistema de captación de satélite (parabólica 82 cm y LNB quattro)', None,
@@ -663,7 +665,7 @@ def tv_l5():
     a(P('07', None, None, 'ud', 'OPCIONAL — Configuración remota del sistema IPTV', None, [('MO01', 6)], cant=1, nueva=True, oculto=True,
         etiqueta='OPCIONAL · no suma en el total',
         motivo='X5 la mide (2.9.2.3); en L5 no figura. La programación y la puesta en marcha de la cabecera ya van en su partida (2.9.2.2.1). Solo se añade si la constructora pide además la configuración remota del sistema.'))
-    a(P('07', None, None, 'ud', 'OPCIONAL — Configuración de Smart TV de habitación', None, [('MO01', 0.15)], cant=73, nueva=True, oculto=True,
+    a(P('07', None, None, 'ud', 'OPCIONAL — Configuración de Smart TV de habitación', None, [('MO01', 0.10)], cant=73, nueva=True, oculto=True,
         etiqueta='OPCIONAL · no suma en el total',
         motivo='X5 la mide; en L5 no figura. Los televisores no están en esta oferta y su configuración la suele hacer quien los suministra. Si la constructora la pide: 73 televisores, uno por habitación.'))
     a(P('07', None, None, 'ud', 'OPCIONAL — Puesta en marcha del sistema IPTV con los televisores', None, [('MO01', 6), ('MO02', 3)], cant=1, nueva=True, oculto=True,
@@ -691,7 +693,7 @@ def tv_x5():
         [('E14A', 1), ('E14B', 1), ('E13B', 1), ('E13C', 1), ('E12', 1), ('MO01', 0.4)],
         long_desc='Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.'))
     a(P('07', '2.9.2.1.5', '3d3tt22.02.02.11', 'ud', 'Red de distribución vertical de TV (todo el edificio)', 1,
-        [('E15', 80), ('T21', 9), ('T18', 9), ('E16', 30), ('E21', 12), ('MO01', 8), ('MO02', 8)],
+        [('E15', 80), ('T21', 9), ('T18', 9), ('E16', 30), ('E21', 12), ('MO01', 7), ('MO02', 5.5)],
         motivo='Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (156 Smart TV configuradas), así que se presupuesta solo el coaxial vertical y de zonas comunes: 80 m de T100 y 9 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.',
         nota='Partida sin medición en el proyecto: el precio cubre una red vertical de coaxial de unos 80 m. Si hubiera que llevar coaxial a cada habitación, se revisaría.'))
     a(P('07', '2.9.2.1.6', '3d3tt22.02.02.12', 'ud', 'Sistema de captación de satélite (parabólica 82 cm y LNB quattro)', 1,
@@ -716,7 +718,7 @@ def tv_x5():
         motivo='Se presupuesta el repartidor Televés 519502 (serie 5150): 5-2400 MHz, conector F y paso de corriente de las salidas a la entrada, como pide la medición. Sus pérdidas (4-5 dB) son parecidas a las del RF 12 (3,8 dB a 862 MHz y 4,9 dB a 2400 MHz); la ficha del distribuidor no indica la clase de apantallamiento.',
         long_desc='Repartidor de 2 salidas Televés 519502 (equivalente al Ekselans RF 12 de la medición), 5-2400 MHz, conectores F, con paso de corriente continua; instalado.'))
     a(P('07', '2.9.2.3.1', '3d3tt22.02.03.3', 'ud', 'Configuración remota del sistema IPTV', 1, [('MO01', 8)]))
-    a(P('07', '2.9.2.3.2', '3d3tt22.02.03.4', 'ud', 'Configuración de Smart TV de habitación', 156, [('MO01', 0.15)]))
+    a(P('07', '2.9.2.3.2', '3d3tt22.02.03.4', 'ud', 'Configuración de Smart TV de habitación', 156, [('MO01', 0.10)]))
     a(P('07', '2.9.2.3.3', '3d3tt22.02.03.5', 'ud', 'Puesta en marcha del sistema IPTV', 1, [('MO01', 8), ('MO02', 4)]))
     return L
 
@@ -798,11 +800,12 @@ def construir(EDIF):
     resumen_plazo = (f"Mano de obra del presupuesto: {round(h_tec)} h de técnico y {round(h_aux)} h de auxiliar. "
                      f"Con un equipo de {eq['tecnicos']} técnicos y {eq['auxiliares']} auxiliares (8 h/día, 21 días/mes) son {meses:.1f} meses de trabajo; "
                      f"se cuentan {meses_obra:.1f} meses con la puesta en marcha y los remates.")
+    meses_furgo = furgos * (meses_obra - 0.5) + 0.5   # en el medio mes de remates basta una furgoneta
     for (titulo, clave, cant, ld) in [
-            ('Alquiler de furgonetas de obra', 'S03', furgos * meses_obra,
-             f"{furgos} furgonetas de carga mediana en alquiler de larga duración durante {meses_obra:.1f} meses ({furgos * meses_obra:.1f} meses-furgoneta). {resumen_plazo}"),
-            ('Combustible, aparcamiento y peajes en Madrid', 'S04', furgos * meses_obra,
-             f"Combustible, aparcamiento regulado (SER) y peajes de {furgos} furgonetas durante {meses_obra:.1f} meses. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid."),
+            ('Alquiler de furgonetas de obra', 'S03', meses_furgo,
+             f"{furgos} furgonetas de carga mediana en alquiler de larga duración durante {meses_obra - 0.5:.1f} meses y una sola en el medio mes de remates ({meses_furgo:.1f} meses-furgoneta). {resumen_plazo}"),
+            ('Combustible y aparcamiento en Madrid', 'S04', meses_furgo,
+             f"Combustible (unos 1.200 km al mes por furgoneta, una sola obra fija) y aparcamiento regulado (SER), {meses_furgo:.1f} meses-furgoneta. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid."),
             ('Portes de material desde distribuidor a obra', 'S05', portes,
              f"{portes} portes de material (envíos de distribuidor a obra y recogidas) a lo largo de la obra.")]:
         m = material(clave)

@@ -126,7 +126,7 @@
    "desc": "Bandeja de rejilla Rejiband 100x100",
    "cant": 82,
    "mo": 6.38,
-   "mat": 16.94,
+   "mat": 15.04,
    "mat_lineal": 13.22,
    "descompuesto": [
     {
@@ -148,10 +148,10 @@
     {
      "tipo": "mat",
      "codigo": "E09B",
-     "desc": "Varilla roscada M10 de 1 m",
+     "desc": "Varilla roscada M10 de 1 m de acero cincado",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 3.72
+     "precio": 1.0
     },
     {
      "tipo": "mat",
@@ -198,7 +198,7 @@
    "desc": "Bandeja de rejilla Rejiband 200x100",
    "cant": 125,
    "mo": 7.85,
-   "mat": 20.66,
+   "mat": 18.76,
    "mat_lineal": 16.94,
    "descompuesto": [
     {
@@ -220,10 +220,10 @@
     {
      "tipo": "mat",
      "codigo": "E09B",
-     "desc": "Varilla roscada M10 de 1 m",
+     "desc": "Varilla roscada M10 de 1 m de acero cincado",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 3.72
+     "precio": 1.0
     },
     {
      "tipo": "mat",
@@ -270,7 +270,7 @@
    "desc": "Bandeja de rejilla Rejiband 300x100",
    "cant": 206,
    "mo": 9.81,
-   "mat": 28.67,
+   "mat": 26.76,
    "mat_lineal": 21.94,
    "descompuesto": [
     {
@@ -292,10 +292,10 @@
     {
      "tipo": "mat",
      "codigo": "E09B",
-     "desc": "Varilla roscada M10 de 1 m",
+     "desc": "Varilla roscada M10 de 1 m de acero cincado",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 3.72
+     "precio": 1.0
     },
     {
      "tipo": "mat",
@@ -447,7 +447,7 @@
    "titulo": "Cable de fibra OM4 8 fibras de interior",
    "desc": "Cable de fibra OM4 8 fibras de interior",
    "cant": 34,
-   "mo": 2.94,
+   "mo": 2.21,
    "mat": 4.27,
    "mat_lineal": 4.22,
    "descompuesto": [
@@ -472,7 +472,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.06,
+     "rend": 0.045,
      "precio": 25.52
     },
     {
@@ -480,7 +480,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.06,
+     "rend": 0.045,
      "precio": 23.54
     }
    ],
@@ -495,7 +495,7 @@
    "titulo": "Cable Cat.6A U/UTP LSZH 4 pares",
    "desc": "Cable Cat.6A U/UTP LSZH 4 pares",
    "cant": 9802.4,
-   "mo": 0.74,
+   "mo": 0.59,
    "mat": 0.8,
    "mat_lineal": 0.78,
    "descompuesto": [
@@ -520,7 +520,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.015,
+     "rend": 0.012,
      "precio": 25.52
     },
     {
@@ -528,7 +528,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.015,
+     "rend": 0.012,
      "precio": 23.54
     }
    ],
@@ -867,7 +867,7 @@
    "ud": "ud",
    "titulo": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
    "desc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
-   "cant": 294,
+   "cant": 48,
    "mo": 0.71,
    "mat": 2.52,
    "mat_lineal": 0.0,
@@ -890,7 +890,7 @@
     }
    ],
    "longDesc": "Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)",
-   "motivo": "X5 mide un latiguillo de parcheo de 1 m por toma; en L5 se olvidaron (0 ud). Hace falta uno por toma para conectarla a la electrónica, con el mismo criterio que X5: 294. Las cámaras van directas al switch PoE, como en la medición.",
+   "motivo": "L5 no mide latiguillos de parcheo y sin ellos las tomas no se conectan al switch. Se ponen los que se pueden usar: 48, uno por puerto del único switch de datos ofertado. Los de las demás tomas van con los switches adicionales (partida opcional). Las cámaras van directas al switch PoE, como en la medición.",
    "nueva": true
   },
   {
@@ -1005,8 +1005,8 @@
    "titulo": "OPCIONAL — Switches de acceso adicionales Cisco C1300-48MGP-4X",
    "desc": "OPCIONAL — Switches de acceso adicionales Cisco C1300-48MGP-4X",
    "cant": 6,
-   "mo": 76.56,
-   "mat": 2226.39,
+   "mo": 105.51,
+   "mat": 2329.71,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1032,6 +1032,22 @@
      "ud": "h",
      "rend": 3,
      "precio": 25.52
+    },
+    {
+     "tipo": "mat",
+     "codigo": "B10",
+     "desc": "Latiguillo Cat.6A U/UTP LSZH 1 m Openetics 67201 (parcheo en rack)",
+     "ud": "ud",
+     "rend": 41,
+     "precio": 2.52
+    },
+    {
+     "tipo": "mo",
+     "codigo": "MO02",
+     "desc": "Auxiliar de instalaciones de telecomunicaciones",
+     "ud": "h",
+     "rend": 1.23,
+     "precio": 23.54
     }
    ],
    "longDesc": "Switches de acceso adicionales para dar servicio al resto de tomas RJ45 del edificio. Partida a confirmar con la constructora.",
@@ -1394,16 +1410,16 @@
    "desc": "Armario rack de suelo 19\" 42U 2000x800x800",
    "cant": 2,
    "mo": 122.65,
-   "mat": 1235.25,
+   "mat": 765.0,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B20",
-     "desc": "Armario rack de suelo 19\" 42U 800x800 Openetics 4288VDC",
+     "desc": "Armario rack de suelo 19\" 42U 800x800 Aiten Data AI8842 (montado, cristal delante, trasera perforada, ventiladores, 2 bandejas y regleta)",
      "ud": "ud",
      "rend": 1,
-     "precio": 1230.25
+     "precio": 760.0
     },
     {
      "tipo": "mat",
@@ -1430,7 +1446,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Armario rack de suelo de 19\" y 42U, 2000x800x800 mm, Openetics, para paneles de parcheo y electrónica; completamente instalado y comprobado.",
+   "longDesc": "Armario rack de suelo de 19\" y 42U, 2000x800x800 mm, Aiten Data AI8842 (equivalente al Openetics de la medición, a aprobar por la DF), con puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta, para paneles de parcheo y electrónica; completamente instalado y comprobado.",
    "old_id": "2.3.4.17 · 3d3tt16.04.17",
    "cant_original": 2,
    "motivo": "Se describe como «rack mural» (es de suelo), con la unidad en blanco y con la misma referencia 4281DPDP que el de fondo 1000 mm. Se corrige la referencia al modelo de 800 mm de fondo.",
@@ -1444,7 +1460,7 @@
    "titulo": "Panel de parcheo 19\" 1U 24 puertos Cat.6A",
    "desc": "Panel de parcheo 19\" 1U 24 puertos Cat.6A",
    "cant": 19,
-   "mo": 12.76,
+   "mo": 8.93,
    "mat": 21.73,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -1469,7 +1485,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.5,
+     "rend": 0.35,
      "precio": 25.52
     }
    ],
@@ -1618,7 +1634,7 @@
    "titulo": "Conexión de fibra OM4 en panel (empalme por fusión)",
    "desc": "Conexión de fibra OM4 en panel (empalme por fusión)",
    "cant": 32,
-   "mo": 3.83,
+   "mo": 3.06,
    "mat": 0.33,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -1635,7 +1651,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.15,
+     "rend": 0.12,
      "precio": 25.52
     }
    ],
@@ -1651,7 +1667,7 @@
    "titulo": "Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)",
    "desc": "Conexión de fibra monomodo OS2 en panel LC (empalme por fusión)",
    "cant": 48,
-   "mo": 3.83,
+   "mo": 3.06,
    "mat": 0.33,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -1668,7 +1684,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.15,
+     "rend": 0.12,
      "precio": 25.52
     }
    ],
@@ -1873,7 +1889,7 @@
    "longDesc": "Bandeja fija 1U con 4 soportes para rack de 800 mm",
    "old_id": "2.3.4.13 · 3d3tt16.04.13",
    "cant_original": 4,
-   "nota_cliente": "Los armarios Smart Rack Plus de Openetics ya traen una bandeja fija de 1U de serie: estas son adicionales. Si basta con la de serie, se puede quitar."
+   "nota_cliente": "El armario Aiten trae 2 bandejas fijas de serie, pero su ficha no dice si son de 4 soportes como pide la medición: estas se mantienen. Si la DF acepta las de serie, se pueden quitar."
   },
   {
    "id": "04.016",
@@ -2293,7 +2309,7 @@
    "titulo": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP",
    "desc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2 4 MP",
    "cant": 45,
-   "mo": 32.19,
+   "mo": 27.28,
    "mat": 182.09,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -2326,7 +2342,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.8,
+     "rend": 0.7,
      "precio": 25.52
     },
     {
@@ -2334,7 +2350,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.5,
+     "rend": 0.4,
      "precio": 23.54
     }
    ],
@@ -2349,7 +2365,7 @@
    "titulo": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind",
    "cant": 4,
-   "mo": 37.29,
+   "mo": 32.38,
    "mat": 271.8,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -2382,7 +2398,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 1.0,
+     "rend": 0.9,
      "precio": 25.52
     },
     {
@@ -2390,7 +2406,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 0.5,
+     "rend": 0.4,
      "precio": 23.54
     }
    ],
@@ -2570,7 +2586,7 @@
    "titulo": "Licencia DSS Pro V8 de 1 canal de vídeo",
    "desc": "Licencia DSS Pro V8 de 1 canal de vídeo",
    "cant": 37,
-   "mo": 2.04,
+   "mo": 1.28,
    "mat": 23.46,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -2587,7 +2603,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.08,
+     "rend": 0.05,
      "precio": 25.52
     }
    ],
@@ -2670,16 +2686,24 @@
    "desc": "Servidor rack de 12 núcleos para DSS Pro",
    "cant": 1,
    "mo": 153.12,
-   "mat": 6782.58,
+   "mat": 5137.26,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "C19",
-     "desc": "Servidor rack HPE ProLiant DL360 Gen11, Xeon Silver 4510 (12 núcleos), 64 GB",
+     "desc": "Servidor HPE ProLiant ML110 Gen11, Xeon Silver 4510 (12 núcleos), 32 GB, 8 TB, fuente redundante, montable en rack",
      "ud": "ud",
      "rend": 1,
-     "precio": 6080.11
+     "precio": 4134.79
+    },
+    {
+     "tipo": "mat",
+     "codigo": "C19C",
+     "desc": "Kit de raíles HPE para montar el ML110 Gen11 en el rack",
+     "ud": "ud",
+     "rend": 1,
+     "precio": 300.0
     },
     {
      "tipo": "mat",
@@ -2698,10 +2722,10 @@
      "precio": 25.52
     }
    ],
-   "longDesc": "Servidor para montaje en rack HPE ProLiant DL360 Gen11 (Xeon Silver 4510, 12 núcleos, 64 GB) con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.",
+   "longDesc": "Servidor HPE ProLiant ML110 Gen11 (Xeon Silver 4510, 12 núcleos, 32 GB, 8 TB, fuente redundante), montado en rack con kit de raíles, con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.",
    "old_id": "2.9.1.17 · 3d3tt22.01.16",
    "cant_original": 1,
-   "motivo": "El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor rack actual de 12 núcleos (HPE DL360 Gen11) con su licencia de Windows Server, que el modelo original traía y el nuevo no.",
+   "motivo": "El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y su licencia de Windows Server, que el modelo original traía y el nuevo no. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.",
    "cambio_modelo": true,
    "titulo_original": "Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3"
   },
@@ -2713,7 +2737,7 @@
    "desc": "Estación cliente Windows 11 Pro para videovigilancia",
    "cant": 1,
    "mo": 76.56,
-   "mat": 1152.42,
+   "mat": 908.87,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2722,7 +2746,7 @@
      "desc": "Estación cliente PC Windows 11 Pro con gráfica de 4 salidas",
      "ud": "ud",
      "rend": 1,
-     "precio": 1152.42
+     "precio": 908.87
     },
     {
      "tipo": "mo",
@@ -3443,7 +3467,7 @@
    "titulo": "Red de distribución vertical de TV (todo el edificio)",
    "desc": "Red de distribución vertical de TV (todo el edificio)",
    "cant": 1,
-   "mo": 294.36,
+   "mo": 221.76,
    "mat": 123.66,
    "mat_lineal": 53.4,
    "descompuesto": [
@@ -3492,7 +3516,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 6,
+     "rend": 5,
      "precio": 25.52
     },
     {
@@ -3500,7 +3524,7 @@
      "codigo": "MO02",
      "desc": "Auxiliar de instalaciones de telecomunicaciones",
      "ud": "h",
-     "rend": 6,
+     "rend": 4,
      "precio": 23.54
     }
    ],
@@ -3771,7 +3795,7 @@
    "titulo": "OPCIONAL — Configuración de Smart TV de habitación",
    "desc": "OPCIONAL — Configuración de Smart TV de habitación",
    "cant": 73,
-   "mo": 3.83,
+   "mo": 2.55,
    "mat": 0.0,
    "mat_lineal": 0.0,
    "descompuesto": [
@@ -3780,7 +3804,7 @@
      "codigo": "MO01",
      "desc": "Técnico instalador de telecomunicaciones (oficial 1ª)",
      "ud": "h",
-     "rend": 0.15,
+     "rend": 0.1,
      "precio": 25.52
     }
    ],
@@ -4225,7 +4249,7 @@
    "ud": "mes",
    "titulo": "Alquiler de furgonetas de obra",
    "desc": "Alquiler de furgonetas de obra",
-   "cant": 4.0,
+   "cant": 3.5,
    "mo": 857.63,
    "mat": 0,
    "descompuesto": [
@@ -4238,7 +4262,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "2 furgonetas de carga mediana en alquiler de larga duración durante 2.0 meses (4.0 meses-furgoneta). Mano de obra del presupuesto: 624 h de técnico y 468 h de auxiliar. Con un equipo de 3 técnicos y 2 auxiliares (8 h/día, 21 días/mes) son 1.4 meses de trabajo; se cuentan 2.0 meses con la puesta en marcha y los remates.",
+   "longDesc": "2 furgonetas de carga mediana en alquiler de larga duración durante 1.5 meses y una sola en el medio mes de remates (3.5 meses-furgoneta). Mano de obra del presupuesto: 582 h de técnico y 424 h de auxiliar. Con un equipo de 3 técnicos y 2 auxiliares (8 h/día, 21 días/mes) son 1.3 meses de trabajo; se cuentan 2.0 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4246,22 +4270,22 @@
    "id": "10.002",
    "cap": "10",
    "ud": "mes",
-   "titulo": "Combustible, aparcamiento y peajes en Madrid",
-   "desc": "Combustible, aparcamiento y peajes en Madrid",
-   "cant": 4.0,
-   "mo": 361.0,
+   "titulo": "Combustible y aparcamiento en Madrid",
+   "desc": "Combustible y aparcamiento en Madrid",
+   "cant": 3.5,
+   "mo": 205.0,
    "mat": 0,
    "descompuesto": [
     {
      "tipo": "maq",
      "codigo": "S04",
-     "desc": "Combustible, aparcamiento y peajes de furgoneta en Madrid",
+     "desc": "Combustible y aparcamiento de furgoneta en Madrid",
      "ud": "mes",
      "rend": 1,
-     "precio": 361.0
+     "precio": 205.0
     }
    ],
-   "longDesc": "Combustible, aparcamiento regulado (SER) y peajes de 2 furgonetas durante 2.0 meses. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid.",
+   "longDesc": "Combustible (unos 1.200 km al mes por furgoneta, una sola obra fija) y aparcamiento regulado (SER), 3.5 meses-furgoneta. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4271,7 +4295,7 @@
    "ud": "ud",
    "titulo": "Portes de material desde distribuidor a obra",
    "desc": "Portes de material desde distribuidor a obra",
-   "cant": 10,
+   "cant": 5,
    "mo": 60.0,
    "mat": 0,
    "descompuesto": [
@@ -4284,7 +4308,7 @@
      "precio": 60.0
     }
    ],
-   "longDesc": "10 portes de material (envíos de distribuidor a obra y recogidas) a lo largo de la obra.",
+   "longDesc": "5 portes de material (envíos de distribuidor a obra y recogidas) a lo largo de la obra.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   }
@@ -4448,15 +4472,16 @@
   },
   {
    "id": "E09B",
-   "desc": "Varilla roscada M10 de 1 m",
+   "desc": "Varilla roscada M10 de 1 m de acero cincado",
    "ud": "ud",
    "cant": 289.1,
-   "precio": 3.72,
-   "pvp": 6.2,
+   "precio": 1.0,
+   "pvp": 1.0,
    "tipo": "mat",
-   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/107921/1",
-   "proveedor": "Grupo Elektra",
-   "ref_proveedor": "CELO 10975 (Cód. Elektra 0107921)"
+   "url": "https://www.obramat.es/productos/varilla-roscada-acero-cincado-diametro-10mm-largo-1m-10982216.html",
+   "proveedor": "Obramat",
+   "ref_proveedor": "Obramat 10982216",
+   "estimado": true
   },
   {
    "id": "E09C",
@@ -4844,7 +4869,7 @@
    "id": "B10",
    "desc": "Latiguillo Cat.6A U/UTP LSZH 1 m Openetics 67201 (parcheo en rack)",
    "ud": "ud",
-   "cant": 294,
+   "cant": 48,
    "precio": 2.52,
    "pvp": 2.52,
    "tipo": "mat",
@@ -4980,18 +5005,18 @@
   },
   {
    "id": "B20",
-   "desc": "Armario rack de suelo 19\" 42U 800x800 Openetics 4288VDC",
+   "desc": "Armario rack de suelo 19\" 42U 800x800 Aiten Data AI8842 (montado, cristal delante, trasera perforada, ventiladores, 2 bandejas y regleta)",
    "ud": "ud",
    "cant": 2,
-   "precio": 1230.25,
-   "pvp": 1230.25,
+   "precio": 760.0,
+   "pvp": 760.0,
    "tipo": "mat",
-   "url": "https://www.tdtprofesional.com/es/armario-rack-de-suelo-19-42u-2000x800x800-puerta-vidrio-metalica-ciega-smart-rack-plus-de-openetics-ope4288vdc.html",
-   "proveedor": "TDT Profesional",
-   "ref_proveedor": "OPE4288VDC (Openetics 4288VDC, EAN 8436597790925)",
+   "url": "https://www.pccomponentes.com/aiten-data-armario-rack-suelo-19-42u-800-x-800-x-2060-mm-montado-con-accesorios",
+   "proveedor": "PcComponentes",
+   "ref_proveedor": "Aiten Data AI8842 (vendedor COLORS IT en PcComponentes)",
    "cambio": true,
-   "nombre_original": "Rack 19\" 42U 2000x800x800 (medición: ref. 4281DPDP)",
-   "motivo_cambio": "La referencia de la medición es la de 1000 mm de fondo; la de 800 mm con precio público es la 4288VDC (puerta delantera de vidrio)."
+   "nombre_original": "Rack 19\" 42U 2000x800x800 Openetics (medición: ref. 4281DPDP)",
+   "motivo_cambio": "El Openetics de 800x800 cuesta 1.230 € sin descuento. El Aiten AI8842 tiene las mismas prestaciones o más (puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta). La línea nombra Openetics sin «o equivalente»: la DF tiene que aprobar el cambio."
   },
   {
    "id": "B21",
@@ -5520,18 +5545,31 @@
   },
   {
    "id": "C19",
-   "desc": "Servidor rack HPE ProLiant DL360 Gen11, Xeon Silver 4510 (12 núcleos), 64 GB",
+   "desc": "Servidor HPE ProLiant ML110 Gen11, Xeon Silver 4510 (12 núcleos), 32 GB, 8 TB, fuente redundante, montable en rack",
    "ud": "ud",
    "cant": 1,
-   "precio": 6080.11,
-   "pvp": 6755.68,
+   "precio": 4134.79,
+   "pvp": 4594.21,
    "tipo": "mat",
-   "url": "https://www.pccomponentes.com/servidor-hpe-proliant-dl360-gen11-intel-xeon-silver-4510-64gb-192tb-ssd-2x1000w-no-os",
+   "url": "https://www.pccomponentes.com/servidor-hpe-proliant-ml110-gen11-intel-xeon-silver-4510-32gb-8tb-2x1000w-rackable",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "HPE ProLiant DL360 Gen11 Xeon Silver 4510 64GB 1,92TB SSD 2x1000W (equivalente a 'ADVANCE-SERVER-R3, 4U 12 cores')",
+   "ref_proveedor": "HPE ProLiant ML110 Gen11 Xeon Silver 4510 32GB 8TB 2x1000W Rackable",
    "cambio": true,
    "nombre_original": "Servidor 4U 12 cores marca DAHUA modelo ADVANCE-SERVER-R3",
-   "motivo_cambio": "El ADVANCE-SERVER-R3 ya no se fabrica (plataforma i7 de 6.ª generación con Windows 10). Se cambia por un servidor rack actual de 12 núcleos."
+   "motivo_cambio": "El ADVANCE-SERVER-R3 ya no se fabrica (plataforma i7 de 6.ª generación con Windows 10). Se cambia por un servidor actual de 12 núcleos montado en rack."
+  },
+  {
+   "id": "C19C",
+   "desc": "Kit de raíles HPE para montar el ML110 Gen11 en el rack",
+   "ud": "ud",
+   "cant": 1,
+   "precio": 300.0,
+   "pvp": 300.0,
+   "tipo": "mat",
+   "url": "",
+   "proveedor": "HPE (distribuidor)",
+   "estimado": true,
+   "sin_ficha": "Precio estimado del kit de conversión a rack de HPE; confirmar la referencia con el distribuidor."
   },
   {
    "id": "C19B",
@@ -5550,12 +5588,12 @@
    "desc": "Estación cliente PC Windows 11 Pro con gráfica de 4 salidas",
    "ud": "ud",
    "cant": 1,
-   "precio": 1152.42,
-   "pvp": 1213.07,
+   "precio": 908.87,
+   "pvp": 956.71,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/pccom-work-intel-core-i7-12700-32gb-1tb-ssd-v2-windows-11-pro",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + HP NVIDIA T1000 4MDP (P/N 5Z7D8AA)",
+   "ref_proveedor": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + PNY NVIDIA RTX A400 4 GB con 4 mini DisplayPort y adaptadores a HDMI",
    "cambio": true,
    "nombre_original": "Estación cliente Windows 10 PRO con 4 monitores",
    "motivo_cambio": "Windows 10 está fuera de soporte desde octubre de 2025."
@@ -6012,7 +6050,7 @@
    "id": "S03",
    "desc": "Alquiler de furgoneta de carga mediana (larga duración)",
    "ud": "mes",
-   "cant": 4.0,
+   "cant": 3.5,
    "precio": 857.63,
    "pvp": 857.63,
    "tipo": "maq",
@@ -6022,11 +6060,11 @@
   },
   {
    "id": "S04",
-   "desc": "Combustible, aparcamiento y peajes de furgoneta en Madrid",
+   "desc": "Combustible y aparcamiento de furgoneta en Madrid",
    "ud": "mes",
-   "cant": 4.0,
-   "precio": 361.0,
-   "pvp": 361.0,
+   "cant": 3.5,
+   "precio": 205.0,
+   "pvp": 205.0,
    "tipo": "maq",
    "url": "",
    "proveedor": "",
@@ -6037,7 +6075,7 @@
    "id": "S05",
    "desc": "Portes de material desde distribuidor a obra",
    "ud": "ud",
-   "cant": 10,
+   "cant": 5,
    "precio": 60.0,
    "pvp": 60.0,
    "tipo": "maq",

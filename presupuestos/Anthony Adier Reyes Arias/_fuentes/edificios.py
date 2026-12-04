@@ -73,12 +73,12 @@ L5 = dict(
         P('02', '2.3.2.1', '3d3tt16.02.01', 'm', 'Cable de fibra OS2 24 fibras monomodo armado', 20,
           [('B01', 1), ('E22', 0.05), ('E21', 0.05), ('MO01', 0.08), ('MO02', 0.08)], long_desc=FIBRA_OS2_DESC),
         P('02', '2.3.2.2', '3d3tt16.02.02', 'm', 'Cable de fibra OM4 8 fibras de interior', 34,
-          [('B03', 1), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
+          [('B03', 1), ('E21', 0.05), ('MO01', 0.045), ('MO02', 0.045)], long_desc=FIBRA_OM4_DESC),
     ],
     cat6a=9802.4, toma_meca=16, toma_ind=109, toma_ip66=23, toma_hab=146, tomas_total=L5_TOMAS,
     lat1=P('02', None, None, 'ud', 'Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)', None, [('B10', 1), ('MO02', 0.03)],
-           cant=L5_TOMAS, nueva=True,
-           motivo=f"X5 mide un latiguillo de parcheo de 1 m por toma; en L5 se olvidaron (0 ud). Hace falta uno por toma para conectarla a la electrónica, con el mismo criterio que X5: {L5_TOMAS}. Las cámaras van directas al switch PoE, como en la medición."),
+           cant=48, nueva=True,
+           motivo="L5 no mide latiguillos de parcheo y sin ellos las tomas no se conectan al switch. Se ponen los que se pueden usar: 48, uno por puerto del único switch de datos ofertado. Los de las demás tomas van con los switches adicionales (partida opcional). Las cámaras van directas al switch PoE, como en la medición."),
     pigtails=[
         P('02', '2.3.2.9', '3d3tt16.02.10', 'ud', 'Pigtail OS2 9/125 LC 1 m', 16, [('B11', 1), ('MO01', 0.02)], cant=48,
           motivo='El cable OS2 de 24 fibras, terminado en sus dos extremos, lleva 48 pigtails, no 16.'),
@@ -87,7 +87,7 @@ L5 = dict(
     ],
     sw_extra=math.ceil(L5_TOMAS / 48) - 1,
     sfp_mk=P('03', '2.3.3.5', '3d3tt16.03.06', 'ud', 'Módulo MikroTik S+85DLC03D (10G SR)', 2, [('D06', 1), ('MO01', 0.1)]),
-    sai3=2, snmp_orig=2, snmp=2,
+    sai3=2, snmp_orig=2, snmp=2, lat_por_switch=41,   # 246 latiguillos para las 246 tomas restantes, repartidos en 6 switches
     motivo_snmp='Se presupuesta la medición: 2 tarjetas para 3 SAI (2 de 3 kVA y 1 de 10 kVA). Propuesta de mejora: una tercera tarjeta para supervisar por red el tercer SAI.',
     rck=2, rack1000=2, rack800=2, panel24=19, pasahilos=11,
     panel_lc_orig=2, panel_lc=3,
@@ -108,7 +108,7 @@ L5 = dict(
     aseos=3,
     zettler=dict(fuentes=3, propuesta=1, m_4x2=120, m_2x2=60, m_tubo=150, cajas=10, h_tec=8, h_aux=12),
     equipo=dict(tecnicos=3, auxiliares=2, furgonetas=2),   # 04/12/2026: con el reparto revisado, 3+2 equilibra las horas (antes 2+2)
-    portes=10,
+    portes=5,
 )
 L5['cctv'] = cctv(L5, 4, 45, 4, nvr=1, hdd_orig=4, hdd=4, agr_orig=3, agr=3, poe_orig=3, poe=3, sfp_orig=8, sfp=8,
                   lic_extra=lic_video(L5_CAMS), vdp=VDP, soporte=4, soporte_orig=4,
@@ -142,7 +142,7 @@ X5 = dict(
         P('02', '2.3.2.1', '3d3tt16.02.01', 'm', 'Cable de fibra OS2 8 fibras monomodo armado', 27,
           [('B02', 1), ('E22', 0.05), ('E21', 0.05), ('MO01', 0.08), ('MO02', 0.08)], long_desc=FIBRA_OS2_DESC),
         P('02', '2.3.2.2', '3d3tt16.02.02', 'm', 'Cable de fibra OM4 8 fibras de interior', 332,
-          [('B03', 1), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
+          [('B03', 1), ('E21', 0.05), ('MO01', 0.045), ('MO02', 0.045)], long_desc=FIBRA_OM4_DESC),
     ],
     cat6a=32453.2, toma_meca=23, toma_ind=396, toma_ip66=113, toma_hab=312, tomas_total=X5_TOMAS,
     motivo_ip66_extra=' Además, la propia descripción de X5 se contradice: pide base FTP y al final incluye un conector «Cat. 6A UTP ref. 5854».',
@@ -183,7 +183,7 @@ X5 = dict(
                  motivo='Unidad en blanco en el original: se fija en «ud». La partida no incluye el tubo (se da por existente): si no lo hay, es un coste aparte. La medición pide el cuadro de maniobra en armario estanco y la placa de control Aprimatic se vende sin caja: se añade una caja estanca IP66 por placa. A confirmar con el distribuidor antes del pedido: grado IP65 de los semáforos, lógica de paso alternativo y entradas de detector de la placa, y existencias (figuraban agotados el 04/12/2026).',
                  long_desc='4 semáforos LED rojo/verde de 230 V con soportes, 2 cuadros de control (cada uno gobierna 2 semáforos) en caja estanca IP66, 2 detectores de lazo magnético con su espira, corte de pavimento y sellado, y 120 m de manguera RZ1-K 0,6/1 kV bajo tubo existente; programación, pruebas y limpieza.')],
     equipo=dict(tecnicos=4, auxiliares=3, furgonetas=3),
-    portes=20,
+    portes=10,
 )
 X5['cctv'] = cctv(X5, 58, 118, 20, nvr=4, hdd_orig=4, hdd=4, agr_orig=7, agr=7, poe_orig=7, poe=9, sfp_orig=12, sfp=12,
                   lic_extra=lic_video(X5_CAMS), vdp=VDP, soporte=2, soporte_orig=2,

@@ -289,18 +289,16 @@
   "desc": "Protector de empalme por fusión 43 mm (Televés 232701)"
  },
  "B20": {
-  "pvp": 1230.25,
+  "pvp": 760.0,
   "descuento": 0.0,
-  "url": "https://www.tdtprofesional.com/es/armario-rack-de-suelo-19-42u-2000x800x800-puerta-vidrio-metalica-ciega-smart-rack-plus-de-openetics-ope4288vdc.html",
-  "proveedor": "tdtprofesional.com",
-  "ref": "OPE4288VDC (Openetics 4288VDC, EAN 8436597790925)",
-  "unidad_precio": "ud",
-  "fuente": "Ficha comprobada el 03/12/2026: tdtprofesional.com, 1488.6 con IVA (ud)",
-  "producto": "Armario rack de suelo 19\" 42U 2000x800x800, puerta de vidrio / trasera metálica ciega doble, Smart Rack Plus",
-  "desc": "Armario rack de suelo 19\" 42U 800x800 Openetics 4288VDC",
+  "url": "https://www.pccomponentes.com/aiten-data-armario-rack-suelo-19-42u-800-x-800-x-2060-mm-montado-con-accesorios",
+  "proveedor": "PcComponentes",
+  "ref": "Aiten Data AI8842 (vendedor COLORS IT en PcComponentes)",
+  "desc": "Armario rack de suelo 19\" 42U 800x800 Aiten Data AI8842 (montado, cristal delante, trasera perforada, ventiladores, 2 bandejas y regleta)",
   "estimado": false,
-  "nombre_original": "Rack 19\" 42U 2000x800x800 (medición: ref. 4281DPDP)",
-  "motivo_cambio": "La referencia de la medición es la de 1000 mm de fondo; la de 800 mm con precio público es la 4288VDC (puerta delantera de vidrio)."
+  "fuente": "Ficha comprobada el 04/12/2026: 848,95 € IVA incl. (701,61 € sin IVA). Se presupuestan 760 €: margen para otra marca si la DF no lo aprueba o no hay existencias para todas las unidades",
+  "nombre_original": "Rack 19\" 42U 2000x800x800 Openetics (medición: ref. 4281DPDP)",
+  "motivo_cambio": "El Openetics de 800x800 cuesta 1.230 € sin descuento. El Aiten AI8842 tiene las mismas prestaciones o más (puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta). La línea nombra Openetics sin «o equivalente»: la DF tiene que aprobar el cambio."
  },
  "B21": {
   "pvp": 15.91,
@@ -488,23 +486,24 @@
   "producto": "Licencia DSS Professional V8 para 1 dispositivo de videoportero (VTO o VTH)"
  },
  "C19": {
-  "pvp": 6755.68,
+  "pvp": 4594.21,
   "descuento": 0.1,
-  "url": "https://www.pccomponentes.com/servidor-hpe-proliant-dl360-gen11-intel-xeon-silver-4510-64gb-192tb-ssd-2x1000w-no-os",
+  "url": "https://www.pccomponentes.com/servidor-hpe-proliant-ml110-gen11-intel-xeon-silver-4510-32gb-8tb-2x1000w-rackable",
   "proveedor": "PcComponentes",
-  "ref": "HPE ProLiant DL360 Gen11 Xeon Silver 4510 64GB 1,92TB SSD 2x1000W (equivalente a 'ADVANCE-SERVER-R3, 4U 12 cores')",
-  "unidad_precio": "ud",
-  "fuente": "8.174,37 € IVA incl. (antes 9.567,49 €), disponible, consultado 03/12/2026",
-  "producto": "Servidor rack 1U HPE ProLiant DL360 Gen11: Xeon Silver 4510 (12 núcleos, 2,4 GHz), 64 GB DDR5, 2x960 GB SSD, RAID MR408i-o, 2x1000 W redundantes, sin SO"
+  "ref": "HPE ProLiant ML110 Gen11 Xeon Silver 4510 32GB 8TB 2x1000W Rackable",
+  "desc": "Servidor HPE ProLiant ML110 Gen11, Xeon Silver 4510 (12 núcleos), 32 GB, 8 TB, fuente redundante, montable en rack",
+  "estimado": false,
+  "fuente": "PcComponentes, 5.558,99 € IVA incl., vendido por PcComponentes (04/12/2026); mismo 10 % de descuento que el servidor anterior",
+  "producto": "Servidor torre convertible a rack HPE ProLiant ML110 Gen11"
  },
  "C20": {
-  "pvp": 1213.07,
+  "pvp": 956.71,
   "descuento": 0.05,
   "url": "https://www.pccomponentes.com/pccom-work-intel-core-i7-12700-32gb-1tb-ssd-v2-windows-11-pro",
   "proveedor": "PcComponentes",
-  "ref": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + HP NVIDIA T1000 4MDP (P/N 5Z7D8AA)",
+  "ref": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + PNY NVIDIA RTX A400 4 GB con 4 mini DisplayPort y adaptadores a HDMI",
   "unidad_precio": "ud (conjunto PC + tarjeta gráfica)",
-  "fuente": "PC 889,00 € IVA incl. (vendido por PcComponentes) + tarjeta 578,81 € IVA incl. (vendida por Leasi-es en PcComponentes: https://www.pccomponentes.com/hp-nvidia-t1000-4mdp-4-gb-gddr6) = 1.467,81 € IVA incl.",
+  "fuente": "PC 889,00 € IVA incl. (734,71 € sin IVA, vendido por PcComponentes) + tarjeta PNY RTX A400 de 4 salidas y adaptadores, unos 222 € sin IVA (https://www.pccomponentes.com/tarjeta-grafica-pny-rtx-a400-4gb-gddr6-pci-express-x8-low-profile)",
   "producto": "Puesto cliente: PC PcCom Work (i7-12700, 32 GB, SSD de 1 TB, Windows 11 Pro) + tarjeta gráfica HP NVIDIA T1000 de 4 GB con 4 salidas Mini DisplayPort"
  },
  "C22": {
@@ -1238,13 +1237,13 @@
   "fuente": "Tarifa de renting flexible sin IVA (rango 814-974 €/mes)"
  },
  "S04": {
-  "pvp": 361.0,
+  "pvp": 205.0,
   "descuento": 0,
   "url": "",
   "proveedor": "",
   "ref": "",
   "estimado": true,
-  "fuente": "Gasóleo unos 241 €/mes para 2.000 km (precio medio MITECO) + 120 €/mes estimados de aparcamiento regulado y peajes"
+  "fuente": "Gasóleo para unos 1.200 km al mes (una obra fija en Madrid): 145 €; aparcamiento regulado: 60 € (sin peajes en un trayecto urbano)"
  },
  "MQ01": {
   "pvp": 92.11,
@@ -1351,14 +1350,14 @@
   "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 35.57 sin IVA (€/ud)"
  },
  "E09B": {
-  "pvp": 6.2,
-  "descuento": 0.4,
-  "url": "https://www.clientes.grupoelektra.es/catalogo/producto/107921/1",
-  "proveedor": "Grupo Elektra",
-  "ref": "CELO 10975 (Cód. Elektra 0107921)",
-  "desc": "Varilla roscada M10 de 1 m",
-  "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 6.2 sin IVA (ud (varilla de 1 m))"
+  "pvp": 1.0,
+  "descuento": 0.0,
+  "url": "https://www.obramat.es/productos/varilla-roscada-acero-cincado-diametro-10mm-largo-1m-10982216.html",
+  "proveedor": "Obramat",
+  "ref": "Obramat 10982216",
+  "desc": "Varilla roscada M10 de 1 m de acero cincado",
+  "estimado": true,
+  "fuente": "Obramat la vende a unos 0,71 € IVA incl. (0,59 € sin IVA) según su buscador (la ficha no se deja leer automáticamente). Se presupuesta 1,00 € para cubrir calidad DIN 975 y roturas. Confirmar al comprar."
  },
  "E13A": {
   "pvp": 11.38,
@@ -1590,5 +1589,16 @@
   "desc": "Caja estanca de ABS IP66 400x300x200 con placa base Bysecur AWB403020",
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Orbita Digital: 79,40 € con IVA (ud); «IP 66», placa de 235 x 335 mm"
+ },
+ "C19C": {
+  "pvp": 300.0,
+  "descuento": 0.0,
+  "url": "",
+  "proveedor": "HPE (distribuidor)",
+  "ref": "",
+  "desc": "Kit de raíles HPE para montar el ML110 Gen11 en el rack",
+  "estimado": true,
+  "sin_ficha": "Precio estimado del kit de conversión a rack de HPE; confirmar la referencia con el distribuidor.",
+  "fuente": "Estimación"
  }
 }
