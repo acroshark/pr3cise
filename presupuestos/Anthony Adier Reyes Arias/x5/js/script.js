@@ -368,10 +368,7 @@ function renderCliente() {
     for (const capId of sortedChapters) {
         const chapterName = capName(capId);
         const items = dataCoste.filter(item => item.cap === capId && item.tipo !== 'titulo' && !item.subtitulo && !item.eliminado && !item.oculto).map(item => {
-            const factorMermas = (item.ud !== 'ud') ? (1 + (mermasPercent / 100)) : 1;
-            const factorAjuste2023 = 1 + (ajusteMateriales2023Percent / 100);
-            const factorVolatilidad = 1 + (volatilidadPercent / 100);
-            const costeMaterial = (item.mat || 0) * factorMermas * factorVolatilidad * factorAjuste2023;
+            const costeMaterial = costeMaterialPartida(item);
             const pCoste = costeMaterial + (item.mo || 0);
             const itemBI = beneficioIndustrialPercent + (item.bi_modifier || 0);
             const pVenta = pCoste * (1 + GG + (itemBI / 100));
@@ -545,10 +542,7 @@ function renderCostes() {
         const capTotal = items.reduce((acc, curr) => {
             // Excluir títulos, subtítulos y ocultos del cálculo
             if (curr.tipo === 'titulo' || curr.subtitulo || curr.oculto) return acc;
-            const factorMermas = (curr.ud !== 'ud') ? (1 + (mermasPercent / 100)) : 1;
-            const factorAjuste2023 = 1 + (ajusteMateriales2023Percent / 100);
-            const factorVolatilidad = 1 + (volatilidadPercent / 100);
-            const costeMat = (curr.mat || 0) * factorMermas * factorVolatilidad * factorAjuste2023;
+            const costeMat = costeMaterialPartida(curr);
             const pCoste = costeMat + (curr.mo || 0);
             const itemBI = beneficioIndustrialPercent + (curr.bi_modifier || 0);
             capCEM += pCoste * (curr.cant || 0);
@@ -571,10 +565,7 @@ function renderCostes() {
                 return;
             }
 
-            const factorMermas = (item.ud !== 'ud') ? (1 + (mermasPercent / 100)) : 1;
-            const factorAjuste2023 = 1 + (ajusteMateriales2023Percent / 100);
-            const factorVolatilidad = 1 + (volatilidadPercent / 100);
-            const pCosteUnit = (item.mat * factorMermas * factorVolatilidad * factorAjuste2023) + item.mo;
+            const pCosteUnit = costeMaterialPartida(item) + item.mo;
             const itemBI = beneficioIndustrialPercent + (item.bi_modifier || 0);
             const unitPrice = pCosteUnit * (1 + GG + (itemBI / 100));
             const totalPrice = unitPrice * item.cant;
@@ -794,6 +785,19 @@ function renderCostes() {
 
 // Variables globales para ajustes
 let mermasPercent = 2;
+
+// Coste unitario de material de una partida: las mermas solo afectan a los materiales que se
+// venden por longitud (ud distinta de 'ud': cable, tubo, bandeja), igual que en la lista de
+// materiales; la volatilidad y el IPC, a todo el material. item.mat_lineal lo da el generador;
+// si falta (partida antigua o creada a mano), se aplica la regla anterior (según la ud de la partida).
+function costeMaterialPartida(item) {
+    const mat = item.mat || 0;
+    const lineal = (item.mat_lineal !== undefined) ? item.mat_lineal : ((item.ud !== 'ud') ? mat : 0);
+    const factorMermas = 1 + (mermasPercent / 100);
+    const factorVolatilidad = 1 + (volatilidadPercent / 100);
+    const factorAjuste2023 = 1 + (ajusteMateriales2023Percent / 100);
+    return (lineal * factorMermas + (mat - lineal)) * factorVolatilidad * factorAjuste2023;
+}
 let volatilidadPercent = 0;
 let beneficioIndustrialPercent = 7;
 let ggPercent = 12;
@@ -996,10 +1000,12 @@ function renderMateriales() {
         }
 
         const cantBase = item.cant || 0;
-        const factorMermas = (item.ud !== 'ud') ? (1 + (mermasPercent / 100)) : 1;
+        // Medios y servicios (maq: furgonetas, portes, legalización) no llevan mermas ni volatilidad, como en el desglose
+        const esMaterial = item.tipo !== 'maq';
+        const factorMermas = (esMaterial && item.ud !== 'ud') ? (1 + (mermasPercent / 100)) : 1;
         const cantConMermas = cantBase * factorMermas;
-        const factorVolatilidad = 1 + (volatilidadPercent / 100);
-        const factorAjuste2023 = 1 + (ajusteMateriales2023Percent / 100);
+        const factorVolatilidad = esMaterial ? 1 + (volatilidadPercent / 100) : 1;
+        const factorAjuste2023 = esMaterial ? 1 + (ajusteMateriales2023Percent / 100) : 1;
         const precioUnitarioAjustado = (item.precio || 0) * factorVolatilidad * factorAjuste2023;
         const precioBase = precioUnitarioAjustado * cantBase;
         const precioConMermas = precioUnitarioAjustado * cantConMermas;

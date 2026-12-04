@@ -57,10 +57,15 @@ def num(x):
 
 def rellenar(bid):
     d = json.load(open(os.path.join(CLIENTE, bid, 'partidas', bid + '.json'), encoding='utf-8'))
-    f = 1 + d['config']['GG'] + d['config']['BI']
+    cfg = d['config']
+    f = 1 + cfg['GG'] + cfg['BI']
+    fm = 1 + cfg.get('mermas', 0) / 100          # mermas: solo material que se vende por longitud
+    fv = (1 + cfg.get('volatilidad', 0) / 100) * (1 + cfg.get('ajuste2023', 0) / 100)
     partidas = d['dataCoste']
     for it in partidas:
-        it['_pv'] = round((it['mat'] + it['mo']) * f, 2)
+        lin = it.get('mat_lineal', 0)
+        coste = (lin * fm + (it['mat'] - lin)) * fv + it['mo']   # igual que la web (costeMaterialPartida)
+        it['_pv'] = round(coste * f, 2)
         it['_orden'] = it['old_id'].split(' · ')[0] if it.get('old_id') else None
 
     # Reparto del capítulo 10 (transporte, furgonetas y portes) en todas las partidas

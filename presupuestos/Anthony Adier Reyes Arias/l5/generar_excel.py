@@ -12,12 +12,12 @@ todo):
     El nombre enlaza con el proveedor; si el modelo se cambió respecto a la
     medición original lleva un asterisco y un comentario con el nombre antiguo.
   - Desglose Técnico: cada recurso toma su precio de la hoja Materiales.
-    Coste directo = materiales x (1 + mermas) x (1 + IPC) + mano de obra.
+    Coste directo = (material por metro x (1 + mermas) + resto de material) x (1 + volatilidad) + mano de obra.
   - Cliente: importes = coste directo x (1 + GG + BI), enlazados al Desglose.
   - Revisión de mediciones: medición original frente a la revisada y motivo.
 
 Replica los cálculos del presupuesto online (js/script.js):
-  coste unitario = mat x factorMermas x (1 + IPC) + mo   (factorMermas solo si ud != 'ud')
+  coste unitario = (mat_lineal x (1 + mermas) + resto) x (1 + volatilidad) x (1 + IPC) + mo
   venta          = coste x (1 + GG + BI)
 """
 import json
@@ -42,7 +42,7 @@ GG        = config.get('GG', 0.15)
 BI        = config.get('BI', 0.08)
 IVA       = config.get('IVA', 0.0)
 MERMA     = config.get('mermas', 0) / 100.0
-IPC       = config.get('ajuste2023', 0) / 100.0
+IPC       = (1 + config.get('volatilidad', 0) / 100.0) * (1 + config.get('ajuste2023', 0) / 100.0) - 1   # volatilidad e IPC, como la web
 info      = proyecto.get('info', {})
 capitulos = proyecto.get('capitulos', {})
 CAPS      = sorted(capitulos.keys())
@@ -191,7 +191,7 @@ def escribir_partida(item, sumar=True):
     row += 1
     ws_tec.write_row(row, 1, ['Tipo', 'Recurso / Concepto', 'Ud', 'Rendim.', 'Precio', 'Importe'], st_sub_hdr)
     row += 1
-    cel_mat, cel_mo = [], []
+    cel_mat, cel_mat_lin, cel_mo = [], [], []
     for sub in item.get('descompuesto', []):
         tipo = sub.get('tipo', 'mat')
         tag = {'mat': st_tag_mat, 'mo': st_tag_mo, 'maq': st_tag_maq}.get(tipo, st_tag_mat)
@@ -205,22 +205,27 @@ def escribir_partida(item, sumar=True):
         else:
             ws_tec.write_number(row, 5, sub.get('precio', 0), st_eur)
         ws_tec.write_formula(row, 6, f"=E{row + 1}*F{row + 1}", st_eur)
-        (cel_mat if tipo == 'mat' else cel_mo).append(f"G{row + 1}")
+        if tipo == 'mat':
+            (cel_mat_lin if (sub.get('ud') or 'ud') != 'ud' else cel_mat).append(f"G{row + 1}")
+        else:
+            cel_mo.append(f"G{row + 1}")
         if sumar and sub.get('codigo') in usos and tipo in ('mat', 'maq'):
             usos[sub['codigo']].append((f"{DT}!$E${row + 1}", f"{DT}!$E${main + 1}"))
         ws_tec.set_row(row, alto(sub.get('desc', ''), 60, 11, 15))
         row += 1
-    mat_sum = f"ROUND(SUM({','.join(cel_mat)}),2)" if cel_mat else "0"
+    # Mermas solo en los materiales que se venden por longitud (como la hoja Materiales y la web);
+    # volatilidad e IPC en todo el material.
+    lin_sum = f"ROUND(SUM({','.join(cel_mat_lin)}),2)" if cel_mat_lin else "0"
+    otr_sum = f"ROUND(SUM({','.join(cel_mat)}),2)" if cel_mat else "0"
     mo_sum = f"ROUND(SUM({','.join(cel_mo)}),2)" if cel_mo else "0"
-    aplica_merma = item.get('ud', '') != 'ud'
-    factor = f"(1+{MT}!$H${FILA_MERMA + 1})*(1+{MT}!$H${FILA_IPC + 1})" if aplica_merma else f"(1+{MT}!$H${FILA_IPC + 1})"
-    if cel_mat:
+    mat_ajustado = f"({lin_sum}*(1+{MT}!$H${FILA_MERMA + 1})+{otr_sum})*(1+{MT}!$H${FILA_IPC + 1})"
+    if cel_mat or cel_mat_lin:
         ws_tec.write(row, 1, '%', st_tag_pct)
-        ws_tec.write(row, 2, "Mermas e IPC de materiales (hoja Materiales, H3 y H4)", st_txt)
-        ws_tec.write_formula(row, 6, f"={mat_sum}*({factor}-1)", st_eur)
+        ws_tec.write(row, 2, "Mermas (material por metro) y volatilidad de materiales (hoja Materiales, H4 y H5)", st_txt)
+        ws_tec.write_formula(row, 6, f"={mat_ajustado}-({lin_sum}+{otr_sum})", st_eur)
         row += 1
     ws_tec.write(row, 5, "COSTE DIRECTO UNITARIO:", st_tot_lbl)
-    ws_tec.write_formula(row, 6, f"={mat_sum}*{factor}+{mo_sum}", st_eur)
+    ws_tec.write_formula(row, 6, f"={mat_ajustado}+{mo_sum}", st_eur)
     unit = f"G{row + 1}"
     ws_tec.write_formula(main, 5, f"={unit}", st_main_eur)
     ws_tec.write_formula(main, 6, f"=E{main + 1}*F{main + 1}", st_main_eur)
@@ -298,7 +303,7 @@ for col, w in zip('ABCDEFGHIJ', [2, 11, 58, 6, 11, 11, 12, 14, 11, 16]):
 ws_mat.merge_range('B2:J2', f"PREVISIÓN DE MATERIALES — {info.get('titulo', '').upper()}", st_h1)
 ws_mat.write('G4', "Mermas / desperdicio:", F(bold=True, color='#555', align='right', font_size=9))
 ws_mat.write_number(FILA_MERMA, 7, MERMA, st_m_pct_in)
-ws_mat.write('G5', "IPC / volatilidad materiales:", F(bold=True, color='#555', align='right', font_size=9))
+ws_mat.write('G5', "Volatilidad / IPC materiales:", F(bold=True, color='#555', align='right', font_size=9))
 ws_mat.write_number(FILA_IPC, 7, IPC, st_m_pct_in)
 ws_mat.write('B4', "Precio neto en amarillo: editable; todo el libro se recalcula.", F(font_size=8, italic=True, color='#7F8C8D'))
 ws_mat.write('B5', "* Modelo cambiado respecto a la medición original (ver comentario en el nombre).", F(font_size=8, italic=True, color='#9A7D0A'))
@@ -335,12 +340,13 @@ for m in materiales:
         ws_mat.write_formula(r, 4, "=" + "+".join(f"{a}*{b}" for a, b in refs), st_m_r, m.get('cant', 0))
     else:
         ws_mat.write_number(r, 4, 0, st_m_r)
-    if ud != 'ud':
+    es_material = m.get('tipo') != 'maq'   # medios y servicios: sin mermas ni volatilidad, como en el desglose
+    if ud != 'ud' and es_material:
         ws_mat.write_formula(r, 5, f"=E{r + 1}*(1+$H${FILA_MERMA + 1})", st_m_rb)
     else:
         ws_mat.write_formula(r, 5, f"=E{r + 1}", st_m_rb)
     ws_mat.write_number(r, 6, m.get('precio', 0), st_m_input)
-    ws_mat.write_formula(r, 7, f"=F{r + 1}*G{r + 1}*(1+$H${FILA_IPC + 1})", st_m_eur_b)
+    ws_mat.write_formula(r, 7, f"=F{r + 1}*G{r + 1}*(1+$H${FILA_IPC + 1})" if es_material else f"=F{r + 1}*G{r + 1}", st_m_eur_b)
     if m.get('pvp'):
         ws_mat.write_number(r, 8, m['pvp'], st_m_eur)
     ws_mat.write(r, 9, (m.get('proveedor') or '') + (' · precio estimado' if m.get('estimado') else '') + (f" · {m['sin_ficha']}" if m.get('sin_ficha') else ''), st_m_small)

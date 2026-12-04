@@ -17,9 +17,11 @@ Criterios:
     (old_id y cant_original). Si la medición está mal, la cantidad usada es
     la revisada (cant) y el motivo queda escrito (motivo).
   - El precio de cada partida sale de su descompuesto (materiales, mano de
-    obra y medios), con los rendimientos de este archivo. Las mermas van ya
-    dentro de los rendimientos (config.mermas = 0), así la hoja de
-    materiales y el desglose cuadran al céntimo.
+    obra y medios), con los rendimientos de este archivo, sin recortes: las
+    mermas (config.mermas, 3 %) se aplican aparte y solo al material que se
+    vende por longitud (mat_lineal), y la volatilidad (config.volatilidad,
+    5 %) a todo el material. La web, el Excel y las solicitudes aplican la
+    misma regla, así la hoja de materiales y el desglose cuadran al céntimo.
   - Partidas opcionales o suprimidas: oculto = True (se ven en el desglose,
     no suman).
 """
@@ -337,20 +339,20 @@ def partidas_comunes(E):
         sop, varillas = SOPORTE[ancho]
         tipo_sop = 'suspensión central con una varilla roscada M10' if sop == 'E09' else ('suspensión Omega S-PLUS con ' + ('una varilla roscada M10' if varillas == 1 else 'dos varillas roscadas M10'))
         a(P('01', orden, codigo, 'm', f'Bandeja de rejilla Rejiband {ancho}x100', E['bandeja_' + ancho],
-            [(clave, 1.03), (sop, 0.7), ('E09B', 0.7 * varillas), ('E10', 1.05), ('E21', 0.6 if varillas == 1 else 0.9), ('MO01', mo), ('MO02', mo)],
+            [(clave, 1), (sop, 0.7), ('E09B', 0.7 * varillas), ('E10', 1), ('E21', 0.6 if varillas == 1 else 0.9), ('MO01', mo), ('MO02', mo)],
             motivo=(None if sop == 'E09' else f'El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para {ancho} mm se pone la suspensión Omega S-PLUS de su ancho' + (', que se cuelga de dos varillas.' if varillas == 2 else ', con una varilla central.')),
-            long_desc=f'Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) {ancho}x100 con parte proporcional de accesorios y soportes cada 1,5 m ({tipo_sop}, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.'))
+            long_desc=f'Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) {ancho}x100 con parte proporcional de accesorios y soportes cada 1,5 m ({tipo_sop}, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada.'))
     a(P('01', E['punto_orden'], '3d3tt16.01.09', 'ud', 'Punto de canalización de comunicaciones', E['puntos'],
-        [('E11', 8.4), ('E21', 0.5), ('MO01', 0.1), ('MO02', 0.35)],
+        [('E11', 8), ('E21', 0.5), ('MO01', 0.1), ('MO02', 0.35)],
         motivo='La medición incluye aquí «cajas de empotrar», pero la caja de cada toma ya está en su propia partida: la toma de habitación (NEW UNICA) la incluye, la toma en caja de mecanismos usa la caja del capítulo de electricidad y las tomas de superficie y las estancas llevan su caja. Se quita de aquí para no pagarla dos veces.',
-        long_desc='Punto de canalización para una o dos tomas de voz y datos desde la bandeja de pasillo, en tubo flexible reforzado libre de halógenos (8 m de media más un 5 % de recortes), hasta la caja de la toma (la caja se mide con cada toma); instalado.'))
+        long_desc='Punto de canalización para una o dos tomas de voz y datos desde la bandeja de pasillo, en tubo flexible reforzado libre de halógenos (8 m de media), hasta la caja de la toma (la caja se mide con cada toma); instalado.'))
     # ---------------- 02 CABLEADO ESTRUCTURADO ----------------
     for f in E['fibras']:
         a(f)
     a(P('02', E['o']['cat6a'], '3d3tt16.02.03', 'm', 'Cable Cat.6A U/UTP LSZH 4 pares', E['cat6a'],
-        [('E20', 1.05), ('E21', 0.02), ('MO01', 0.015), ('MO02', 0.015)],
+        [('E20', 1), ('E21', 0.02), ('MO01', 0.015), ('MO02', 0.015)],
         motivo='Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma.',
-        long_desc='Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado. Incluye un 5 % de recortes.'))
+        long_desc='Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.'))
     a(P('02', E['o']['toma_meca'], '3d3tt16.02.04', 'ud', 'Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos', E['toma_meca'],
         [('B04', 1), ('B05A', 1), ('B05B', 1), ('E21', 0.2), ('MO01', 0.2)],
         long_desc='Toma PAR con 1 base RJ45 UTP Cat.6A 45x45 (keystone tool-less) y frontal 45x45 en la caja de mecanismos del capítulo de electricidad; instalada, conexionada, etiquetada, verificada y certificada.'))
@@ -730,20 +732,23 @@ def construir(EDIF):
         contador[p['cap']] = contador.get(p['cap'], 0) + 1
         pid = f"{p['cap']}.{contador[p['cap']]:03d}"
         desc_rec = []
-        mat_sum = 0.0
+        mat_sum = 0.0      # material que se vende por unidad
+        mat_lin = 0.0      # material que se vende por longitud (lleva mermas)
         mo_sum = 0.0
         for clave, rend in p['rec']:
             m = material(clave)
             tipo = 'mo' if clave.startswith('MO') else ('maq' if clave.startswith(('MQ', 'S0', 'LEG', 'SUB')) else 'mat')
             desc_rec.append({'tipo': tipo, 'codigo': clave, 'desc': m['desc'], 'ud': m['ud'],
                              'rend': round(rend, 4), 'precio': m['precio']})
-            if tipo == 'mat':
+            if tipo == 'mat' and m['ud'] != 'ud':
+                mat_lin += rend * m['precio']
+            elif tipo == 'mat':
                 mat_sum += rend * m['precio']
             else:
                 mo_sum += rend * m['precio']
         item = {
             'id': pid, 'cap': p['cap'], 'ud': p['ud'], 'titulo': p['titulo'], 'desc': p['titulo'],
-            'cant': p['cant'], 'mo': r2(mo_sum), 'mat': r2(mat_sum),
+            'cant': p['cant'], 'mo': r2(mo_sum), 'mat': round(r2(mat_lin) + r2(mat_sum), 2), 'mat_lineal': r2(mat_lin),
             'descompuesto': desc_rec,
             'longDesc': p['long_desc'] or p['titulo'],
         }
@@ -847,7 +852,8 @@ if __name__ == '__main__':
         dataCoste, dataMaterial, caps, plazo = construir(E)
         datos = {
             'info': E['info'],
-            'config': {'GG': 0.15, 'BI': 0.08, 'IVA': 0, 'iva_isp': 0.21, 'mermas': 0, 'volatilidad': 0, 'ajuste2023': 0},
+            'config': {'GG': 0.15, 'BI': 0.10, 'IVA': 0, 'iva_isp': 0.21, 'mermas': 3, 'volatilidad': 5, 'ajuste2023': 0},
+            # mermas y volatilidad en %, como los deslizadores de la web; GG y BI en tanto por uno.
             # IVA 0 en factura por inversión del sujeto pasivo (art. 84.Uno.2.º f LIVA); la constructora lo declara al 21 %:
             # el 10 % no se aplica a las subcontratas (AEAT) y un hotel no es vivienda.
             'capitulos': caps,

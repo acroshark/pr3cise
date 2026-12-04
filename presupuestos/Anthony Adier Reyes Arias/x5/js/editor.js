@@ -251,13 +251,19 @@ window.promptEditQuantity = async function(capId, itemId, e) {
 
 window._recalcItemCosts = function(item) {
     if (!item.descompuesto || item.descompuesto.length === 0) return;
-    let moTotal = 0, matTotal = 0;
+    // Igual que el generador: material aparte (separando el que se vende por longitud, al que
+    // se aplican las mermas) y mano de obra junto con medios y servicios (maq).
+    let moTotal = 0, matLineal = 0, matResto = 0;
     for (const d of item.descompuesto) {
-        if (d.tipo === 'mo')  moTotal  += d.rend * d.precio;
-        else if (d.tipo === 'mat') matTotal += d.rend * d.precio;
+        if (d.tipo === 'mat') {
+            if (d.ud && d.ud !== 'ud') matLineal += d.rend * d.precio;
+            else matResto += d.rend * d.precio;
+        } else if (d.tipo === 'mo' || d.tipo === 'maq') moTotal += d.rend * d.precio;
     }
-    item.mo  = Math.round(moTotal  * 100) / 100;
-    item.mat = Math.round(matTotal * 100) / 100;
+    const r2 = v => Math.round((v + Number.EPSILON) * 100) / 100;
+    item.mo  = r2(moTotal);
+    item.mat_lineal = r2(matLineal);
+    item.mat = r2(item.mat_lineal + r2(matResto));
 };
 
 // ---- EDICIÓN DE PRECIO EN DESCOMPUESTO (Desglose Técnico) ----

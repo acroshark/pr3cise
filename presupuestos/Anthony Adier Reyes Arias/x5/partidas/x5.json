@@ -18,11 +18,11 @@
  },
  "config": {
   "GG": 0.15,
-  "BI": 0.08,
+  "BI": 0.1,
   "IVA": 0,
   "iva_isp": 0.21,
-  "mermas": 0,
-  "volatilidad": 0,
+  "mermas": 3,
+  "volatilidad": 5,
   "ajuste2023": 0
  },
  "capitulos": {
@@ -47,6 +47,7 @@
    "cant": 1,
    "mo": 392.48,
    "mat": 302.83,
+   "mat_lineal": 211.35,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -126,14 +127,15 @@
    "desc": "Bandeja de rejilla Rejiband 100x100",
    "cant": 204,
    "mo": 6.38,
-   "mat": 17.36,
+   "mat": 16.94,
+   "mat_lineal": 13.22,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E04",
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
      "ud": "m",
-     "rend": 1.03,
+     "rend": 1,
      "precio": 12.35
     },
     {
@@ -157,7 +159,7 @@
      "codigo": "E10",
      "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 0.87
     },
     {
@@ -185,7 +187,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 100x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión central con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 100x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión central con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada.",
    "old_id": "2.3.1.5 · 3d3tt16.01.05",
    "cant_original": 204
   },
@@ -197,14 +199,15 @@
    "desc": "Bandeja de rejilla Rejiband 200x100",
    "cant": 680,
    "mo": 7.85,
-   "mat": 21.19,
+   "mat": 20.66,
+   "mat_lineal": 16.94,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E05",
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
      "ud": "m",
-     "rend": 1.03,
+     "rend": 1,
      "precio": 16.07
     },
     {
@@ -228,7 +231,7 @@
      "codigo": "E10",
      "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 0.87
     },
     {
@@ -256,7 +259,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 200x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión central con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 200x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión central con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada.",
    "old_id": "2.3.1.6 · 3d3tt16.01.06",
    "cant_original": 680
   },
@@ -268,14 +271,15 @@
    "desc": "Bandeja de rejilla Rejiband 300x100",
    "cant": 340,
    "mo": 9.81,
-   "mat": 29.34,
+   "mat": 28.67,
+   "mat_lineal": 21.94,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E06",
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
      "ud": "m",
-     "rend": 1.03,
+     "rend": 1,
      "precio": 21.07
     },
     {
@@ -299,7 +303,7 @@
      "codigo": "E10",
      "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 0.87
     },
     {
@@ -327,7 +331,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 300x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 300x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con una varilla roscada M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada.",
    "old_id": "2.3.1.7 · 3d3tt16.01.07",
    "cant_original": 340,
    "motivo": "El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para 300 mm se pone la suspensión Omega S-PLUS de su ancho, con una varilla central."
@@ -340,14 +344,15 @@
    "desc": "Bandeja de rejilla Rejiband 400x100",
    "cant": 136,
    "mo": 10.79,
-   "mat": 40.49,
+   "mat": 39.6,
+   "mat_lineal": 28.98,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E07",
      "desc": "Bandeja de rejilla PEMSA Rejiband 100x400 EZ",
      "ud": "m",
-     "rend": 1.03,
+     "rend": 1,
      "precio": 28.11
     },
     {
@@ -371,7 +376,7 @@
      "codigo": "E10",
      "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 0.87
     },
     {
@@ -399,7 +404,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 400x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con dos varillas roscadas M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 400x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con dos varillas roscadas M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada.",
    "old_id": "2.3.1.8 · 3d3tt16.01.07S",
    "cant_original": 136,
    "motivo": "El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para 400 mm se pone la suspensión Omega S-PLUS de su ancho, que se cuelga de dos varillas."
@@ -412,14 +417,15 @@
    "desc": "Bandeja de rejilla Rejiband 500x100",
    "cant": 68,
    "mo": 12.27,
-   "mat": 47.13,
+   "mat": 46.07,
+   "mat_lineal": 34.77,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E08",
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x500 EZ",
      "ud": "m",
-     "rend": 1.03,
+     "rend": 1,
      "precio": 33.9
     },
     {
@@ -443,7 +449,7 @@
      "codigo": "E10",
      "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 0.87
     },
     {
@@ -471,7 +477,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 500x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con dos varillas roscadas M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada. Rendimiento con un 3 % de recortes.",
+   "longDesc": "Bandeja de rejilla tipo REJIBAND (PEMSA o equivalente) 500x100 con parte proporcional de accesorios y soportes cada 1,5 m (suspensión Omega S-PLUS con dos varillas roscadas M10, tacos y fijaciones), incluso cable desnudo de cobre de 6 mm² para puesta a tierra; instalada.",
    "old_id": "2.3.1.9 · 3d3tt16.01.08",
    "cant_original": 68,
    "motivo": "El soporte de suspensión central de PEMSA solo vale para bandejas de 100 a 200 mm: para 500 mm se pone la suspensión Omega S-PLUS de su ancho, que se cuelga de dos varillas."
@@ -484,14 +490,15 @@
    "desc": "Punto de canalización de comunicaciones",
    "cant": 843,
    "mo": 10.79,
-   "mat": 9.15,
+   "mat": 8.74,
+   "mat_lineal": 8.24,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E11",
      "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
-     "rend": 8.4,
+     "rend": 8,
      "precio": 1.03
     },
     {
@@ -519,7 +526,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Punto de canalización para una o dos tomas de voz y datos desde la bandeja de pasillo, en tubo flexible reforzado libre de halógenos (8 m de media más un 5 % de recortes), hasta la caja de la toma (la caja se mide con cada toma); instalado.",
+   "longDesc": "Punto de canalización para una o dos tomas de voz y datos desde la bandeja de pasillo, en tubo flexible reforzado libre de halógenos (8 m de media), hasta la caja de la toma (la caja se mide con cada toma); instalado.",
    "old_id": "2.3.1.10 · 3d3tt16.01.09",
    "cant_original": 843,
    "motivo": "La medición incluye aquí «cajas de empotrar», pero la caja de cada toma ya está en su propia partida: la toma de habitación (NEW UNICA) la incluye, la toma en caja de mecanismos usa la caja del capítulo de electricidad y las tomas de superficie y las estancas llevan su caja. Se quita de aquí para no pagarla dos veces."
@@ -532,14 +539,15 @@
    "desc": "Cable de fibra OS2 8 fibras monomodo armado",
    "cant": 27,
    "mo": 3.92,
-   "mat": 5.22,
+   "mat": 5.09,
+   "mat_lineal": 2.53,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B02",
      "desc": "Cable de fibra OS2 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032503",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 2.53
     },
     {
@@ -575,7 +583,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Manguera de fibra monomodo OS2 9/125 para interior y exterior, libre de halógenos (clase Dca), con armadura dieléctrica de hilos de vidrio antirroedores (no hay cable con armadura metálica libre de halógenos en distribución) y fibra G.657A1/G.652D; totalmente instalada y comprobada. Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Rendimiento con un 5 % de recortes.",
+   "longDesc": "Manguera de fibra monomodo OS2 9/125 para interior y exterior, libre de halógenos (clase Dca), con armadura dieléctrica de hilos de vidrio antirroedores (no hay cable con armadura metálica libre de halógenos en distribución) y fibra G.657A1/G.652D; totalmente instalada y comprobada. Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Las mermas se aplican aparte.",
    "old_id": "2.3.2.1 · 3d3tt16.02.01",
    "cant_original": 27
   },
@@ -587,14 +595,15 @@
    "desc": "Cable de fibra OM4 8 fibras de interior",
    "cant": 332,
    "mo": 2.94,
-   "mat": 4.48,
+   "mat": 4.27,
+   "mat_lineal": 4.22,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "B03",
      "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 4.22
     },
     {
@@ -622,7 +631,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cable de 8 fibras multimodo OM4 para interior y exterior, con armadura dieléctrica de hilos de vidrio antirroedores, libre de halógenos (clase Dca; la medición pide B2ca, que se suministra bajo pedido si la DF lo exige); instalado. La conexión en paneles se mide aparte. Rendimiento con un 5 % de recortes.",
+   "longDesc": "Cable de 8 fibras multimodo OM4 para interior y exterior, con armadura dieléctrica de hilos de vidrio antirroedores, libre de halógenos (clase Dca; la medición pide B2ca, que se suministra bajo pedido si la DF lo exige); instalado. La conexión en paneles se mide aparte. Las mermas se aplican aparte.",
    "old_id": "2.3.2.2 · 3d3tt16.02.02",
    "cant_original": 332
   },
@@ -634,14 +643,15 @@
    "desc": "Cable Cat.6A U/UTP LSZH 4 pares",
    "cant": 32453.2,
    "mo": 0.74,
-   "mat": 0.84,
+   "mat": 0.8,
+   "mat_lineal": 0.78,
    "descompuesto": [
     {
      "tipo": "mat",
      "codigo": "E20",
      "desc": "Cable Cat.6A U/UTP LSFH Cca Televés 219312 (bobina 500 m)",
      "ud": "m",
-     "rend": 1.05,
+     "rend": 1,
      "precio": 0.78
     },
     {
@@ -669,7 +679,7 @@
      "precio": 23.54
     }
    ],
-   "longDesc": "Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado. Incluye un 5 % de recortes.",
+   "longDesc": "Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.",
    "old_id": "2.3.2.3 · 3d3tt16.02.03",
    "cant_original": 32453.2,
    "motivo": "Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma."
@@ -683,6 +693,7 @@
    "cant": 23,
    "mo": 5.1,
    "mat": 7.99,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -738,6 +749,7 @@
    "cant": 396,
    "mo": 6.38,
    "mat": 9.49,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -801,6 +813,7 @@
    "cant": 113,
    "mo": 10.21,
    "mat": 8.24,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -851,6 +864,7 @@
    "cant": 312,
    "mo": 7.66,
    "mat": 16.46,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -922,6 +936,7 @@
    "cant": 731,
    "mo": 0.71,
    "mat": 3.74,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -954,6 +969,7 @@
    "cant": 113,
    "mo": 6.38,
    "mat": 11.86,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1001,6 +1017,7 @@
    "cant": 1040,
    "mo": 0.71,
    "mat": 2.52,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1033,6 +1050,7 @@
    "cant": 16,
    "mo": 0.51,
    "mat": 1.65,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1065,6 +1083,7 @@
    "cant": 336,
    "mo": 0.51,
    "mat": 1.38,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1096,6 +1115,7 @@
    "cant": 1,
    "mo": 76.56,
    "mat": 2226.39,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1135,6 +1155,7 @@
    "cant": 17,
    "mo": 76.56,
    "mat": 2226.39,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1176,6 +1197,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 1190.35,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1208,6 +1230,7 @@
    "cant": 4,
    "mo": 2.55,
    "mat": 129.57,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1239,6 +1262,7 @@
    "cant": 1,
    "mo": 102.08,
    "mat": 809.09,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1270,6 +1294,7 @@
    "cant": 4,
    "mo": 2.55,
    "mat": 51.64,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1304,6 +1329,7 @@
    "cant": 7,
    "mo": 49.06,
    "mat": 917.07,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1354,6 +1380,7 @@
    "cant": 1,
    "mo": 196.24,
    "mat": 2177.73,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1404,6 +1431,7 @@
    "cant": 8,
    "mo": 12.76,
    "mat": 219.87,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1435,6 +1463,7 @@
    "cant": 1,
    "mo": 6.38,
    "mat": 32.68,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1467,6 +1496,7 @@
    "cant": 2,
    "mo": 122.65,
    "mat": 745.9,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1515,6 +1545,7 @@
    "cant": 7,
    "mo": 122.65,
    "mat": 1235.25,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1565,6 +1596,7 @@
    "cant": 56,
    "mo": 12.76,
    "mat": 21.73,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1604,6 +1636,7 @@
    "cant": 33,
    "mo": 2.35,
    "mat": 6.33,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1636,6 +1669,7 @@
    "cant": 12,
    "mo": 12.76,
    "mat": 42.8,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1668,6 +1702,7 @@
    "cant": 2,
    "mo": 12.76,
    "mat": 42.8,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1702,6 +1737,7 @@
    "cant": 1040,
    "mo": 2.55,
    "mat": 5.57,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1734,6 +1770,7 @@
    "cant": 336,
    "mo": 3.83,
    "mat": 0.33,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1766,6 +1803,7 @@
    "cant": 16,
    "mo": 3.83,
    "mat": 0.33,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1800,6 +1838,7 @@
    "cant": 18,
    "mo": 5.89,
    "mat": 15.91,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1831,6 +1870,7 @@
    "cant": 500,
    "mo": 0.24,
    "mat": 0.26,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1863,6 +1903,7 @@
    "cant": 18,
    "mo": 2.35,
    "mat": 19.05,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1895,6 +1936,7 @@
    "cant": 168,
    "mo": 0.77,
    "mat": 0.4,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1926,6 +1968,7 @@
    "cant": 8,
    "mo": 0.77,
    "mat": 0.9,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1957,6 +2000,7 @@
    "cant": 7,
    "mo": 5.89,
    "mat": 33.88,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -1989,6 +2033,7 @@
    "cant": 2,
    "mo": 5.89,
    "mat": 28.89,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2020,6 +2065,7 @@
    "cant": 1,
    "mo": 49.06,
    "mat": 9.24,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2062,6 +2108,7 @@
    "cant": 1,
    "mo": 2116.32,
    "mat": 0.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "maq",
@@ -2093,6 +2140,7 @@
    "cant": 1,
    "mo": 3532.32,
    "mat": 0.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mo",
@@ -2127,6 +2175,7 @@
    "cant": 4,
    "mo": 76.56,
    "mat": 901.48,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2170,6 +2219,7 @@
    "cant": 32,
    "mo": 2.55,
    "mat": 149.13,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2204,6 +2254,7 @@
    "cant": 1,
    "mo": 76.56,
    "mat": 920.31,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2238,6 +2289,7 @@
    "cant": 9,
    "mo": 25.52,
    "mat": 115.4,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2270,6 +2322,7 @@
    "cant": 9,
    "mo": 2.55,
    "mat": 33.65,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2303,6 +2356,7 @@
    "cant": 9,
    "mo": 2.55,
    "mat": 33.65,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2335,6 +2389,7 @@
    "cant": 58,
    "mo": 37.09,
    "mat": 168.98,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2390,6 +2445,7 @@
    "cant": 118,
    "mo": 32.19,
    "mat": 176.51,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2445,6 +2501,7 @@
    "cant": 20,
    "mo": 37.29,
    "mat": 266.22,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2503,6 +2560,7 @@
    "cant": 1,
    "mo": 100.1,
    "mat": 341.55,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2550,6 +2608,7 @@
    "cant": 2,
    "mo": 50.05,
    "mat": 134.95,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2599,6 +2658,7 @@
    "cant": 2,
    "mo": 11.77,
    "mat": 15.69,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2630,6 +2690,7 @@
    "cant": 1,
    "mo": 204.16,
    "mat": 301.1,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2661,6 +2722,7 @@
    "cant": 180,
    "mo": 2.04,
    "mat": 23.46,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2693,6 +2755,7 @@
    "cant": 1,
    "mo": 12.76,
    "mat": 150.55,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2725,6 +2788,7 @@
    "cant": 4,
    "mo": 6.38,
    "mat": 17.98,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2757,6 +2821,7 @@
    "cant": 1,
    "mo": 153.12,
    "mat": 6782.58,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2799,6 +2864,7 @@
    "cant": 1,
    "mo": 76.56,
    "mat": 1152.42,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2833,6 +2899,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 1379.59,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2867,6 +2934,7 @@
    "cant": 4,
    "mo": 24.53,
    "mat": 160.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2917,6 +2985,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 223.75,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2948,6 +3017,7 @@
    "cant": 1,
    "mo": 12.76,
    "mat": 84.66,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -2979,6 +3049,7 @@
    "cant": 46,
    "mo": 7.66,
    "mat": 42.33,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3010,6 +3081,7 @@
    "cant": 23,
    "mo": 7.66,
    "mat": 45.96,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3041,6 +3113,7 @@
    "cant": 4,
    "mo": 3.83,
    "mat": 22.98,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3072,6 +3145,7 @@
    "cant": 10,
    "mo": 2.55,
    "mat": 18.95,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3103,6 +3177,7 @@
    "cant": 1,
    "mo": 36.8,
    "mat": 93.92,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3150,6 +3225,7 @@
    "cant": 3,
    "mo": 25.52,
    "mat": 140.3,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3183,6 +3259,7 @@
    "cant": 2,
    "mo": 11.77,
    "mat": 12.15,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3223,6 +3300,7 @@
    "cant": 1,
    "mo": 490.6,
    "mat": 653.46,
+   "mat_lineal": 35.6,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3335,6 +3413,7 @@
    "cant": 1,
    "mo": 102.08,
    "mat": 2284.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3399,6 +3478,7 @@
    "cant": 1,
    "mo": 49.06,
    "mat": 50.06,
+   "mat_lineal": 48.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3457,6 +3537,7 @@
    "cant": 1,
    "mo": 10.21,
    "mat": 8.39,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3504,6 +3585,7 @@
    "cant": 1,
    "mo": 392.48,
    "mat": 173.59,
+   "mat_lineal": 71.2,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3577,6 +3659,7 @@
    "cant": 1,
    "mo": 147.18,
    "mat": 151.99,
+   "mat_lineal": 26.7,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3656,6 +3739,7 @@
    "cant": 1,
    "mo": 6.38,
    "mat": 30.73,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3688,6 +3772,7 @@
    "cant": 1,
    "mo": 25.52,
    "mat": 269.64,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3727,6 +3812,7 @@
    "cant": 1,
    "mo": 12.76,
    "mat": 107.8,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3761,6 +3847,7 @@
    "cant": 1,
    "mo": 12.76,
    "mat": 373.8,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3795,6 +3882,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 2020.9,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3826,6 +3914,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 1596.7,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3858,6 +3947,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 1942.5,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3889,6 +3979,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 1942.5,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3920,6 +4011,7 @@
    "cant": 100,
    "mo": 1.28,
    "mat": 0.42,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3951,6 +4043,7 @@
    "cant": 50,
    "mo": 0.51,
    "mat": 0.19,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3985,6 +4078,7 @@
    "cant": 1,
    "mo": 6.38,
    "mat": 4.21,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4019,6 +4113,7 @@
    "cant": 1,
    "mo": 204.16,
    "mat": 0.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mo",
@@ -4042,6 +4137,7 @@
    "cant": 156,
    "mo": 3.83,
    "mat": 0.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mo",
@@ -4065,6 +4161,7 @@
    "cant": 1,
    "mo": 298.32,
    "mat": 0.0,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mo",
@@ -4096,6 +4193,7 @@
    "cant": 1,
    "mo": 51.04,
    "mat": 510.35,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4135,6 +4233,7 @@
    "cant": 1,
    "mo": 12.76,
    "mat": 93.75,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4166,6 +4265,7 @@
    "cant": 1,
    "mo": 2.55,
    "mat": 48.75,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4197,6 +4297,7 @@
    "cant": 9,
    "mo": 19.14,
    "mat": 172.85,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4236,6 +4337,7 @@
    "cant": 9,
    "mo": 12.76,
    "mat": 86.6,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4275,6 +4377,7 @@
    "cant": 9,
    "mo": 12.76,
    "mat": 75.35,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4314,6 +4417,7 @@
    "cant": 2,
    "mo": 98.12,
    "mat": 422.7,
+   "mat_lineal": 50.2,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4378,6 +4482,7 @@
    "cant": 4,
    "mo": 6.38,
    "mat": 25.2,
+   "mat_lineal": 0.0,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4410,6 +4515,7 @@
    "cant": 1,
    "mo": 1216.6,
    "mat": 1118.95,
+   "mat_lineal": 1085.2,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4482,6 +4588,7 @@
    "cant": 1,
    "mo": 1164.96,
    "mat": 1674.12,
+   "mat_lineal": 177.6,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4743,7 +4850,7 @@
    "id": "E04",
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
    "ud": "m",
-   "cant": 210.12,
+   "cant": 204,
    "precio": 12.35,
    "pvp": 49.39,
    "tipo": "mat",
@@ -4758,7 +4865,7 @@
    "id": "E05",
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
    "ud": "m",
-   "cant": 700.4,
+   "cant": 680,
    "precio": 16.07,
    "pvp": 64.27,
    "tipo": "mat",
@@ -4773,7 +4880,7 @@
    "id": "E06",
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
    "ud": "m",
-   "cant": 350.2,
+   "cant": 340,
    "precio": 21.07,
    "pvp": 84.3,
    "tipo": "mat",
@@ -4788,7 +4895,7 @@
    "id": "E07",
    "desc": "Bandeja de rejilla PEMSA Rejiband 100x400 EZ",
    "ud": "m",
-   "cant": 140.08,
+   "cant": 136,
    "precio": 28.11,
    "pvp": 112.43,
    "tipo": "mat",
@@ -4800,7 +4907,7 @@
    "id": "E08",
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x500 EZ",
    "ud": "m",
-   "cant": 70.04,
+   "cant": 68,
    "precio": 33.9,
    "pvp": 135.61,
    "tipo": "mat",
@@ -4875,7 +4982,7 @@
    "id": "E10",
    "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
    "ud": "m",
-   "cant": 1499.4,
+   "cant": 1428,
    "precio": 0.87,
    "pvp": 0.87,
    "tipo": "mat",
@@ -4887,7 +4994,7 @@
    "id": "E11",
    "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
    "ud": "m",
-   "cant": 7546.2,
+   "cant": 7209,
    "precio": 1.03,
    "pvp": 2.29,
    "tipo": "mat",
@@ -5034,7 +5141,7 @@
    "id": "E20",
    "desc": "Cable Cat.6A U/UTP LSFH Cca Televés 219312 (bobina 500 m)",
    "ud": "m",
-   "cant": 34075.86,
+   "cant": 32453.2,
    "precio": 0.78,
    "pvp": 0.78,
    "tipo": "mat",
@@ -5098,7 +5205,7 @@
    "id": "B02",
    "desc": "Cable de fibra OS2 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032503",
    "ud": "m",
-   "cant": 28.35,
+   "cant": 27,
    "precio": 2.53,
    "pvp": 3.61,
    "tipo": "mat",
@@ -5113,7 +5220,7 @@
    "id": "B03",
    "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
    "ud": "m",
-   "cant": 348.6,
+   "cant": 332,
    "precio": 4.22,
    "pvp": 7.03,
    "tipo": "mat",
@@ -6669,11 +6776,11 @@
  "notasMateriales": [
   {
    "titulo": "Precios",
-   "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor."
+   "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 5 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
   },
   {
    "titulo": "Envases y cortes mínimos",
-   "texto": "El cable Cat.6A va en cajas de 305 m o bobinas de 500 m, la bandeja en tramos de 3 m, la fibra en bobinas, las fijaciones en envases de 50. Siempre sobra algo que se paga: está considerado un 3-5 % de recortes en los rendimientos, no el sobrante de envase."
+   "texto": "El cable Cat.6A va en cajas de 305 m o bobinas de 500 m, la bandeja en tramos de 3 m, la fibra en bobinas, las fijaciones en envases de 50. Siempre sobra algo que se paga: se aplica un 3 % de mermas al material que se vende por metro (cable, tubo, bandeja y fibra), no el sobrante de envase. Se ajusta con el control de mermas."
   },
   {
    "titulo": "Portes y pedidos mínimos",

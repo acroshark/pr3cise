@@ -41,10 +41,10 @@ ORD_X5 = dict(cat6a='2.3.2.3', toma_meca='2.3.2.4', toma_ind='2.3.2.5', toma_ip6
 
 FIBRA_OS2_DESC = ('Manguera de fibra monomodo OS2 9/125 para interior y exterior, libre de halógenos (clase Dca), con armadura dieléctrica de hilos de vidrio antirroedores '
                   '(no hay cable con armadura metálica libre de halógenos en distribución) y fibra G.657A1/G.652D; totalmente instalada y comprobada. '
-                  'Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Rendimiento con un 5 % de recortes.')
+                  'Incluye perforación de forjados y sellado de los pasos (masilla intumescente), replanteo y medios auxiliares. Las mermas se aplican aparte.')
 FIBRA_OM4_DESC = ('Cable de 8 fibras multimodo OM4 para interior y exterior, con armadura dieléctrica de hilos de vidrio antirroedores, libre de halógenos (clase Dca; '
                   'la medición pide B2ca, que se suministra bajo pedido si la DF lo exige); instalado. '
-                  'La conexión en paneles se mide aparte. Rendimiento con un 5 % de recortes.')
+                  'La conexión en paneles se mide aparte. Las mermas se aplican aparte.')
 
 # ---------------------------------------------------------------------
 # L5 · HOTEL LABASTIDA 5
@@ -71,9 +71,9 @@ L5 = dict(
     punto_orden='2.3.1.8', puntos=288,
     fibras=[
         P('02', '2.3.2.1', '3d3tt16.02.01', 'm', 'Cable de fibra OS2 24 fibras monomodo armado', 20,
-          [('B01', 1.05), ('E22', 0.05), ('E21', 0.05), ('MO01', 0.08), ('MO02', 0.08)], long_desc=FIBRA_OS2_DESC),
+          [('B01', 1), ('E22', 0.05), ('E21', 0.05), ('MO01', 0.08), ('MO02', 0.08)], long_desc=FIBRA_OS2_DESC),
         P('02', '2.3.2.2', '3d3tt16.02.02', 'm', 'Cable de fibra OM4 8 fibras de interior', 34,
-          [('B03', 1.05), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
+          [('B03', 1), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
     ],
     cat6a=9802.4, toma_meca=16, toma_ind=109, toma_ip66=23, toma_hab=146, tomas_total=L5_TOMAS,
     lat1=P('02', None, None, 'ud', 'Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack)', None, [('B10', 1), ('MO02', 0.03)],
@@ -140,9 +140,9 @@ X5 = dict(
     punto_orden='2.3.1.10', puntos=843,
     fibras=[
         P('02', '2.3.2.1', '3d3tt16.02.01', 'm', 'Cable de fibra OS2 8 fibras monomodo armado', 27,
-          [('B02', 1.05), ('E22', 0.05), ('E21', 0.05), ('MO01', 0.08), ('MO02', 0.08)], long_desc=FIBRA_OS2_DESC),
+          [('B02', 1), ('E22', 0.05), ('E21', 0.05), ('MO01', 0.08), ('MO02', 0.08)], long_desc=FIBRA_OS2_DESC),
         P('02', '2.3.2.2', '3d3tt16.02.02', 'm', 'Cable de fibra OM4 8 fibras de interior', 332,
-          [('B03', 1.05), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
+          [('B03', 1), ('E21', 0.05), ('MO01', 0.06), ('MO02', 0.06)], long_desc=FIBRA_OM4_DESC),
     ],
     cat6a=32453.2, toma_meca=23, toma_ind=396, toma_ip66=113, toma_hab=312, tomas_total=X5_TOMAS,
     motivo_ip66_extra=' Además, la propia descripción de X5 se contradice: pide base FTP y al final incluye un conector «Cat. 6A UTP ref. 5854».',
@@ -231,8 +231,8 @@ def notas_para(bid, E, plazo, dataCoste):
     ]
 
     notas_materiales = [
-        {'titulo': 'Precios', 'texto': 'PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor.'},
-        {'titulo': 'Envases y cortes mínimos', 'texto': 'El cable Cat.6A va en cajas de 305 m o bobinas de 500 m, la bandeja en tramos de 3 m, la fibra en bobinas, las fijaciones en envases de 50. Siempre sobra algo que se paga: está considerado un 3-5 % de recortes en los rendimientos, no el sobrante de envase.'},
+        {'titulo': 'Precios', 'texto': 'PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 5 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control.'},
+        {'titulo': 'Envases y cortes mínimos', 'texto': 'El cable Cat.6A va en cajas de 305 m o bobinas de 500 m, la bandeja en tramos de 3 m, la fibra en bobinas, las fijaciones en envases de 50. Siempre sobra algo que se paga: se aplica un 3 % de mermas al material que se vende por metro (cable, tubo, bandeja y fibra), no el sobrante de envase. Se ajusta con el control de mermas.'},
         {'titulo': 'Portes y pedidos mínimos', 'texto': 'Los pedidos pequeños o urgentes llevan portes. Se incluyen unos portes en el capítulo 10; los pedidos urgentes por imprevistos no.'},
         {'titulo': 'Plazos de entrega', 'texto': 'La electrónica Cisco y algunos equipos Dahua pueden tardar de 4 a 8 semanas. Pídelos con tiempo: un retraso por material puede acarrear penalizaciones de la constructora.'},
         {'titulo': 'Cuotas mensuales que no están en el precio', 'texto': 'La central Ajax Hub 2 (4G) necesita una tarjeta SIM de datos y, si se conecta a una central receptora de alarmas (CRA), una cuota mensual. Son del cliente final: déjalo claro por escrito.'},
