@@ -99,6 +99,8 @@ jobs:
           CLAVE_INELMASL: ${{ secrets.CLAVE_INELMASL }}
           CLAVE_DEMO: ${{ secrets.CLAVE_DEMO }}
           CLAVE_ANTHONY_ADIER_REYES_ARIAS: ${{ secrets.CLAVE_ANTHONY_ADIER_REYES_ARIAS }}
+          # Contraseña aparte para descargar el Excel (si no existe, la descarga queda bloqueada)
+          CLAVE_EXCEL_ANTHONY_ADIER_REYES_ARIAS: ${{ secrets.CLAVE_EXCEL_ANTHONY_ADIER_REYES_ARIAS }}
         run: |
           set -euo pipefail
           : > /tmp/avisos.txt
@@ -121,6 +123,21 @@ jobs:
             printf "<?php return base64_decode('%s');\n" "$(printf '%s' "$clave" | base64 -w0)" > "${dir}/clave.php"
             echo "${dir}/clave.php" >> /tmp/lista.txt
           done < /tmp/auths.txt
+          # Contraseña del Excel: clave_excel.php junto a cada auth_excel.php que se sube.
+          # Sin secreto CLAVE_EXCEL_<CLIENTE> (o _<OBRA>) se sube vacía: descarga bloqueada.
+          grep '/auth_excel\.php$' /tmp/lista.txt > /tmp/auths_excel.txt || true
+          while IFS= read -r auth; do
+            dir="$(dirname "$auth")"
+            rel="${dir#presupuestos/}"
+            cliente="${rel%%/*}"
+            norm() { printf '%s' "$1" | tr '[:lower:]' '[:upper:]' | sed 's/[^A-Z0-9]/_/g'; }
+            n_obra="CLAVE_EXCEL_$(norm "$rel")"
+            n_cliente="CLAVE_EXCEL_$(norm "$cliente")"
+            clave="${!n_obra:-}"; [ -n "$clave" ] || clave="${!n_cliente:-}"
+            [ -n "$clave" ] || echo "- ${rel}: sin secreto ${n_cliente}: la descarga del Excel queda bloqueada" >> /tmp/avisos.txt
+            printf "<?php return base64_decode('%s');\n" "$(printf '%s' "$clave" | base64 -w0)" > "${dir}/clave_excel.php"
+            echo "${dir}/clave_excel.php" >> /tmp/lista.txt
+          done < /tmp/auths_excel.txt
 
       - name: Instalar lftp
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp

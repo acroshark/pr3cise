@@ -1451,7 +1451,8 @@
    "cant_original": 2,
    "motivo": "Se describe como «rack mural» (es de suelo), con la unidad en blanco y con la misma referencia 4281DPDP que el de fondo 1000 mm. Se corrige la referencia al modelo de 800 mm de fondo.",
    "cambio_modelo": true,
-   "titulo_original": "RACK DE 19\", 42U 2000x800x800 OPENETICS (REF: 4281DPDP)"
+   "titulo_original": "RACK DE 19\", 42U 2000x800x800 OPENETICS (REF: 4281DPDP)",
+   "nota_cliente": "La hoja nombra Openetics sin «o equivalente»: la DF tiene que aprobar el Aiten AI8842 antes del pedido. Lo vende un vendedor externo en PcComponentes: confirmar que tiene existencias para las 2 unidades. El precio presupuestado (760 €, frente a 701,61 € de la ficha) deja margen para otra marca equivalente si no se aprueba o no hay existencias."
   },
   {
    "id": "04.003",
@@ -2727,7 +2728,8 @@
    "cant_original": 1,
    "motivo": "El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y su licencia de Windows Server, que el modelo original traía y el nuevo no. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.",
    "cambio_modelo": true,
-   "titulo_original": "Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3"
+   "titulo_original": "Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3",
+   "nota_cliente": "El kit de raíles para montar el ML110 en el rack está presupuestado en 300 € estimados: confirmar la referencia de HPE y su precio con el distribuidor."
   },
   {
    "id": "06.018",
@@ -6128,7 +6130,7 @@
   },
   {
    "titulo": "Validez",
-   "texto": "30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar; conviene confirmarlos con el distribuidor antes de cerrar el pedido."
+   "texto": "30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar. Los equipos Dahua van al precio del distribuidor de diciembre de 2026, que puede ser de promoción: se mantienen durante la validez de esta oferta y, en pedidos posteriores, se aplicará el precio del distribuidor en la fecha del pedido."
   }
  ],
  "notasDesglose": [
@@ -6174,6 +6176,22 @@
   }
  ],
  "notasMateriales": [
+  {
+   "titulo": "Riesgo de precio de Dahua",
+   "texto": "Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 8.800 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar."
+  },
+  {
+   "titulo": "Precios a confirmar al comprar",
+   "texto": "Varilla roscada M10 de 1 m a 1,00 €: sale del buscador de Obramat (0,59 € sin IVA), porque su ficha no se pudo leer automáticamente. Kit de raíles del servidor: 300 € estimados. Armario Aiten de 800x800: vendedor externo en PcComponentes, confirmar existencias para todas las unidades y que la DF lo aprueba."
+  },
+  {
+   "titulo": "Keystone en las tomas de X5",
+   "texto": "La hoja de X5 pide conectores con certificación ETL (Openetics 5854). El keystone WP presupuestado no la acredita en su ficha de tienda: si la DF la exige, hay que pedir el Openetics 5854 a un distribuidor (no tiene precio público)."
+  },
+  {
+   "titulo": "Posible ahorro en el tubo",
+   "texto": "El tubo libre de halógenos de 750 N se presupuesta a 1,03 €/m (Grupo Elektra). Si un distribuidor lo da a 0,75 €/m o menos, se ahorran unos 3.700 € entre los dos edificios; no se ha aplicado porque no hay precio publicado que lo respalde."
+  },
   {
    "titulo": "Precios",
    "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
@@ -6222,6 +6240,6 @@
   "Partidas a tanto alzado. La red de distribución vertical de TV, la distribución de llamadas de aseos y la semaforización vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán.",
   "Plazo estimado. Unos 2.0 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada.",
   "IVA. La factura va sin IVA, con la mención «inversión del sujeto pasivo»: es una subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio (art. 84.Uno.2.º f de la Ley del IVA), y en ese caso el IVA lo declara la constructora, no el instalador. El tipo que declara es el 21 %: la Agencia Tributaria excluye a las subcontratas del 10 % y, además, un hotel no es vivienda. Si alguna parte no fuera ejecución de obra (por ejemplo, venta de equipos sin instalar), esa parte sí llevaría un 21 % de IVA en factura. Confírmalo con tu asesor.",
-  "Validez. 30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar; conviene confirmarlos con el distribuidor antes de cerrar el pedido."
+  "Validez. 30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar. Los equipos Dahua van al precio del distribuidor de diciembre de 2026, que puede ser de promoción: se mantienen durante la validez de esta oferta y, en pedidos posteriores, se aplicará el precio del distribuidor en la fecha del pedido."
  ]
 }

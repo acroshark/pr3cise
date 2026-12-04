@@ -4,6 +4,12 @@
 
 require __DIR__ . '/sesion.php';
 pr3_exigir_sesion(false);
+if (!pr3_excel_autorizado()) {
+    http_response_code(403);
+    header('Content-Type: text/plain; charset=utf-8');
+    echo 'La descarga del Excel necesita su propia contraseña (o está desactivada mientras se revisa el presupuesto).';
+    exit;
+}
 
 $scriptDir   = __DIR__;
 $budgetId    = basename(__DIR__);

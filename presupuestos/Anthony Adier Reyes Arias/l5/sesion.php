@@ -38,3 +38,13 @@ function pr3_exigir_sesion($json = true) {
     }
     exit;
 }
+
+// Descarga del Excel: permiso aparte, con su propia contraseña (clave_excel.php).
+// Si no hay contraseña de Excel, la descarga está bloqueada para todos.
+function pr3_excel_autorizado() {
+    return pr3_autenticado() && !empty($_SESSION[pr3_clave_sesion() . '_excel']);
+}
+
+function pr3_marcar_excel() {
+    $_SESSION[pr3_clave_sesion() . '_excel'] = true;
+}

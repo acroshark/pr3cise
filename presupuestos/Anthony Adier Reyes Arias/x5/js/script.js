@@ -1248,11 +1248,12 @@ window.iniciarPresupuesto = loadBudgetIndex;
 // que protege el endpoint de descarga.
 // ==========================================
 window.descargarExcelConAuth = async function(budgetId) {
-    const p = prompt('Ingrese contraseña para generar y descargar Excel:');
+    // El Excel tiene su propia contraseña, distinta de la de la web; la comprueba
+    // solo el servidor (auth_excel.php). Si no hay contraseña de Excel, está bloqueado.
+    const p = prompt('Contraseña para descargar el Excel:');
     if (p === null) return;                       // usuario canceló
-    // La contraseña la comprueba solo el servidor (auth.php); no va en este archivo.
     try {
-        const res = await fetch('auth.php', {
+        const res = await fetch('auth_excel.php', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ password: p }),
@@ -1260,17 +1261,14 @@ window.descargarExcelConAuth = async function(budgetId) {
         });
         const data = await res.json();
         if (!data.success) {
-            alert('❌ Contraseña incorrecta');
+            alert(data.bloqueado ? '🔒 ' + data.message : '❌ ' + (data.message || 'Contraseña de Excel incorrecta'));
             return;
         }
     } catch (e) {
-        alert('❌ No se pudo conectar con el servidor. ¿Está el servidor PHP activo?');
+        alert('❌ No se pudo conectar con el servidor.');
         return;
     }
-
-    // Sesión activa → redirigir al endpoint de descarga del Excel
-    const phpFile = 'descargar_excel_' + budgetId.replace('elektel_', '').replace(/_/g, '') + '.php';
-    window.location.href = phpFile;
+    window.location.href = 'descargar_excel.php';
 };
 
 // ==========================================

@@ -425,7 +425,8 @@ def partidas_comunes(E):
         [('B20', 1), ('E21', 5), ('MO01', 2.5), ('MO02', 2.5)],
         titulo_original='RACK DE 19", 42U 2000x800x800 OPENETICS (REF: 4281DPDP)',
         motivo='Se describe como «rack mural» (es de suelo), con la unidad en blanco y con la misma referencia 4281DPDP que el de fondo 1000 mm. Se corrige la referencia al modelo de 800 mm de fondo.',
-        long_desc='Armario rack de suelo de 19" y 42U, 2000x800x800 mm, Aiten Data AI8842 (equivalente al Openetics de la medición, a aprobar por la DF), con puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta, para paneles de parcheo y electrónica; completamente instalado y comprobado.'))
+        long_desc='Armario rack de suelo de 19" y 42U, 2000x800x800 mm, Aiten Data AI8842 (equivalente al Openetics de la medición, a aprobar por la DF), con puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta, para paneles de parcheo y electrónica; completamente instalado y comprobado.',
+        nota=f"La hoja nombra Openetics sin «o equivalente»: la DF tiene que aprobar el Aiten AI8842 antes del pedido. Lo vende un vendedor externo en PcComponentes: confirmar que tiene existencias para las {E['rack800']} unidades. El precio presupuestado (760 €, frente a 701,61 € de la ficha) deja margen para otra marca equivalente si no se aprueba o no hay existencias."))
     a(P('04', E['o']['panel24'], '3d3tt16.04.02', 'ud', 'Panel de parcheo 19" 1U 24 puertos Cat.6A', E['panel24'],
         [('B16', 1), ('E21', 0.5), ('MO01', 0.35)],
         long_desc='Panel de parcheo de 24 puertos Cat.6A para keystone, 19" y 1U, Openetics o equivalente. Los conectores del panel se miden en la partida «Conexión cableado Cat.6A».'))
@@ -594,6 +595,7 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         [('C18', 1), ('MO01', 0.25)], cant=vdp['cant'], motivo=vdp['motivo']))
     a(P('06', '2.9.1.17', '3d3tt22.01.16', 'ud', 'Servidor rack de 12 núcleos para DSS Pro', 1,
         [('C19', 1), ('C19C', 1), ('C19B', 1), ('MO01', 6)],
+        nota='El kit de raíles para montar el ML110 en el rack está presupuestado en 300 € estimados: confirmar la referencia de HPE y su precio con el distribuidor.',
         titulo_original='Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3',
         motivo='El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y su licencia de Windows Server, que el modelo original traía y el nuevo no. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.',
         long_desc='Servidor HPE ProLiant ML110 Gen11 (Xeon Silver 4510, 12 núcleos, 32 GB, 8 TB, fuente redundante), montado en rack con kit de raíles, con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.'))
