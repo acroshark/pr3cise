@@ -182,7 +182,7 @@ CAT = {
     'T17': ('Conector F macho roscado Ekselans CFR 6 EK', 'ud', 0.35, 0.30, ''),
     'T18': ('Carga terminal F 75 ohm Ekselans CF 2150', 'ud', 0.6, 0.30, ''),
     'T19': ('Repartidor 2 salidas Ekselans RF 12', 'ud', 3.5, 0.30, ''),
-    'T20A': ('Antena parabólica offset 82 cm Ekselans ODS 82-2', 'ud', 48.0, 0.30, ''),
+    'T20A': ('Antena parabólica offset 82 cm Ekselans ODS 82-1 (021047)', 'ud', 48.0, 0.30, ''),
     'T20B': ('Soporte de pared Ekselans SP 40F', 'ud', 16.0, 0.30, ''),
     'T20C': ('LNB quattro Ekselans DRO 44 G', 'ud', 32.0, 0.30, ''),
     'T21': ('Derivador de planta 4 salidas', 'ud', 9.0, 0.30, 'Saltoki'),
@@ -219,6 +219,8 @@ CAMBIOS = {
             'La referencia SATA4000SV35 no existe en el catálogo de Seagate; el SkyHawk de 4 TB es el ST4000VX016.'),
     'B20': ('RACK DE 19", 42U 2000x800x800 OPENETICS REF: 4281DPDP',
             'La referencia 4281DPDP corresponde al rack de fondo 1000 mm, no al de 800 mm.'),
+    'D02X': ('Switch Cisco C1300-12XS (título de la medición; la descripción pide el C1300-24XS)',
+             'Se oferta el C1300-24XS que pide la descripción de la medición.'),
     'C20': ('Estación cliente Windows 10 PRO con 4 monitores',
             'Windows 10 está fuera de soporte desde octubre de 2025.'),
     'C04': ('Switch Dahua PFS5936-24GF8GT4XF',
@@ -228,7 +230,7 @@ CAMBIOS = {
     'C13': ('Estación exterior Dahua VTO2202F-P-S2',
             'Sustituida por la versión S3, que no trae caja de superficie (va en la partida VTM115).'),
     'C19': ('Servidor 4U 12 cores marca DAHUA modelo ADVANCE-SERVER-R3',
-            'El ADVANCE-SERVER-R3 ya no se fabrica (plataforma i7 de 6.ª generación con Windows 10). Se cambia por un servidor actual de 12 núcleos montado en rack.'),
+            'El ADVANCE-SERVER-R3 ya no se fabrica. Se cambia por un servidor actual de 12 núcleos montado en rack.'),
     'C21': ('Decodificador Dahua NVD1805DH-4I-4K',
             'El NVD1805DH-4I-4K es un decodificador de 18 salidas HDMI para videowall y solo hay 4 monitores; además no tiene precio en Europa. El NVD0405DU-2I-8K da 4 salidas.'),
     'C22': ('Monitor Dahua LM32-S200 32" FHD',
@@ -295,6 +297,8 @@ def material(clave):
         'sin_ficha': '' if url else (p.get('sin_ficha') or ('Partida alzada: no es un producto concreto.' if clave == 'E21' else 'Servicio: no tiene ficha de producto.')),
         'nombre_original': p.get('nombre_original', ''),
         'motivo_cambio': p.get('motivo_cambio', ''),
+        'web': p.get('web'),
+        'oferta': p.get('oferta'),
     }
 
 
@@ -355,7 +359,7 @@ def partidas_comunes(E):
     a(P('02', E['o']['cat6a'], '3d3tt16.02.03', 'm', 'Cable Cat.6A U/UTP LSZH 4 pares', E['cat6a'],
         [('E20', 1), ('E21', 0.02), ('MO01', 0.012), ('MO02', 0.012)],
         motivo='Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma.',
-        long_desc='Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.'))
+        long_desc='Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al cable Openetics de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.'))
     a(P('02', E['o']['toma_meca'], '3d3tt16.02.04', 'ud', 'Toma RJ45 Cat.6A UTP en caja de mecanismos eléctricos', E['toma_meca'],
         [('B04', 1), ('B05A', 1), ('B05B', 1), ('E21', 0.2), ('MO01', 0.2)],
         long_desc='Toma PAR con 1 base RJ45 UTP Cat.6A 45x45 (keystone tool-less) y frontal 45x45 en la caja de mecanismos del capítulo de electricidad; instalada, conexionada, etiquetada, verificada y certificada.'))
@@ -372,7 +376,7 @@ def partidas_comunes(E):
         long_desc='Toma con keystone RJ45 Cat.6A UTP en carátula keystone NEW UNICA, con caja de empotrar, bastidor y marco libre de halógenos; instalada, conexionada, etiquetada, verificada y certificada.'))
     a(P('02', E['o']['lat2'], '3d3tt16.02.08', 'ud', 'Latiguillo Cat.6A U/UTP LSZH 2 m (lado usuario, tomas interiores)', E['tomas_total'],
         [('B08', 1), ('MO02', 0.03)], cant=E['tomas_total'] - E['toma_ip66'],
-        motivo=f"El texto de la constructora pide latiguillos «para tomas en exteriores, IP20-IP67» para las {E['tomas_total']} tomas del edificio, pero la referencia que da (Openetics 67202) es un latiguillo normal de interior y Openetics no fabrica latiguillos IP67. Se presupuesta el de interior para las {E['tomas_total'] - E['toma_ip66']} tomas interiores y uno IP67 para las {E['toma_ip66']} tomas IP66 de exterior (partida siguiente).",
+        motivo=f"El texto de la constructora pide latiguillos «para tomas en exteriores, IP20-IP67» para las {E['tomas_total']} tomas del edificio, pero Openetics no fabrica latiguillos IP67 y las tomas interiores no los necesitan. Se presupuesta el de interior para las {E['tomas_total'] - E['toma_ip66']} tomas interiores y uno IP67 para las {E['toma_ip66']} tomas IP66 de exterior (partida siguiente).",
         long_desc='Latiguillo RJ45/RJ45 U/UTP Cat.6A de 2 m, LSZH, para conectar equipos en las tomas interiores; instalado.'))
     a(P('02', None, None, 'ud', 'Conexión de equipo exterior: latiguillo de exterior con conector IP67', None,
         [('B09', 1), ('B27', 1), ('B09K', 1), ('MO01', 0.25)], cant=E['toma_ip66'], nueva=True,
@@ -384,7 +388,7 @@ def partidas_comunes(E):
     # ---------------- 03 ELECTRÓNICA DE RED ----------------
     a(P('03', E['o']['sw48'], '3d3tt16.03.01', 'ud', 'Switch Cisco Catalyst C1300-48MGP-4X', 1,
         [('D01', 1), ('D03', 1), ('MO01', 3)],
-        long_desc='Switch gestionable Cisco C1300-48MGP-4X (48 puertos PoE+ multigigabit y 4 SFP+ 10G), incluso módulo de fibra 10G SFP multimodo; instalado, configurado y funcionando.'))
+        long_desc='Switch gestionable Cisco C1300-48MGP-4X (48 puertos PoE+: 32 de 1G y 16 multigigabit de 2,5G, y 4 SFP+ 10G), incluso módulo de fibra 10G SFP multimodo; instalado, configurado y funcionando.'))
     a(P('03', None, None, 'ud', 'OPCIONAL — Switches de acceso adicionales Cisco C1300-48MGP-4X', None,
         [('D01', 1), ('D03', 1), ('MO01', 3)] + ([('B10', E['lat_por_switch']), ('MO02', round(0.03 * E['lat_por_switch'], 2))] if E.get('lat_por_switch') else []), cant=E['sw_extra'], nueva=True, oculto=True,
         etiqueta='OPCIONAL · no suma en el total',
@@ -405,7 +409,7 @@ def partidas_comunes(E):
     a(P('03', E['o']['sai3'], '3d3tt16.03.07', 'ud', 'SAI Salicru SLC-3000-TWIN RT3 (3 kVA / 3 kW)', E['sai3'],
         [('D07', 1), ('E21', 2), ('MO01', 1.0), ('MO02', 1.0)],
         titulo_original='SAI II / II 3 kW - 10min 50 Hz (Salicru SLC 3000 TWIN RT2)',
-        motivo='La descripción original dice a la vez «3 kW de potencia activa» y «factor de potencia en salida 0,9», que no casan (con FP 0,9 serían 2,7 kW). La ficha de Salicru da al RT2 3000 VA / 3000 W (FP 1): el «0,9» es un error del texto. Además el RT2 está descatalogado: se presupuesta su sustituto, el SLC-3000-TWIN RT3, con las mismas prestaciones.',
+        motivo='La descripción pide a la vez «3 kW de potencia activa» y «factor de potencia en salida 0,9», que no casan (3 kVA × 0,9 = 2,7 kW). El RT2 está descatalogado: se presupuesta su sustituto, el SLC-3000-TWIN RT3 (3 kVA / 3 kW, FP 1), que da los 3 kW.',
         long_desc='SAI on-line doble conversión VFI Salicru SLC-3000-TWIN RT3 (3000 VA / 3000 W, FP 1), rack 2U convertible a torre, entrada y salida monofásica 230 V, baterías AGM, Ethernet de serie y slot para tarjeta SNMP; instalado y funcionando.'))
     a(P('03', E['o']['sai10'], '3d3tt16.03.08', 'ud', 'SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)', 1,
         [('D08', 1), ('E21', 5), ('MO01', 4), ('MO02', 4)], titulo_original='SAI SCL10000-TWIN PRO2 (Salicru SLC-10000-TWIN PRO2)',
@@ -415,7 +419,7 @@ def partidas_comunes(E):
         [('D09', 1), ('MO01', 0.5)], cant=E.get('snmp', E['sai3'] + 1),
         motivo=E['motivo_snmp'],
         long_desc='Adaptador SNMP en formato tarjeta para integrar el SAI en la red (IP), con software, cable de configuración, MIB y entradas para sondas de temperatura y humedad.'))
-    a(P('03', E['o']['rck'], '3d3tt16.03.11', 'ud', 'Soporte de rack 19" Cisco RCKMNT-CMPCT-1K= (para el C1300-12XS)', E['rck'],
+    a(P('03', E['o']['rck'], '3d3tt16.03.11', 'ud', 'Soporte de rack 19" Cisco RCKMNT-CMPCT-1K=' + ('' if E.get('motivo_rck') else ' (para el C1300-12XS)'), E['rck'],
         [('D04', 1), ('MO01', 0.25)], cant=1,
         oculto=bool(E.get('motivo_rck')), etiqueta=('SUPRIMIDA · no hace falta' if E.get('motivo_rck') else None),
         motivo=E.get('motivo_rck') or (('El C1300-12XS no mide 19" ni trae orejas: necesita este soporte (Cisco lo indica para los modelos de 8, 12 y 16 puertos). El C1300-48MGP-4X sí trae orejas. Hace falta 1, no ' + str(E['rck']) + '.') if E['rck'] != 1 else
@@ -440,7 +444,7 @@ def partidas_comunes(E):
         long_desc='Pasahilos de 19" y 1U para ordenar los latiguillos del rack, Openetics ref. 5526; instalado.'))
     a(P('04', E['o']['panel_lc'], '3d3tt16.04.04', 'ud', 'Bandeja de fibra 19" 1U para LC dúplex (OM4)', E['panel_lc_orig'],
         [('B15', 1), ('MO01', 0.5)], cant=E['panel_lc'], motivo=E['motivo_panel_lc'],
-        long_desc='Bandeja de fibra extraíble 19" y 1U Televés 533152 (24 huecos SC simplex, en los que encajan 24 adaptadores LC dúplex; equivalente al Openetics 50402 de la medición), para fibra OM4, con organizador de empalmes; los adaptadores se miden aparte; instalada.'))
+        long_desc='Bandeja de fibra extraíble 19" y 1U Televés 533152 (24 huecos SC simplex, en los que encajan 24 adaptadores LC dúplex; equivalente al panel Openetics de la medición), para fibra OM4, con organizador de empalmes; los adaptadores se miden aparte; instalada.'))
     a(P('04', E['o']['panel_sc'], '3d3tt16.04.05', 'ud', 'Bandeja de fibra 19" 1U para LC dúplex (monomodo OS2)', E['panel_sc_orig'],
         [('B15', 1), ('MO01', 0.5)], cant=E['panel_sc'],
         titulo_original='PANEL FIBRA ÓPTICA "SC" (12 puertos SC dúplex SM)',
@@ -533,7 +537,7 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         titulo_original='CENTRAL DE GRABACIÓN NVR5432-16P-I (32 canales)',
         motivo=f"Se miden {cams} cámaras ({n_bullet} bullet + {n_d3441} domo 3441 + {n_d5442} domo 5442) y un solo NVR de 32 canales: {cams - 32} cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales: {nvr} ud = {nvr * 64} canales.",
         long_desc='Grabador NVR Dahua DHI-NVR5864-EI2 de 64 canales, 4K, H.265, 8 bahías de disco, 2 HDMI, con analítica; instalado, configurado y funcionando.',
-        nota='El NVR5864-EI2 admite RAID 1 pero no RAID 5. Si la propiedad exige redundancia de grabación (RAID 5/6), el modelo es el NVR5864-XI, unos 900 € más por equipo.'))
+        nota='El NVR5864-EI2 admite RAID 0/1/5/6/10 (ficha de Dahua). Si la propiedad pide RAID 5 o 6, se pierde capacidad útil de grabación y habría que recalcular los discos.'))
     a(P('06', '2.9.1.2', '3d3tt22.01.02', 'ud', 'Disco Seagate SkyHawk 4 TB para videovigilancia', hdd_orig,
         [('C03', 1), ('MO01', 0.1)], cant=hdd,
         titulo_original='HDD SATA 4TB Seagate SATA4000SV35',
@@ -599,9 +603,9 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         [('C18', 1), ('MO01', 0.25)], cant=vdp['cant'], motivo=vdp['motivo']))
     a(P('06', '2.9.1.17', '3d3tt22.01.16', 'ud', 'Servidor rack de 12 núcleos para DSS Pro', 1,
         [('C19', 1), ('C19C', 1), ('C19B', 1), ('MO01', 6)],
-        nota='El kit de raíles para montar el ML110 en el rack está presupuestado en 300 € estimados: confirmar la referencia de HPE y su precio con el distribuidor.',
+        nota='El kit de raíles para montar el ML110 en el rack (HPE P47394-B21) está presupuestado en 300 € estimados; el 09/12/2026 Senetic lo tenía a 335,01 € sin IVA: confirmar el precio con el distribuidor.',
         titulo_original='Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3',
-        motivo='El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y su licencia de Windows Server, que el modelo original traía y el nuevo no. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.',
+        motivo='El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y una licencia de Windows Server, porque el servidor HPE se entrega sin sistema operativo. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.',
         long_desc='Servidor HPE ProLiant ML110 Gen11 (Xeon Silver 4510, 12 núcleos, 32 GB, 8 TB, fuente redundante), montado en rack con kit de raíles, con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.'))
     a(P('06', '2.9.1.18', '3d3tt22.01.17', 'ud', 'Estación cliente Windows 11 Pro para videovigilancia', 1,
         [('C20', 1), ('MO01', 3)],
@@ -734,14 +738,14 @@ def legal(nueva, cobre, fibras, orden_leg=None, orden_cert=None, cert_orig_txt=F
     L = [
         P('05', orden_leg, '3d3tt16.05.02' if orden_leg else None, 'ud', ('OPCIONAL — ' if nueva else '') + 'Legalización de la instalación de voz y datos', None if nueva else 1,
           [('LEG01', 1), ('MO01', 16)], cant=1, nueva=nueva, oculto=nueva, etiqueta=('OPCIONAL · no suma en el total' if nueva else None),
-          motivo=('No figura en la hoja de L5 (X5 sí la mide, 2.3.5.2). La legalización de la red de voz y datos ante Industria es obligatoria en los edificios sujetos al reglamento de ICT (viviendas), no en un hotel: se deja como opcional por si la constructora o la propiedad la piden.' if nueva else None),
+          motivo=('No figura en la hoja de L5 (X5 sí la mide, 2.3.5.2). Se deja como opcional: la legalización ante Industria solo es obligatoria si el edificio está sujeto al reglamento de ICT (por ejemplo, en propiedad horizontal o arrendado más de un año), y eso hay que confirmarlo con la propiedad.' if nueva else None),
           long_desc='Proyecto, visado colegial, presentación y seguimiento ante Industria y entidades colaboradoras, tasas, pruebas reglamentarias y documentación final de obra (planos as-built, protocolos, certificados y garantías).'),
         P('05', orden_cert, '3d3tt16.05.03' if orden_cert else None, 'ud', 'Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra', None if nueva else 1,
           [('MO01', dias * 8), ('MO02', dias * 8)], cant=1, nueva=nueva,
           titulo_original=('Certificación clase E según 2ª revisión ISO/IEC 11801' if cert_orig_txt else None),
           motivo=(f"La medición pide certificar en clase E (Cat.6, 250 MHz) y toda la red es Cat.6A: hay que certificar en clase EA (500 MHz). " if cert_orig_txt else '') +
                  ("L5 no tiene partida de certificación, pero sus tomas se piden «verificadas y certificadas» (2.3.2.4 a 2.3.2.7): la certificación es obligatoria y se valora aquí. " if nueva else '') +
-                 f"Se certifican {cobre} enlaces de cobre y {fibras} fibras, con certificador propio del instalador.",
+                 f"Se certifican {cobre} enlaces de cobre y {fibras // 2} fibras ({fibras} extremos), con certificador propio del instalador.",
           long_desc='Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.'),
     ]
     return L
@@ -803,15 +807,17 @@ def construir(EDIF):
     meses_obra = math.ceil(meses * 2) / 2 + 0.5   # + medio mes de puesta en marcha y remates
     furgos = eq['furgonetas']
     portes = E['portes']
-    resumen_plazo = (f"Mano de obra del presupuesto: {round(h_tec)} h de técnico y {round(h_aux)} h de auxiliar. "
-                     f"Con un equipo de {eq['tecnicos']} técnicos y {eq['auxiliares']} auxiliares (8 h/día, 21 días/mes) son {meses:.1f} meses de trabajo; "
-                     f"se cuentan {meses_obra:.1f} meses con la puesta en marcha y los remates.")
+    dec = lambda x: f"{x:.1f}".replace(".", ",").replace(",0", "") if abs(x - round(x)) < 1e-9 else f"{x:.1f}".replace(".", ",")
+    mil = lambda x: f"{round(x):,}".replace(",", ".")
+    resumen_plazo = (f"Mano de obra del presupuesto: {mil(h_tec)} h de técnico y {mil(h_aux)} h de auxiliar. "
+                     f"Con un equipo de {eq['tecnicos']} técnicos y {eq['auxiliares']} auxiliares (8 h/día, 21 días/mes) son {dec(meses)} meses de trabajo; "
+                     f"se cuentan {dec(meses_obra)} meses con la puesta en marcha y los remates.")
     meses_furgo = furgos * (meses_obra - 0.5) + 0.5   # en el medio mes de remates basta una furgoneta
     for (titulo, clave, cant, ld) in [
             ('Alquiler de furgonetas de obra', 'S03', meses_furgo,
-             f"{furgos} furgonetas de carga mediana en alquiler de larga duración durante {meses_obra - 0.5:.1f} meses y una sola en el medio mes de remates ({meses_furgo:.1f} meses-furgoneta). {resumen_plazo}"),
+             f"{furgos} furgonetas de carga mediana en alquiler de larga duración durante {dec(meses_obra - 0.5)} meses y una sola en el medio mes de remates ({dec(meses_furgo)} meses-furgoneta). {resumen_plazo}"),
             ('Combustible y aparcamiento en Madrid', 'S04', meses_furgo,
-             f"Combustible (unos 1.200 km al mes por furgoneta, una sola obra fija) y aparcamiento regulado (SER), {meses_furgo:.1f} meses-furgoneta. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid."),
+             f"Combustible (unos 1.200 km al mes por furgoneta, una sola obra fija) y aparcamiento regulado (SER), {dec(meses_furgo)} meses-furgoneta. Las furgonetas deben tener al menos etiqueta ambiental B: sin etiqueta no pueden circular por Madrid."),
             ('Portes de material desde distribuidor a obra', 'S05', portes,
              f"{portes} portes de material (envíos de distribuidor a obra y recogidas) a lo largo de la obra.")]:
         m = material(clave)
@@ -832,7 +838,7 @@ def construir(EDIF):
             if r['tipo'] in ('mat', 'maq'):
                 usos[r['codigo']] = usos.get(r['codigo'], 0) + r['rend'] * it['cant']
     grupos = [
-        ('CAPÍTULO 1 · CANALIZACIÓN, TIERRAS Y CABLEADO ELÉCTRICO (SALTOKI)', lambda k: k.startswith('E')),
+        ('CAPÍTULO 1 · CANALIZACIÓN, TIERRAS Y CABLEADO ELÉCTRICO', lambda k: k.startswith('E')),
         ('CAPÍTULO 2 · CABLEADO ESTRUCTURADO, FIBRA Y ARMARIOS', lambda k: k.startswith('B')),
         ('CAPÍTULO 3 · ELECTRÓNICA DE RED, SAI Y SEGURIDAD', lambda k: k.startswith('D')),
         ('CAPÍTULO 4 · CCTV Y VIDEOPORTERO', lambda k: k.startswith('C')),
@@ -843,6 +849,7 @@ def construir(EDIF):
     for clave in ('MO01', 'MO02'):
         m = material(clave)
         dataMaterial.append({'id': clave, 'desc': m['desc'], 'ud': 'h', 'cant': 0, 'precio': m['precio'], 'pvp': m['precio'], 'tipo': 'mo'})
+    en_medicion = {r['codigo'] for it in dataCoste if not it.get('nueva') for r in it['descompuesto']}
     for i, (tit, filtro) in enumerate(grupos):
         claves = [k for k in CAT if filtro(k) and k in usos and not k.startswith('MO')]
         if not claves:
@@ -865,8 +872,18 @@ def construir(EDIF):
             elif k in CAMBIOS:
                 reg['cambio'] = True
                 reg['nombre_original'], reg['motivo_cambio'] = CAMBIOS[k]
+            # el nombre «original» tiene que ser el de la hoja de este edificio; en partidas añadidas no hay original
+            if reg.get('cambio') and k not in en_medicion:
+                for c in ('cambio', 'nombre_original', 'motivo_cambio'):
+                    reg.pop(c, None)
+            if reg.get('cambio') and k in E.get('nombres_originales', {}):
+                reg['nombre_original'] = E['nombres_originales'][k]
             if m['sin_ficha']:
                 reg['sin_ficha'] = m['sin_ficha']
+            if m['web']:
+                reg['web'] = m['web']
+            if m['oferta']:
+                reg['oferta'] = m['oferta']
             dataMaterial.append(reg)
     capitulos = {k: v for k, v in CAPITULOS.items() if any(it['cap'] == k for it in dataCoste)}
     return dataCoste, dataMaterial, capitulos, {'h_tec': h_tec, 'h_aux': h_aux, 'meses': meses_obra, 'furgos': furgos}

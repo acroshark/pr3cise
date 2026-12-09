@@ -45,6 +45,26 @@ def r2(x):
     return float(Decimal(str(round(x, 9))).quantize(Decimal('0.01'), ROUND_HALF_UP))
 
 
+# Comentarios que no salen solos de los datos (filas donde la descripción pide algo
+# que se resuelve de otra forma). Sustituyen al «Se oferta» automático de la fila.
+COMENTARIOS = {
+    ('l5', '2.3.2.8'): 'Se oferta: latiguillo de interior Cat.6A U/UTP LSZH 2 m Openetics 67202 para las tomas interiores; las tomas de exterior llevan su conexión IP67 aparte.',
+    ('x5', '2.3.2.8'): 'Se oferta: latiguillo de interior Cat.6A U/UTP LSZH 2 m Openetics 67202 para las tomas interiores; las tomas de exterior llevan su conexión IP67 aparte.',
+    ('x5', '2.3.2.9'): 'Se oferta: latiguillo de parcheo de interior Cat.6A U/UTP LSZH 1 m Openetics 67201 (lado rack): dentro del rack no hace falta IP67.',
+    ('l5', '2.3.1.8'): 'No incluye caja de empotrar: la caja va en la partida de cada toma.',
+    ('x5', '2.3.1.10'): 'No incluye caja de empotrar: la caja va en la partida de cada toma.',
+    ('l5', '2.9.2.2.1'): 'Se oferta: chasis Ekselans CHR TR, fuente FA 524 KEY y transmoduladores CM 8SH-IP y CM 8TC-IP. La salida IP va integrada en cada transmodulador y el CM 8SH-IP tiene entrada HDMI y USB para un canal propio.',
+    ('x5', '2.9.2.1.2'): 'Se oferta: transmodulador Ekselans CM 8SH-TC con chasis CHR TR y fuente FA 524 KEY (un solo chasis para los 5 transmoduladores del edificio). El multiswitch es el MS QCF 916 de 2.9.2.2.2, con su fuente: no se suministran el MS QC 98 ni la FA 1210.',
+    ('l5', '2.9.2.1.2'): 'Se oferta: cabecera programable Televés T12 con amplificador FM/DAB 509012 (sustituye al FM 508212 y al DAB 509912, que ya no se fabrican), 10 monocanales UHF 509812, fuente conmutada 549812 y cofre mural 5069 para 14 módulos.',
+    ('l5', '2.9.2.1.3'): 'Se oferta: cable coaxial Televés T100plus 214122 libre de halógenos (el T-100 215101 de la medición ya no se fabrica).',
+    ('x5', '2.9.2.1.3'): 'Se oferta: cable coaxial Televés T100plus 214122 libre de halógenos (el T-100 215101 de la medición ya no se fabrica).',
+    ('l5', '2.9.2.1.5'): '',
+    ('x5', '2.9.2.1.5'): '',
+}
+ETL = 'El keystone WP no acredita la certificación ETL que pide la medición: si la DF la exige, se suministra el Openetics 5854 bajo pedido.'
+EXTRA = {('x5', '2.3.2.4'): ETL, ('x5', '2.3.2.5'): ETL, ('x5', '2.3.2.7'): ETL}
+
+
 def corto(texto, maximo=420):
     """Recorta un motivo largo por la última frase completa que quepa."""
     texto = re.sub(r'<[^>]+>', '', texto or '').strip()
@@ -70,6 +90,7 @@ def rellenar(bid):
     fm = 1 + cfg.get('mermas', 0) / 100          # mermas: solo material que se vende por longitud
     fv = (1 + cfg.get('volatilidad', 0) / 100) * (1 + cfg.get('ajuste2023', 0) / 100)
     partidas = d['dataCoste']
+    cambiados = {m['id']: m['desc'] for m in d['dataMaterial'] if m.get('cambio')}
     for it in partidas:
         lin = it.get('mat_lineal', 0)
         coste = (lin * fm + (it['mat'] - lin)) * fv + it['mo']   # igual que la web (costeMaterialPartida)
@@ -79,8 +100,8 @@ def rellenar(bid):
 
     # Reparto del capítulo 10 (transporte, furgonetas y portes) en todas las partidas
     cap10_items = [it for it in partidas if it['cap'] == '10']
-    cap10 = sum(it['_pv'] * it['cant'] for it in cap10_items)
-    base_reparto = sum(it['_pv'] * it['cant'] for it in partidas if not it.get('oculto') and it['cap'] != '10')
+    cap10 = sum(it['_pv_exacto'] * it['cant'] for it in cap10_items)
+    base_reparto = sum(it['_pv_exacto'] * it['cant'] for it in partidas if not it.get('oculto') and it['cap'] != '10')
     reparto = cap10 / base_reparto if base_reparto else 0.0
     pct = f"{reparto * 100:.2f}".replace('.', ',') + ' %'
     for it in partidas:
@@ -131,8 +152,16 @@ def rellenar(bid):
             notas.append(f"No se cobra ({razon}). {motivo[0].upper() + motivo[1:]}")
         else:
             precio = it['_pvr']
-            if it.get('cambio_modelo'):
+            mats = [cambiados[r['codigo']] for r in it['descompuesto'] if r['tipo'] == 'mat' and r['codigo'] in cambiados and r['codigo'] != 'E21']
+            if (bid, orden) in COMENTARIOS:
+                if COMENTARIOS[(bid, orden)]:
+                    notas.append(COMENTARIOS[(bid, orden)])
+            elif mats:
+                notas.append('Se oferta: ' + '; '.join(dict.fromkeys(mats)) + '.')
+            elif it.get('cambio_modelo'):
                 notas.append(f"Se oferta: {it['titulo']}.")
+            if (bid, orden) in EXTRA:
+                notas.append(EXTRA[(bid, orden)])
             if abs(it['cant'] - cant_hoja) > 1e-9:
                 notas.append(f"Medición real: {num(it['cant'])} {it['ud']} (esta hoja indica {num(cant_hoja)}); se certifica lo ejecutado.")
                 medicion_real.append((orden, it, cant_hoja))
@@ -145,12 +174,14 @@ def rellenar(bid):
     general = ("Precios unitarios sin IVA (inversión del sujeto pasivo, art. 84.Uno.2.º f LIVA). "
                f"Incluyen el transporte, las furgonetas de obra y los portes, que no tienen fila en esta hoja ({euros(cap10)}), "
                f"repartidos con un {pct} en todas las partidas. "
-               "Donde la medición real no coincide con la de esta hoja se indica en «Comentarios»: se certificará la obra realmente ejecutada a estos precios unitarios.")
+               "Donde la medición real no coincide con la de esta hoja se indica en «Comentarios»: se certificará la obra realmente ejecutada a estos precios unitarios. "
+               "Donde se oferta otra marca o modelo, se indica en «Comentarios»; el motivo de cada cambio está en el documento de justificación adjunto.")
     actual = ws.cell(primera, 8).value
     ws.cell(primera, 8).value = general + ((' ' + actual) if actual else '')
-    ws['D9'].value = d['info']['referencia']
+    ws['D9'].value = None   # referencia de la oferta: la pone RACON
     ws['D10'].value = HOY
     ws['D10'].number_format = 'dd/mm/yyyy'
+    wb.properties.creator = wb.properties.lastModifiedBy = 'RACON Ingeniería y Servicios Tecnológicos'
     if wb.calculation is not None:
         wb.calculation.fullCalcOnLoad = True
     salida = os.path.join(CLIENTE, f"{bid.upper()} - Solicitud de oferta rellena.xlsx")
@@ -213,7 +244,7 @@ def comparar(res):
         ws.write(fila, 0, 'Partidas añadidas (sin fila en la hoja)', b); fila += 1
         for it, imp in r['sin_fila']:
             ws.write(fila, 1, it['titulo'], wrap); ws.write_number(fila, 3, it['cant'], n2)
-            ws.write_number(fila, 4, it['_pv'], eur); ws.write_number(fila, 5, imp, eur); fila += 1
+            ws.write_number(fila, 4, it['_pvr'], eur); ws.write_number(fila, 5, imp, eur); fila += 1
     wb.close()
     return ruta
 

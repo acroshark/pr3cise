@@ -1034,6 +1034,8 @@ function renderMateriales() {
                     ${item.estimado ? `<div class="text-[10px] text-orange-600 mt-0.5" title="No se ha encontrado tarifa pública: precio estimado de mercado">≈ precio estimado</div>` : ''}
                     ${item.sin_ficha ? `<div class="text-[10px] text-gray-500 mt-0.5">Sin enlace: ${escHtml(item.sin_ficha)}</div>` : ''}
                     ${(item.ref_proveedor || item.proveedor) ? `<div class="text-[10px] text-gray-500 mt-1 font-mono">${item.proveedor ? escHtml(item.proveedor) : ''}${item.ref_proveedor ? ' · ' + window.t('item.refProv') + ' ' + escHtml(item.ref_proveedor) : ''}</div>` : ''}
+                    ${item.web ? `<div class="text-[10px] text-gray-600 mt-0.5">Precio en el enlace el ${escHtml(item.web.fecha)}: ${EUR.format(item.web.precio)}/${escHtml(item.ud || 'ud')} sin IVA${item.web.nota ? ' (' + escHtml(item.web.nota) + ')' : ''}</div>` : ''}
+                    ${item.oferta ? `<div class="text-[10px] text-green-700 mt-0.5">Oferta ${escHtml(item.oferta.fecha)}: <a href="${escHtml(item.oferta.url)}" target="_blank" rel="noopener noreferrer" class="underline hover:text-green-900">${escHtml(item.oferta.proveedor)} · ${EUR.format(item.oferta.precio)}/${escHtml(item.ud || 'ud')} sin IVA</a></div>` : ''}
                 </td>
                 <td class="p-3 text-center text-xs text-gray-500">${item.ud || '-'}</td>
                 <td class="p-3 number text-gray-500">${DEC.format(cantBase)}${editCantBtn}</td>

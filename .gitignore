@@ -49,3 +49,5 @@ presupuestos/*/Presupuesto_*.xlsx
 # Documento de justificación para el cliente (se entrega aparte, no va al repositorio público)
 Justificaci*n de cambios*.docx
 Justificaci*n de cambios*.pdf
+# Excel de respaldo del servidor: no va al repositorio público (la descarga está bloqueada hasta que el cliente pague)
+presupuestos/**/partidas/Presupuesto.xlsx

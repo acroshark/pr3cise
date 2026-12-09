@@ -53,6 +53,7 @@ activas    = [p for p in partidas if not p.get('oculto') and not p.get('eliminad
 apartadas  = [p for p in partidas if p.get('oculto') and not p.get('eliminado')]
 
 wb = xlsxwriter.Workbook(OUTPUT_FILE)
+wb.set_properties({'title': info.get('titulo', 'Presupuesto'), 'author': 'RACON Ingeniería y Servicios Tecnológicos', 'company': 'RACON Ingeniería y Servicios Tecnológicos'})
 
 # ==========================================
 # ESTILOS
@@ -122,7 +123,7 @@ mat_row = {}     # código -> índice de fila (0-based) de la línea del materia
 mo_row = {}
 r = 7
 for m in materiales:
-    if m.get('tipo') == 'mo':
+    if m.get('tipo') == 'mo' or m.get('id') == 'TIT-MO':
         continue
     if m.get('tipo') == 'titulo':
         r += 1
@@ -303,9 +304,9 @@ if notas_tec:
 ws_mat.hide_gridlines(2)
 ws_mat.set_landscape()
 ws_mat.fit_to_pages(1, 0)
-for col, w in zip('ABCDEFGHIJ', [2, 11, 58, 6, 11, 11, 12, 14, 11, 16]):
+for col, w in zip('ABCDEFGHIJKL', [2, 11, 58, 6, 11, 11, 12, 14, 11, 16, 12, 26]):
     ws_mat.set_column(f'{col}:{col}', w)
-ws_mat.merge_range('B2:J2', f"PREVISIÓN DE MATERIALES — {info.get('titulo', '').upper()}", st_h1)
+ws_mat.merge_range('B2:L2', f"PREVISIÓN DE MATERIALES — {info.get('titulo', '').upper()}", st_h1)
 ws_mat.write('G4', "Mermas / desperdicio:", F(bold=True, color='#555', align='right', font_size=9))
 ws_mat.write_number(FILA_MERMA, 7, MERMA, st_m_pct_in)
 ws_mat.write('G5', "Volatilidad / IPC materiales:", F(bold=True, color='#555', align='right', font_size=9))
@@ -313,16 +314,16 @@ ws_mat.write_number(FILA_IPC, 7, IPC, st_m_pct_in)
 ws_mat.write('B4', "Precio neto en amarillo: editable; todo el libro se recalcula.", F(font_size=8, italic=True, color='#7F8C8D'))
 ws_mat.write('B5', "* Modelo cambiado respecto a la medición original (ver comentario en el nombre).", F(font_size=8, italic=True, color='#9A7D0A'))
 
-for i, h in enumerate(['CÓDIGO', 'MATERIAL (enlace al proveedor)', 'UD', 'CANT. BASE', 'CANT. + MERMAS', 'PRECIO NETO', 'IMPORTE', 'PVP REF.', 'PROVEEDOR']):
+for i, h in enumerate(['CÓDIGO', 'MATERIAL (enlace al proveedor)', 'UD', 'CANT. BASE', 'CANT. + MERMAS', 'PRECIO NETO', 'IMPORTE', 'PVP REF.', 'PROVEEDOR', 'PRECIO WEB 09/12', 'OFERTA 09/12 (enlace)']):
     ws_mat.write(6, i + 1, h, st_m_hdr_l if i < 2 else st_m_hdr)
 
 r = 7
 total_cells = []
 for m in materiales:
-    if m.get('tipo') == 'mo':
+    if m.get('tipo') == 'mo' or m.get('id') == 'TIT-MO':
         continue
     if m.get('tipo') == 'titulo':
-        ws_mat.merge_range(r, 1, r, 9, m.get('desc', ''), F(bold=True, bg_color='#EBF5FB', font_color='#1A5276'))
+        ws_mat.merge_range(r, 1, r, 11, m.get('desc', ''), F(bold=True, bg_color='#EBF5FB', font_color='#1A5276'))
         r += 1
         continue
     assert r == mat_row[m['id']], (m['id'], r, mat_row[m['id']])
@@ -355,6 +356,14 @@ for m in materiales:
     if m.get('pvp'):
         ws_mat.write_number(r, 8, m['pvp'], st_m_eur)
     ws_mat.write(r, 9, (m.get('proveedor') or '') + (' · precio estimado' if m.get('estimado') else '') + (f" · {m['sin_ficha']}" if m.get('sin_ficha') else ''), st_m_small)
+    if m.get('web'):
+        ws_mat.write_number(r, 10, m['web']['precio'], st_m_eur)
+        if m['web'].get('nota'):
+            ws_mat.write_comment(r, 10, f"Precio en el enlace el {m['web']['fecha']}: {m['web']['nota']}", {'x_scale': 2})
+    if m.get('oferta'):
+        o = m['oferta']
+        ws_mat.write_url(r, 11, o['url'], st_m_link, string=f"{o['proveedor']} · {o['precio']:,.2f} €".replace(',', 'X').replace('.', ',').replace('X', '.'),
+                         tip=f"Oferta comprobada el {o['fecha']}, sin IVA")
     total_cells.append(f"H{r + 1}")
     ws_mat.set_row(r, alto(nombre, 62, 12, 16))
     r += 1
@@ -383,7 +392,7 @@ if notas_mat:
     for n in notas_mat:
         t = n if isinstance(n, str) else f"{n['titulo']}. {n['texto']}"
         t = "• " + t.replace('<strong>', '').replace('</strong>', '')
-        ws_mat.merge_range(r, 1, r, 9, t, st_nota)
+        ws_mat.merge_range(r, 1, r, 11, t, st_nota)
         ws_mat.set_row(r, alto(t, 130, 12, 20))
         r += 1
 

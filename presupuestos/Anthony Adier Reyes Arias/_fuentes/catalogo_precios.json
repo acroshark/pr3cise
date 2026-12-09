@@ -9,7 +9,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 7.64 con IVA (m)",
   "producto": "Cable cobre desnudo 50 mm² (CCU50)",
   "desc": "Cable de cobre desnudo 50 mm² General Cable CCU50",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 6.31
+  }
  },
  "E02": {
   "pvp": 2.68,
@@ -21,7 +25,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 3.24 con IVA (m)",
   "producto": "Cable flexible RZ1-K 0,6/1 kV 1x16 mm² EXZHELLENT (equivalente libre de halógenos al RV-K 1x16)",
   "desc": "Cable RZ1-K 0,6/1 kV 1x16 mm² General Cable",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2.68
+  }
  },
  "E03": {
   "pvp": 39.24,
@@ -45,7 +53,11 @@
   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
   "estimado": false,
   "nombre_original": "Rejiband 100x100 EZ (clásica)",
-  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 49.39
+  }
  },
  "E05": {
   "pvp": 64.27,
@@ -59,7 +71,11 @@
   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
   "estimado": false,
   "nombre_original": "Rejiband 100x200 EZ (clásica)",
-  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 64.27
+  }
  },
  "E06": {
   "pvp": 84.3,
@@ -73,7 +89,11 @@
   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
   "estimado": false,
   "nombre_original": "Rejiband 100x300 EZ (clásica)",
-  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 84.3
+  }
  },
  "E07": {
   "pvp": 112.43,
@@ -85,7 +105,11 @@
   "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 112.43 sin IVA (m)",
   "producto": "Bandeja de rejilla Rejiband 100x400 EZ (alto 100, ancho 400 mm, tramo 3 m)",
   "desc": "Bandeja de rejilla PEMSA Rejiband 100x400 EZ",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 112.43
+  }
  },
  "E08": {
   "pvp": 135.61,
@@ -99,7 +123,11 @@
   "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x500 EZ",
   "estimado": false,
   "nombre_original": "Rejiband 100x500 EZ (clásica)",
-  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+  "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 135.61
+  }
  },
  "E09": {
   "pvp": 2.97,
@@ -111,7 +139,11 @@
   "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 2.97 sin IVA (ud). Para bandejas de 300 a 500 mm PEMSA recomienda el soporte Omega S-PLUS",
   "producto": "Kit de soporte a techo Rejiband: suspensión central Click EZ M10 + varilla roscada M10 de 1 m + unión Click EZ",
   "desc": "Soporte de suspensión central PEMSA para Rejiband",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2.97
+  }
  },
  "E10": {
   "pvp": 0.87,
@@ -123,7 +155,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 1.05 con IVA (m)",
   "producto": "Cable cobre desnudo 6 mm² (CCU6)",
   "desc": "Cable de cobre desnudo 6 mm² General Cable CCU6",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.87
+  }
  },
  "E11": {
   "pvp": 2.29,
@@ -135,7 +171,11 @@
   "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 2.29 sin IVA (m (rollo 75 m))",
   "producto": "Tubo corrugado flexible ANIPLAS-90 libre de halógenos Ø25, 750 N (reforzado), con guía, gris oscuro",
   "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2.29
+  }
  },
  "E12": {
   "pvp": 0.63,
@@ -147,7 +187,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 0.63 sin IVA (€/ud)",
   "producto": "Caja universal enlazable de empotrar para mecanismos, 1 elemento, 5 entradas Ø25, libre de halógenos",
   "desc": "Caja universal enlazable Solera 6625",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.63
+  }
  },
  "E13": {
   "pvp": 17.41,
@@ -179,7 +223,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 268.72 con IVA (bobina de 250 m)",
   "producto": "Cable coaxial T-100plus LSFH Dca, blanco (Cu 1,13 mm, clase A, 6,6 mm)",
   "desc": "Cable coaxial Televés T100plus 214122 (bobina 250 m)",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.89
+  }
  },
  "E16": {
   "pvp": 1.03,
@@ -191,7 +239,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 1.25 con IVA (ud)",
   "producto": "Conector F de compresión para cable T100",
   "desc": "Conector F de compresión Televés 4104",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.03
+  }
  },
  "E18": {
   "pvp": 0.69,
@@ -205,7 +257,11 @@
   "desc": "Cable bus KNX apantallado 2x2x0,8 FRLSZH LAZSA 9215 (rollo 100 m)",
   "estimado": false,
   "nombre_original": "Manguera apantallada J-H(St)H 2x2x0,6",
-  "motivo_cambio": "Cable bus apantallado 2x2x0,8 libre de halógenos, disponible en Luxtock junto con el resto de cables."
+  "motivo_cambio": "Cable bus apantallado 2x2x0,8 libre de halógenos, disponible en Luxtock junto con el resto de cables.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.69
+  }
  },
  "E19": {
   "pvp": 1.48,
@@ -217,7 +273,11 @@
   "fuente": "Ficha comprobada el 03/12/2026 en Luxtock: 1.79 con IVA (m)",
   "producto": "Cable manguera flexible RZ1-K 0,6/1 kV 3x2,5 mm² EXZHELLENT",
   "desc": "Cable RZ1-K 0,6/1 kV 3G2,5 mm² General Cable",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.48
+  }
  },
  "E20": {
   "pvp": 0.7816,
@@ -231,7 +291,11 @@
   "desc": "Cable Cat.6A U/UTP LSFH Cca Televés 219312 (bobina 500 m)",
   "estimado": false,
   "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP (Openetics 0850C)",
-  "motivo_cambio": "Es el único con clase Cca, la que exige la medición (los anteriores eran Dca), y está en TDT Profesional."
+  "motivo_cambio": "Es de clase Cca, la que exige la medición, y tiene precio público en TDT Profesional.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.78
+  }
  },
  "B08": {
   "pvp": 3.74,
@@ -243,7 +307,11 @@
   "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (tdtprofesional.com), 4.53 con IVA (ud)",
   "producto": "Latiguillo ultra delgado Cat.6A U/UTP LSZH 2 m, modelo Slim Patch, blanco",
   "desc": "Latiguillo Cat.6A U/UTP LSZH 2 m Openetics 67202",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 3.74
+  }
  },
  "B10": {
   "pvp": 2.52,
@@ -254,7 +322,11 @@
   "unidad_precio": "ud",
   "fuente": "TDT Profesional, 3,05 € con IVA dividido entre 1,21; consultado el 03/12/2026, disponible",
   "producto": "Latiguillo Cat.6A/6 U/UTP LSZH 1 m",
-  "desc": "Latiguillo Cat.6A U/UTP LSZH 1 m Openetics 67201 (parcheo en rack)"
+  "desc": "Latiguillo Cat.6A U/UTP LSZH 1 m Openetics 67201 (parcheo en rack)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2.52
+  }
  },
  "B16": {
   "pvp": 21.23,
@@ -265,7 +337,11 @@
   "unidad_precio": "ud",
   "fuente": "TDT Profesional, 25,69 € con IVA dividido entre 1,21; consultado el 03/12/2026, disponible",
   "producto": "Patch panel vacío 19\" 1U 24 puertos UTP/STP slim con etiquetero y sistema de fijación de cables",
-  "desc": "Panel de parcheo 19\" 1U 24 puertos vacío para keystone (Openetics 05614)"
+  "desc": "Panel de parcheo 19\" 1U 24 puertos vacío para keystone (Openetics 05614)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 21.23
+  }
  },
  "B17": {
   "pvp": 6.33,
@@ -275,7 +351,11 @@
   "ref": "5526",
   "unidad_precio": "ud",
   "fuente": "TDT Profesional, 7,66 € con IVA dividido entre 1,21; consultado el 03/12/2026, disponible",
-  "producto": "Panel guía cables horizontal 19\" 1U con 5 liras metálicas"
+  "producto": "Panel guía cables horizontal 19\" 1U con 5 liras metálicas",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 6.33
+  }
  },
  "B18": {
   "pvp": 0.33,
@@ -286,7 +366,11 @@
   "unidad_precio": "ud",
   "fuente": "TDT Profesional, 0,40 € con IVA dividido entre 1,21; consultado el 03/12/2026",
   "producto": "Protector termorretráctil para fusión de fibra óptica de 43 mm",
-  "desc": "Protector de empalme por fusión 43 mm (Televés 232701)"
+  "desc": "Protector de empalme por fusión 43 mm (Televés 232701)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.33
+  }
  },
  "B20": {
   "pvp": 760.0,
@@ -298,7 +382,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026: 848,95 € IVA incl. (701,61 € sin IVA). Se presupuestan 760 €: margen para otra marca si la DF no lo aprueba o no hay existencias para todas las unidades",
   "nombre_original": "Rack 19\" 42U 2000x800x800 Openetics (medición: ref. 4281DPDP)",
-  "motivo_cambio": "El Openetics de 800x800 cuesta 1.230 € sin descuento. El Aiten AI8842 tiene las mismas prestaciones o más (puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta). La línea nombra Openetics sin «o equivalente»: la DF tiene que aprobar el cambio."
+  "motivo_cambio": "El Openetics de 800x800 cuesta 1.230 € sin descuento. El Aiten AI8842 tiene las mismas prestaciones o más (puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta). La línea nombra Openetics sin «o equivalente»: la DF tiene que aprobar el cambio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 701.61
+  }
  },
  "B21": {
   "pvp": 15.91,
@@ -308,7 +396,11 @@
   "ref": "02397",
   "unidad_precio": "ud",
   "fuente": "TDT Profesional, 19,25 € con IVA ('IVA incluido', SKU OPE02397) dividido entre 1,21; consultado el 03/12/2026, disponible",
-  "producto": "PDU regleta eléctrica profesional 19\" 8 tomas schuko con interruptor"
+  "producto": "PDU regleta eléctrica profesional 19\" 8 tomas schuko con interruptor",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 15.91
+  }
  },
  "B27": {
   "pvp": 5.58,
@@ -319,7 +411,11 @@
   "unidad_precio": "ud",
   "fuente": "TDT Profesional, 6,75 € con IVA dividido entre 1,21; consultado el 03/12/2026",
   "producto": "Conector RJ45 macho Cat.6A apantallado tipo Grip, sin herramienta (crimpado por presión al cerrar), AWG 23-26, salida a 180°, reutilizable",
-  "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)"
+  "desc": "Conector RJ45 macho Cat.6A apantallado tipo Grip sin herramienta (Televés 209924)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 5.58
+  }
  },
  "C02": {
   "pvp": 898.48,
@@ -329,7 +425,11 @@
   "ref": "DHI-NVR5864-EI2 (sustituto vigente del NVR5864-EI, descatalogado)",
   "unidad_precio": "ud",
   "fuente": "1.087,16 € IVA incl. (precio habitual 1.672,55 € = 1382.27 € sin IVA)",
-  "producto": "NVR Dahua WizSense 64 canales, 2U, 8 bahías SATA, 2 HDMI 8K/2 VGA, sin PoE"
+  "producto": "NVR Dahua WizSense 64 canales, 2U, 8 bahías SATA, 2 HDMI 8K/2 VGA, sin PoE",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 898.48
+  }
  },
  "C03": {
   "pvp": 156.98,
@@ -339,7 +439,17 @@
   "ref": "ST4000VX016",
   "unidad_precio": "ud",
   "fuente": "189,95 € IVA incl. (PVPR 199,99 €), en stock, consultado 03/12/2026",
-  "producto": "Disco duro Seagate SkyHawk 4 TB 3,5\" SATA 6 Gb/s para videovigilancia (CMR, caché de 256 MB, 180 TB/año)"
+  "producto": "Disco duro Seagate SkyHawk 4 TB 3,5\" SATA 6 Gb/s para videovigilancia (CMR, caché de 256 MB, 180 TB/año)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 156.98
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 151.94,
+   "url": "https://www.senetic.es/product/ST4000VX016"
+  }
  },
  "C04": {
   "pvp": 920.31,
@@ -349,7 +459,11 @@
   "ref": "DH-S5436-24GF8GT4XF (el PFS5936-24GF8GT4XF está descatalogado)",
   "unidad_precio": "ud",
   "fuente": "1.113,57 € IVA incl. (precio habitual 1.713,19 € = 1415.86 € sin IVA)",
-  "producto": "Switch de agregación Dahua L2+ gestionable: 24 SFP 100/1000 + 8 RJ45 GbE + 4 SFP+ 1/10G (sustituto del PFS5936-24GF8GT4XF)"
+  "producto": "Switch de agregación Dahua L2+ gestionable: 24 SFP 100/1000 + 8 RJ45 GbE + 4 SFP+ 1/10G (sustituto del PFS5936-24GF8GT4XF)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 920.31
+  }
  },
  "C05": {
   "pvp": 115.4,
@@ -359,7 +473,11 @@
   "ref": "DH-PFS4226-24ET-360-V3",
   "unidad_precio": "ud",
   "fuente": "139,64 € IVA incl. (precio habitual 214,82 € = 177.54 € sin IVA)",
-  "producto": "Switch PoE Dahua gestionable L2: 24 puertos PoE 10/100 + 2 uplink combo GbE RJ45/SFP, 360 W"
+  "producto": "Switch PoE Dahua gestionable L2: 24 puertos PoE 10/100 + 2 uplink combo GbE RJ45/SFP, 360 W",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 115.4
+  }
  },
  "C06": {
   "pvp": 33.65,
@@ -369,7 +487,17 @@
   "ref": "GSFP-1310T-20-SMF (ref. Dahua 1.0.01.20.10751)",
   "unidad_precio": "ud",
   "fuente": "40,72 € IVA incl. (precio habitual 62,65 € = 51.78 € sin IVA)",
-  "producto": "Módulo SFP BiDi monomodo 1,25 Gbps, 20 km, LC simplex (extremo T: TX 1310 / RX 1550 nm)"
+  "producto": "Módulo SFP BiDi monomodo 1,25 Gbps, 20 km, LC simplex (extremo T: TX 1310 / RX 1550 nm)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 33.65
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 32.9,
+   "url": "https://www.senetic.es/product/GSFP-1310T-20-SMF"
+  }
  },
  "C07": {
   "pvp": 33.65,
@@ -379,7 +507,17 @@
   "ref": "GSFP-1310R-20-SMF (ref. Dahua 1.0.01.20.10750)",
   "unidad_precio": "ud",
   "fuente": "40,72 € IVA incl. (precio habitual 62,65 € = 51.78 € sin IVA)",
-  "producto": "Módulo SFP BiDi monomodo 1,25 Gbps, 20 km, LC simplex (extremo R: TX 1550 / RX 1310 nm)"
+  "producto": "Módulo SFP BiDi monomodo 1,25 Gbps, 20 km, LC simplex (extremo R: TX 1550 / RX 1310 nm)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 33.65
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 32.9,
+   "url": "https://www.senetic.es/product/GSFP-1310R-20-SMF"
+  }
  },
  "C09": {
   "pvp": 161.4,
@@ -389,7 +527,11 @@
   "ref": "DH-IPC-HFW3441TP-ZS-27135-S2 (= IPC-HFW3441T-ZS-S2)",
   "unidad_precio": "ud",
   "fuente": "195,30 € IVA incl. (precio habitual 300,46 € = 248.31 € sin IVA)",
-  "producto": "Cámara IP bullet Dahua WizSense 4 MP, varifocal motorizada 2,7-13,5 mm, IR 60 m, IP67, PoE"
+  "producto": "Cámara IP bullet Dahua WizSense 4 MP, varifocal motorizada 2,7-13,5 mm, IR 60 m, IP67, PoE",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 161.4
+  }
  },
  "C10": {
   "pvp": 168.93,
@@ -399,7 +541,11 @@
   "ref": "DH-IPC-HDBW3441RP-ZS-27135-S2 (= IPC-HDBW3441R-ZS-S2)",
   "unidad_precio": "ud",
   "fuente": "204,40 € IVA incl. (precio habitual 314,45 € = 259.88 € sin IVA)",
-  "producto": "Cámara IP domo antivandálica Dahua WizSense 4 MP, varifocal motorizada 2,7-13,5 mm, IR 40 m, IP67/IK10, PoE"
+  "producto": "Cámara IP domo antivandálica Dahua WizSense 4 MP, varifocal motorizada 2,7-13,5 mm, IR 40 m, IP67/IK10, PoE",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 168.93
+  }
  },
  "C11": {
   "pvp": 258.64,
@@ -413,7 +559,11 @@
   "desc": "Cámara domo Dahua IPC-HDBW5441E-ZE 4 MP WizMind 2,7-13,5 mm",
   "estimado": false,
   "nombre_original": "Domo IP DAHUA IPC-HDBW5442E-ZE",
-  "motivo_cambio": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida) y no tiene precio en tiendas; el IPC-HDBW5441E-ZE es el domo WizMind de 4 MP equivalente."
+  "motivo_cambio": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida) y no tiene precio en tiendas; el IPC-HDBW5441E-ZE es el domo WizMind de 4 MP equivalente.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 258.64
+  }
  },
  "C12": {
   "pvp": 336.55,
@@ -423,7 +573,11 @@
   "ref": "DHI-KTD01L(S) (código Bydemes DAHUA-3223; EAN 6939554920899)",
   "unidad_precio": "ud",
   "fuente": "407,22 € IVA incl. (precio habitual 626,49 € = 517.76 € sin IVA)",
-  "producto": "Kit de videoportero IP de 2 hilos Dahua, montaje en superficie (placa exterior 2 MP + monitor de 7\" + switch de 2 hilos)"
+  "producto": "Kit de videoportero IP de 2 hilos Dahua, montaje en superficie (placa exterior 2 MP + monitor de 7\" + switch de 2 hilos)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 336.55
+  }
  },
  "C13": {
   "pvp": 132.95,
@@ -433,7 +587,17 @@
   "ref": "DHI-VTO2202F-P-S3 (sustituto vigente del VTO2202F-P-S2, descatalogado)",
   "unidad_precio": "ud",
   "fuente": "160,87 € IVA incl. (precio habitual 247,49 € = 204.54 € sin IVA)",
-  "producto": "Placa exterior de videoportero IP/2 hilos Dahua, cámara de 2 MP con gran angular, IP65/IK07, PoE"
+  "producto": "Placa exterior de videoportero IP/2 hilos Dahua, cámara de 2 MP con gran angular, IP65/IK07, PoE",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 132.95
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 118.66,
+   "url": "https://www.senetic.es/product/VTO2202F-P-S3"
+  }
  },
  "C14": {
   "pvp": 15.69,
@@ -443,7 +607,17 @@
   "ref": "VTM115",
   "unidad_precio": "ud",
   "fuente": "18,98 € IVA incl. (precio habitual 29,20 € = 24.13 € sin IVA)",
-  "producto": "Caja de montaje en superficie Dahua para la placa VTO2202F-P"
+  "producto": "Caja de montaje en superficie Dahua para la placa VTO2202F-P",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 15.69
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 9.9,
+   "url": "https://www.senetic.es/product/VTM115"
+  }
  },
  "C15": {
   "pvp": 301.1,
@@ -453,7 +627,11 @@
   "ref": "DSSPRO8-VIDEO-BASE-LICENSE (equivale a DHI-DSSPro8-Video-Base; código USA DSS8PRVB)",
   "unidad_precio": "ud",
   "fuente": "364,33 € IVA incl. (precio habitual 560,51 € = 463.23 € sin IVA)",
-  "producto": "Licencia base de videovigilancia DSS Professional V8 (incluye 16 canales de vídeo)"
+  "producto": "Licencia base de videovigilancia DSS Professional V8 (incluye 16 canales de vídeo)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 301.1
+  }
  },
  "C16": {
   "pvp": 23.46,
@@ -463,7 +641,11 @@
   "ref": "DSSPRO8-VIDEO-CHANNEL-LICENSE (equivale a DHI-DSSPro8-Video-License)",
   "unidad_precio": "ud (1 canal)",
   "fuente": "28,39 € IVA incl. (precio habitual 43,68 € = 36.1 € sin IVA)",
-  "producto": "Licencia DSS Professional V8 de 1 canal de vídeo adicional"
+  "producto": "Licencia DSS Professional V8 de 1 canal de vídeo adicional",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 23.46
+  }
  },
  "C17": {
   "pvp": 150.55,
@@ -473,7 +655,11 @@
   "ref": "DSSPRO8-DOOR-BASE-LICENSE (equivale a DHI-DSSPro8-Door-Base)",
   "unidad_precio": "ud",
   "fuente": "182,17 € IVA incl. (precio habitual 280,26 € = 231.62 € sin IVA)",
-  "producto": "Licencia base de control de accesos DSS Professional V8 (incluye 16 canales de puerta)"
+  "producto": "Licencia base de control de accesos DSS Professional V8 (incluye 16 canales de puerta)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 150.55
+  }
  },
  "C18": {
   "pvp": 17.98,
@@ -483,7 +669,11 @@
   "ref": "DSSPRO8-VDP-DEVICE-LICENSE (equivale a DHI-DSSPro8-VDP-License; código USA DSS8PRVDP)",
   "unidad_precio": "ud (1 dispositivo)",
   "fuente": "21,76 € IVA incl. (precio habitual 33,48 € = 27.67 € sin IVA)",
-  "producto": "Licencia DSS Professional V8 para 1 dispositivo de videoportero (VTO o VTH)"
+  "producto": "Licencia DSS Professional V8 para 1 dispositivo de videoportero (VTO o VTH)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 17.98
+  }
  },
  "C19": {
   "pvp": 4594.21,
@@ -494,7 +684,17 @@
   "desc": "Servidor HPE ProLiant ML110 Gen11, Xeon Silver 4510 (12 núcleos), 32 GB, 8 TB, fuente redundante, montable en rack",
   "estimado": false,
   "fuente": "PcComponentes, 5.558,99 € IVA incl., vendido por PcComponentes (04/12/2026); mismo 10 % de descuento que el servidor anterior",
-  "producto": "Servidor torre convertible a rack HPE ProLiant ML110 Gen11"
+  "producto": "Servidor torre convertible a rack HPE ProLiant ML110 Gen11",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 4594.21
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 3970.95,
+   "url": "https://www.senetic.es/product/P77234-425"
+  }
  },
  "C20": {
   "pvp": 956.71,
@@ -504,7 +704,12 @@
   "ref": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + PNY NVIDIA RTX A400 4 GB con 4 mini DisplayPort y adaptadores a HDMI",
   "unidad_precio": "ud (conjunto PC + tarjeta gráfica)",
   "fuente": "PC 889,00 € IVA incl. (734,71 € sin IVA, vendido por PcComponentes) + tarjeta PNY RTX A400 de 4 salidas y adaptadores, unos 222 € sin IVA (https://www.pccomponentes.com/tarjeta-grafica-pny-rtx-a400-4gb-gddr6-pci-express-x8-low-profile)",
-  "producto": "Puesto cliente: PC PcCom Work (i7-12700, 32 GB, SSD de 1 TB, Windows 11 Pro) + tarjeta gráfica HP NVIDIA T1000 de 4 GB con 4 salidas Mini DisplayPort"
+  "producto": "Puesto cliente: PC PcCom Work (i7-12700, 32 GB, SSD de 1 TB, Windows 11 Pro) + tarjeta gráfica HP NVIDIA T1000 de 4 GB con 4 salidas Mini DisplayPort",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1090.98,
+   "nota": "PC 784,30 € + gráfica PNY RTX A400 306,69 € (PcComponentes)"
+  }
  },
  "C22": {
   "pvp": 154.55,
@@ -514,7 +719,11 @@
   "ref": "DHI-LM32-F200N-B4-V1 (en lugar de LM32-S200, sin precio en España)",
   "unidad_precio": "ud",
   "fuente": "187,01 € IVA incl. (precio habitual 287,71 € = 237.78 € sin IVA), según el listado de búsqueda de Orbita",
-  "producto": "Monitor LED Dahua de 31,5\" Full HD IPS (2 HDMI, VGA, USB, VESA 100x100), sustituto disponible del LM32-S200"
+  "producto": "Monitor LED Dahua de 31,5\" Full HD IPS (2 HDMI, VGA, USB, VESA 100x100), sustituto disponible del LM32-S200",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 154.55
+  }
  },
  "C23": {
   "pvp": 7.36,
@@ -524,7 +733,11 @@
   "ref": "PFB203W-B",
   "unidad_precio": "ud",
   "fuente": "8,90 € IVA incl. (precio habitual 13,70 € = 11.32 € sin IVA)",
-  "producto": "Soporte de pared Dahua para domos, aluminio, negro, carga de 1 kg, paso de cables"
+  "producto": "Soporte de pared Dahua para domos, aluminio, negro, carga de 1 kg, paso de cables",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 7.36
+  }
  },
  "C23B": {
   "pvp": 4.79,
@@ -544,7 +757,17 @@
   "ref": "C1300-48MGP-4X",
   "unidad_precio": "ud",
   "fuente": "PcComponentes 03/12/2026: 2.984,89 € IVA incl. / 1,21. Referencias UE más baratas: Multitronic (FI) 2.151,31 € con IVA 0 % (https://www.multitronic.fi/en/products/4273016/cisco-catalyst-1300-c1300-48mgp-4x---hanterbar-switch--gra), sin stock.",
-  "producto": "Switch Cisco Catalyst 1300 48 puertos PoE+ multigigabit (32x1G + 16x2,5G) con 4x10G SFP+"
+  "producto": "Switch Cisco Catalyst 1300 48 puertos PoE+ multigigabit (32x1G + 16x2,5G) con 4x10G SFP+",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2431.09
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 2329.5,
+   "url": "https://www.senetic.es/product/C1300-48MGP-4X"
+  }
  },
  "D02": {
   "pvp": 1253.0,
@@ -556,7 +779,11 @@
   "fuente": "Ficha comprobada el 03/12/2026: Senetic España (Madrid), 1516.13 con IVA (ud)",
   "producto": "Switch Cisco Catalyst 1300 12 puertos 10G (10x SFP+ + 2x combo cobre/SFP+ 10G)",
   "desc": "Switch Cisco Catalyst C1300-12XS",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1231.02
+  }
  },
  "D02X": {
   "pvp": 2096.0,
@@ -568,7 +795,11 @@
   "fuente": "Ficha comprobada el 09/12/2026: Senetic España, 2.096,00 € sin IVA (2.536,16 € con IVA), 6 ud en stock. Alternativa: Bechtle España 2.122,00 € sin IVA. Mismo descuento de distribuidor que el C1300-12XS.",
   "producto": "Switch Cisco Catalyst 1300 24 puertos 10G SFP+ (1U, 19\", orejas de rack incluidas)",
   "desc": "Switch Cisco Catalyst C1300-24XS",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2096
+  }
  },
  "D03": {
   "pvp": 152.44,
@@ -578,7 +809,11 @@
   "ref": "SFP-10G-SR=",
   "unidad_precio": "ud",
   "fuente": "PcComponentes 03/12/2026: 184,45 € IVA incl. / 1,21. Otros vendedores desde 220,70 €; reacondicionados desde 77,29 €.",
-  "producto": "Transceptor Cisco SFP+ 10GBASE-SR multimodo (original)"
+  "producto": "Transceptor Cisco SFP+ 10GBASE-SR multimodo (original)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 152.44
+  }
  },
  "D04": {
   "pvp": 54.46,
@@ -588,7 +823,17 @@
   "ref": "RCKMNT-CMPCT-1K=",
   "unidad_precio": "ud",
   "fuente": "PcComponentes 03/12/2026: 65,90 € IVA incl. / 1,21. Precio alto: otras tiendas de la UE lo tenían a ~32-34 € sin IVA (Bechtle Irlanda 31,99 €; aio.lv 33,88 €, válido hasta 07/2026), datos de resultados de búsqueda no verificables hoy.",
-  "producto": "Kit de montaje en rack 19\" para switches compactos Cisco C1000/C1200/C1300"
+  "producto": "Kit de montaje en rack 19\" para switches compactos Cisco C1000/C1200/C1300",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 55.55
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 33.26,
+   "url": "https://www.senetic.es/product/RCKMNT-CMPCT-1K="
+  }
  },
  "D05": {
   "pvp": 809.09,
@@ -600,7 +845,17 @@
   "fuente": "Ficha comprobada el 03/12/2026 en PcComponentes: 979.0 con IVA (ud)",
   "producto": "Router MikroTik Cloud Core Router 2116 (12x GbE, 4x SFP+ 10G)",
   "desc": "Router MikroTik CCR2116-12G-4S+",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 816.97
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 769.71,
+   "url": "https://www.senetic.es/product/CCR2116-12G-4S+"
+  }
  },
  "D06": {
   "pvp": 51.64,
@@ -612,7 +867,17 @@
   "fuente": "Ficha comprobada el 03/12/2026 en PcComponentes: 62.48 con IVA (ud)",
   "producto": "Módulo SFP+ MikroTik 10G multimodo 850 nm 300 m LC dúplex",
   "desc": "Módulo MikroTik S+85DLC03D (10G SR multimodo)",
-  "estimado": false
+  "estimado": false,
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 52.11
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Senetic España",
+   "precio": 43.5,
+   "url": "https://www.senetic.es/product/S+85DLC03D"
+  }
  },
  "D07": {
   "pvp": 1076.55,
@@ -622,7 +887,11 @@
   "ref": "SLC-3000-TWIN RT3 (6B4AA000004); el RT2 pedido es 698CA000005",
   "unidad_precio": "ud",
   "fuente": "PcComponentes 03/12/2026: 1.302,63 € IVA incl. / 1,21 (otros vendedores desde 1.292,06 €). No se ha encontrado el SLC-3000-TWIN RT2 a la venta en España: la web de Salicru ya solo lista la serie RT3 (1-3 kVA, FP 1). Saltoki: no aparece ningún SAI Salicru en su buscador.",
-  "producto": "SAI Salicru SLC-3000-TWIN RT3 (sustituto actual del SLC-3000-TWIN RT2), on-line doble conversión, rack 2U/torre"
+  "producto": "SAI Salicru SLC-3000-TWIN RT3 (sustituto actual del SLC-3000-TWIN RT2), on-line doble conversión, rack 2U/torre",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 966.12
+  }
  },
  "D08": {
   "pvp": 2172.73,
@@ -636,7 +905,17 @@
   "desc": "SAI Salicru SLC-10000-TWIN PRO3 (10 kVA / 10 kW)",
   "estimado": false,
   "nombre_original": "SAI Salicru SLC-10000-TWIN PRO2",
-  "motivo_cambio": "La serie PRO2 está descatalogada; el PRO3 es su sucesor y está en PcComponentes."
+  "motivo_cambio": "La serie PRO2 está descatalogada; el PRO3 es su sucesor y está en PcComponentes.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2172.73
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "PcBox",
+   "precio": 2151,
+   "url": "https://www.pcbox.com/6b5ab000005-slc-10000-twin-pro3/p"
+  }
  },
  "D09": {
   "pvp": 258.67,
@@ -646,7 +925,11 @@
   "ref": "663AA002207",
   "unidad_precio": "ud",
   "fuente": "PcComponentes 03/12/2026: 312,99 € IVA incl. / 1,21 (otros vendedores desde 304,75 €). Alternativas en Orbita Digital (IVA incl.): tarjeta SNMP interna SLC TWIN PRO2 4-9 kVA 663AA002237 a 242,36 € (200,30 € sin IVA); SNMP Web Adapter para SLC TWIN PRO2 700-3000 VA 699RO000071 a 450,32 € (372,17 € sin IVA), aparentemente sin stock.",
-  "producto": "Tarjeta SNMP Salicru SNMP Card GX5 CS141MINI (slot inteligente)"
+  "producto": "Tarjeta SNMP Salicru SNMP Card GX5 CS141MINI (slot inteligente)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 255.68
+  }
  },
  "D10": {
   "pvp": 298.33,
@@ -656,7 +939,11 @@
   "ref": "33151.108.BL1 (AJ-HUB2-4G-B)",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: 360,98 € impuestos incluidos / 1,21. Power Planet (oferta Black Week, según resultado de búsqueda): 330,95 € IVA incl. = 273,51 € sin IVA, PVPR 406,95 €.",
-  "producto": "Central de alarma Ajax Hub 2 (4G) negra, Ethernet + 2 SIM 4G, Grado 2"
+  "producto": "Central de alarma Ajax Hub 2 (4G) negra, Ethernet + 2 SIM 4G, Grado 2",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 298.33
+  }
  },
  "D11": {
   "pvp": 112.88,
@@ -666,7 +953,11 @@
   "ref": "26077.83.BL1 (AJ-KEYPADPLUS-B)",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: 136,58 € IVA incl. / 1,21 (listado de búsqueda de la tienda).",
-  "producto": "Teclado inalámbrico Ajax KeyPad Plus negro con lector DESFire"
+  "producto": "Teclado inalámbrico Ajax KeyPad Plus negro con lector DESFire",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 112.88
+  }
  },
  "D12": {
   "pvp": 56.44,
@@ -676,7 +967,11 @@
   "ref": "9996.21.BL1 (AJ-DOORPROTECTPLUS-B)",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: 68,29 € IVA incl. / 1,21 (listado de búsqueda; código 9996.21.BL1 confirmado en la imagen de la ficha).",
-  "producto": "Contacto magnético Ajax DoorProtect Plus negro (con sensor de vibración e inclinación)"
+  "producto": "Contacto magnético Ajax DoorProtect Plus negro (con sensor de vibración e inclinación)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 56.44
+  }
  },
  "D13": {
   "pvp": 61.28,
@@ -686,7 +981,11 @@
   "ref": "5314.09.BL1 (AJ-MOTIONPROTECT-B)",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: 74,15 € impuestos incluidos / 1,21.",
-  "producto": "Detector de movimiento PIR inalámbrico Ajax MotionProtect negro"
+  "producto": "Detector de movimiento PIR inalámbrico Ajax MotionProtect negro",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 61.28
+  }
  },
  "D14": {
   "pvp": 30.64,
@@ -696,7 +995,11 @@
   "ref": "6108.04.BL1 (AJ-SPACECONTROL-B)",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: 37,07 € IVA incl. / 1,21 (listado de búsqueda).",
-  "producto": "Mando a distancia Ajax SpaceControl negro"
+  "producto": "Mando a distancia Ajax SpaceControl negro",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 30.64
+  }
  },
  "D15": {
   "pvp": 122.56,
@@ -706,7 +1009,11 @@
   "ref": "7661.07.BL1 (AJ-STREETSIREN-B)",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: 148,30 € IVA incl. / 1,21 (listado de búsqueda).",
-  "producto": "Sirena exterior inalámbrica Ajax StreetSiren negra"
+  "producto": "Sirena exterior inalámbrica Ajax StreetSiren negra",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 122.56
+  }
  },
  "D16": {
   "pvp": 25.26,
@@ -716,7 +1023,17 @@
   "ref": "23525.90.BL (pack 3) — cotizado como 3x AJ-TAG-B",
   "unidad_precio": "ud",
   "fuente": "Orbita Digital 03/12/2026: AJ-TAG-B a 10,19 € la unidad, impuestos incluidos; 3 x 10,19 = 30,57 € / 1,21 = 25,26 € (precio por conjunto de 3). Pack de 10 (10XAJ-TAG-B): 67,88 € IVA incl. = 56,10 € sin IVA. No se ha encontrado a la venta el pack 23525.90.BL.",
-  "producto": "Llaveros de acceso Ajax Tag negros (equivalente a pack de 3)"
+  "producto": "Llaveros de acceso Ajax Tag negros (equivalente a pack de 3)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 25.26
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Orbita Digital",
+   "precio": 16.83,
+   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/57712-ajax-10xaj-tag-b-pack-de-10-llaveros-de-acceso-sin-contacto.html"
+  }
  },
  "D17": {
   "pvp": 187.07,
@@ -736,7 +1053,11 @@
   "ref": "DHI-NVD0405DU-2I-8K",
   "desc": "Decodificador Dahua NVD0405DU-2I-8K (4 salidas HDMI)",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Orbita Digital (España), 1669.3 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: Orbita Digital (España), 1669.3 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1379.59
+  }
  },
  "B01": {
   "pvp": 5.53,
@@ -748,7 +1069,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 5,53 sin IVA (m). Ficha Legrand: «LSZH sheathing», «Euroclass: Dca s2, d2, a1», armadura de hilos de vidrio",
   "nombre_original": "Manguera 24 fibras monomodo armado metálico OS2 G657A2 (Openetics 05245)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público. El Legrand 032525 que se había puesto tiene cubierta de polietileno (no es libre de halógenos): se cambia por el 032551, libre de halógenos (Dca), con armadura de hilos de vidrio antirroedores en lugar de metálica y fibra G.657A1/G.652D (no hay en el mercado un 24 fibras G.657A2 armado y libre de halógenos con precio público)."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público. Se ofrece el Legrand 032551: libre de halógenos (Dca), con armadura de hilos de vidrio antirroedores en lugar de metálica y fibra G.657A1/G.652D (no hay en el mercado un cable de 24 fibras G.657A2 armado y libre de halógenos con precio público).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 5.53
+  }
  },
  "B02": {
   "pvp": 3.61,
@@ -760,7 +1085,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 3,61 sin IVA (m), bobina de 2000 m; «Cubierta LSZH», «Sin halógenos … Sí», «Dca»; hoja de Legrand: «Strength member: Glass yarns», G.657A1/G.652D",
   "nombre_original": "Manguera 8 fibras monomodo armado metálico OS2 G657A2 (Openetics 05212 / 05242)",
-  "motivo_cambio": "Openetics no lo vende con precio público. No hay cable con armadura metálica y libre de halógenos con precio público: se pone el Legrand 032503, libre de halógenos (Dca), con armadura dieléctrica de hilos de vidrio antirroedores y fibra G.657A1/G.652D."
+  "motivo_cambio": "Openetics no lo vende con precio público. No hay cable con armadura metálica y libre de halógenos con precio público: se pone el Legrand 032503, libre de halógenos (Dca), con armadura dieléctrica de hilos de vidrio antirroedores y fibra G.657A1/G.652D.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 3.61
+  }
  },
  "B03": {
   "pvp": 7.03,
@@ -772,7 +1101,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 7,03 sin IVA (m), bobina de 2000 m; «Cubierta LSZH», «Sin halógenos … Sí», «Dca»; hoja de Legrand: «E-Glass fibre elements», protección antirroedores",
   "nombre_original": "Cable 8 f.o. OM4 interior armado dieléctrico B2ca (Openetics 05152 / 05222)",
-  "motivo_cambio": "Openetics no lo vende con precio público. Equivalente libre de halógenos con armadura dieléctrica de hilos de vidrio (antirroedores). Es de clase Dca: la medición pide B2ca, que solo hay bajo consulta (Gaestopas GF206OM408-B2CA); si la DF la exige, se pide ese."
+  "motivo_cambio": "Openetics no lo vende con precio público. Equivalente libre de halógenos con armadura dieléctrica de hilos de vidrio (antirroedores). Es de clase Dca: la medición pide B2ca, que solo hay bajo consulta (Gaestopas GF206OM408-B2CA); si la DF la exige, se pide ese.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 7.03
+  }
  },
  "B04": {
   "pvp": 5.86,
@@ -784,7 +1117,17 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: PcComponentes (pccomponentes.com), 7.09 con IVA (ud)",
   "nombre_original": "Conector keystone RJ45 Cat.6A UTP tool-less Openetics 5854",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 5.22
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "PcBox",
+   "precio": 3.76,
+   "url": "https://www.pcbox.com/wpc-key-6aup-tl-r-wp-keystone-cat--6a-utp-rj45-hembra--rojo/p"
+  }
  },
  "B06": {
   "pvp": 1.5,
@@ -796,7 +1139,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: Ekanet (ekanet.es, Madrid), 1.5 sin IVA (ud)",
   "nombre_original": "Caja de superficie independiente 45x45 (Openetics)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.5
+  }
  },
  "B07": {
   "pvp": 7.15,
@@ -808,7 +1155,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: Ekanet (ekanet.es, Madrid), 7.15 sin IVA (ud)",
   "nombre_original": "Base RJ45 con placa de montaje y tapón IP67 (caja mural IP66)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 7.15
+  }
  },
  "B09": {
   "pvp": 4.1,
@@ -820,7 +1171,11 @@
   "estimado": false,
   "nombre_original": "Latiguillo RJ45/RJ45 U/UTP Cat.6A IP67 para exteriores 2 m",
   "motivo_cambio": "No hay latiguillo con conectores IP67 a la venta con precio público: se usa latiguillo de exterior y el extremo de la toma se termina con conector de campo y tapa IP67.",
-  "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 4,10 € sin IVA"
+  "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 4,10 € sin IVA",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 4.1
+  }
  },
  "B11": {
   "pvp": 1.65,
@@ -832,7 +1187,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (tdtprofesional.com), 2.0 con IVA (ud)",
   "nombre_original": "Pigtail OS2 LC 1 m (Openetics 50567)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.65
+  }
  },
  "B12": {
   "pvp": 1.38,
@@ -844,7 +1203,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 1.68 con IVA (ud)",
   "nombre_original": "Pigtail OM4 LC/UPC 1 m (Openetics 50575)",
-  "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital (1,5 m en lugar de 1 m)."
+  "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital (1,5 m en lugar de 1 m).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.39
+  }
  },
  "B13": {
   "pvp": 0.4,
@@ -856,7 +1219,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (tdtprofesional.com), 0.48 con IVA (ud)",
   "nombre_original": "Pasamuro OM4 LC dúplex con aletas (Openetics 5493)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.4
+  }
  },
  "B14": {
   "pvp": 0.9,
@@ -868,7 +1235,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (tdtprofesional.com), 1.09 con IVA (ud)",
   "nombre_original": "Pasamuro OS2 LC dúplex con aletas (Openetics 5086)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.9
+  }
  },
  "B15": {
   "pvp": 42.8,
@@ -880,7 +1251,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 51.79 con IVA (ud)",
   "nombre_original": "Panel fibra óptica 19\" 1U (Openetics 50402)",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 42.8
+  }
  },
  "B19": {
   "pvp": 1234.83,
@@ -892,7 +1267,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 123.483,00 €/C = 1.234,83 € sin IVA (ud); se envía montado, con laterales, ruedas y pies. Descuento de instalador estimado (40 %), el mismo que el kit GCR4",
   "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP (puertas perforadas)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público. Se toma la serie VS de Gaestopas porque el kit de unión en batería (GCR4) y las bandejas solo encajan en armarios de esa serie. Diferencia: el VS1 lleva puerta delantera de cristal y trasera ciega, y la medición pide perforadas; si la DF las exige, Gaestopas fabrica el VS3801042 (puertas delantera y trasera perforadas), que hay que pedir al distribuidor."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público. Se toma la serie VS de Gaestopas porque el kit de unión en batería (GCR4) y las bandejas solo encajan en armarios de esa serie. Diferencia: el VS1 lleva puerta delantera de cristal y trasera ciega, y la medición pide perforadas; si la DF las exige, Gaestopas fabrica el VS3801042 (puertas delantera y trasera perforadas), que hay que pedir al distribuidor.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1234.83
+  }
  },
  "B22": {
   "pvp": 0.2642,
@@ -904,7 +1283,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: pccomponentes.com, 15.98 con IVA (envase 50). 13,21 € sin IVA los 50 juegos",
   "nombre_original": "Conjunto de fijación Openetics 2352",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.26
+  }
  },
  "B23": {
   "pvp": 20.3125,
@@ -916,7 +1299,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 13.0 sin IVA (€/bolsa de 2 rollos de 8 m)",
   "nombre_original": "Sistema de autocierre 13 mm rollo 25 m (Openetics 8400)",
-  "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra."
+  "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 13
+  }
  },
  "B24": {
   "pvp": 33.88,
@@ -928,7 +1315,17 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: pccomponentes.com, 40.99 con IVA (ud)",
   "nombre_original": "Bandeja fija 1U para rack de 800 mm (Openetics 2555)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 33.88
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Probyte",
+   "precio": 27.54,
+   "url": "https://www.probyte.com/es/lanberg-ak-1010-b-rack-accessory-rack-shelf-en-90817"
+  }
  },
  "B25": {
   "pvp": 48.153,
@@ -940,7 +1337,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 4.815,30 €/C = 48,15 € sin IVA (ud); «racks VS 1000mm», 4 puntos, 90 kg",
   "nombre_original": "Bandeja regulable con 4 soportes para rack de 1000 mm (Openetics 2553)",
-  "motivo_cambio": "La 2553 ya no está en el catálogo de Openetics. Se pone la bandeja de 4 puntos de la serie VS para fondo 1000 mm, la que encaja en el armario presupuestado (no es regulable en fondo: está hecha a la medida de ese armario)."
+  "motivo_cambio": "La 2553 ya no está en el catálogo de Openetics. Se pone la bandeja de 4 puntos de la serie VS para fondo 1000 mm, la que encaja en el armario presupuestado (no es regulable en fondo: está hecha a la medida de ese armario).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 48.15
+  }
  },
  "B26": {
   "pvp": 15.402,
@@ -952,7 +1353,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 1.540,20 €/C = 15,40 € sin IVA (ud). Descuento de instalador estimado (40 %)",
   "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
-  "motivo_cambio": "La referencia 2560 no existe en los catálogos de Openetics. El GCR4 es el kit de unión de la serie VS de Gaestopas, la de los dos armarios de 800x1000 que se unen («Para unión de armarios SERIE VS de GAESTOPAS»)."
+  "motivo_cambio": "La referencia 2560 no existe en los catálogos de Openetics. El GCR4 es el kit de unión de la serie VS de Gaestopas, la de los dos armarios de 800x1000 que se unen («Para unión de armarios SERIE VS de GAESTOPAS»).",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 15.4
+  }
  },
  "E17": {
   "pvp": 1.9267,
@@ -962,7 +1367,11 @@
   "ref": "LAPP 30017788",
   "desc": "Cable LAPP Unitronic J-H(St)H 4x2x0,8 libre de halógenos",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Letronic (Alemania, UE), 192.67 sin IVA (100 m). Tienda alemana: 192,67 € por 100 m sin IVA"
+  "fuente": "Ficha comprobada el 03/12/2026: Letronic (Alemania, UE), 192.67 sin IVA (100 m). Tienda alemana: 192,67 € por 100 m sin IVA",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.92
+  }
  },
  "T01": {
   "pvp": 61.32,
@@ -970,7 +1379,11 @@
   "url": "https://www.tdtprofesional.com/es/antena-tdt-uhf-470-694mhz-conector-f-17db-lte2-5g-blue-in-de-ekselans-ek013027.html",
   "proveedor": "TDT Profesional",
   "ref": "EK BLUE IN 013027",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 61.32
+  }
  },
  "T02": {
   "pvp": 54.5,
@@ -979,7 +1392,11 @@
   "proveedor": "TDT Profesional",
   "ref": "012003",
   "desc": "Antena combinada FM + DAB Ekselans 012003 (sustituye a las antenas FM y DAB separadas)",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 54.5
+  }
  },
  "T05A": {
   "pvp": 60.28,
@@ -988,7 +1405,11 @@
   "proveedor": "TDT Profesional",
   "ref": "509012",
   "desc": "Amplificador Televés T12 FM/DAB 509012",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 60.28
+  }
  },
  "T05C": {
   "pvp": 80.71,
@@ -996,7 +1417,11 @@
   "url": "https://www.tdtprofesional.com/es/amplificador-monocanal-tdt-para-t03-t12-selectivo-tel509812.html",
   "proveedor": "TDT Profesional",
   "ref": "509812",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 80.71
+  }
  },
  "T05D": {
   "pvp": 81.46,
@@ -1004,7 +1429,11 @@
   "url": "https://www.tdtprofesional.com/es/fuente-de-alimentacion-conmutada-t12.html",
   "proveedor": "TDT Profesional",
   "ref": "549812",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 81.46
+  }
  },
  "T05E": {
   "pvp": 108.17,
@@ -1013,7 +1442,11 @@
   "proveedor": "TDT Profesional",
   "ref": "5069",
   "desc": "Cofre mural Televés 5069 para 1 fuente y 14 módulos T12",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 108.17
+  }
  },
  "T06": {
   "pvp": 279.0,
@@ -1021,7 +1454,11 @@
   "url": "https://www.tdtprofesional.com/es/multiswitch-estrella-final-de-cascada-9ex16s-sat-terr-21db-con-fa-incluida-de-ek-ek090046.html",
   "proveedor": "TDT Profesional",
   "ref": "MS QCF 916 090046",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 279
+  }
  },
  "T08": {
   "pvp": 43.9,
@@ -1031,7 +1468,11 @@
   "ref": "071010",
   "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 43.9 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 43.9 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 43.9
+  }
  },
  "T10": {
   "pvp": 154.0,
@@ -1041,7 +1482,11 @@
   "ref": "080006",
   "desc": "Chasis rack Ekselans CHR TR",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 154.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 154.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 154
+  }
  },
  "T11": {
   "pvp": 534.0,
@@ -1051,7 +1496,11 @@
   "ref": "082045",
   "desc": "Fuente modular Ekselans FA 524 KEY",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 534.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 534.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 534
+  }
  },
  "T12": {
   "pvp": 2553.0,
@@ -1061,7 +1510,11 @@
   "ref": "082255",
   "desc": "Transmodulador Ekselans CM 8SH-TC",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2553.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2553.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2553
+  }
  },
  "T13": {
   "pvp": 2887.0,
@@ -1071,7 +1524,11 @@
   "ref": "082293",
   "desc": "Transmodulador Ekselans CM 8TC-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2887.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2887.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2887
+  }
  },
  "T14": {
   "pvp": 2281.0,
@@ -1081,7 +1538,11 @@
   "ref": "082261",
   "desc": "Transmodulador Ekselans CM 4T CI-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2281.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2281.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2281
+  }
  },
  "T15": {
   "pvp": 2775.0,
@@ -1091,7 +1552,11 @@
   "ref": "082262",
   "desc": "Transmodulador Ekselans CM 8SH-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2775.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2775.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2775
+  }
  },
  "T16": {
   "pvp": 2775.0,
@@ -1101,7 +1566,11 @@
   "ref": "082295",
   "desc": "Transmodulador Ekselans CM 8S 2CI-IP",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2775.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado"
+  "fuente": "Ficha comprobada el 03/12/2026 en Maxim Miranda B2B: 2775.0 sin IVA (ud). PVP sin IVA visible sin sesión; el precio profesional (con cuenta) es más bajo: se aplica un 30 % estimado",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2775
+  }
  },
  "T17": {
   "pvp": 0.47,
@@ -1109,7 +1578,11 @@
   "url": "https://www.tdtprofesional.com/es/conector-f-macho-roscado-con-aletas-y-ring-para-cable-6-6-7-3mm-de-ek-ekcfr6.html",
   "proveedor": "TDT Profesional",
   "ref": "CFR 6 EK 162015",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.47
+  }
  },
  "T18": {
   "pvp": 0.19,
@@ -1121,7 +1594,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 0.23 con IVA (ud)",
   "nombre_original": "Carga terminal F 75 ohm Ekselans CF 2150",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.19
+  }
  },
  "T19": {
   "pvp": 4.21,
@@ -1133,15 +1610,24 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 5.09 con IVA (ud)",
   "nombre_original": "Repartidor 2 salidas Ekselans RF 12",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 4.21
+  }
  },
  "T20A": {
   "pvp": 81.9,
   "descuento": 0.1,
   "url": "https://www.tdtprofesional.com/es/antena-parabolica-82cm-tipo-offset-38-52db-ods-82-1-embalaje-individual-de-ek-ek021047.html",
   "proveedor": "TDT Profesional",
-  "ref": "ODS 82 021048",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "ref": "ODS 82-1 021047 (embalaje individual)",
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-1 (021047)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 81.9
+  }
  },
  "T20B": {
   "pvp": 12.6,
@@ -1153,7 +1639,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 15.25 con IVA (ud)",
   "nombre_original": "Soporte de pared Ekselans SP 40F",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 12.6
+  }
  },
  "T20C": {
   "pvp": 27.8,
@@ -1165,7 +1655,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 33.64 con IVA (ud)",
   "nombre_original": "LNB quattro Ekselans DRO 44 G",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 27.8
+  }
  },
  "T21": {
   "pvp": 7.13,
@@ -1174,7 +1668,11 @@
   "proveedor": "TDT Profesional",
   "ref": "519344",
   "desc": "Derivador de planta Televés 519344, 4 salidas",
-  "fuente": "Precio web sin IVA consultado el 03/12/2026"
+  "fuente": "Precio web sin IVA consultado el 03/12/2026",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 7.13
+  }
  },
  "T23": {
   "pvp": 25.2,
@@ -1186,7 +1684,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 30.49 con IVA (ud)",
   "nombre_original": "Batería Power Sonic PS-12120 12 V 12 Ah",
-  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+  "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 25.2
+  }
  },
  "T24": {
   "pvp": 177.02,
@@ -1198,7 +1700,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 214.2 con IVA (ud)",
   "nombre_original": "Semáforo LED rojo/verde IP65 (medición X5 2.9.6.1)",
-  "motivo_cambio": "Para reducir proveedores: semáforo LED rojo/verde de 230 V de Aprimatic en Orbita Digital. La ficha no indica el grado IP (la medición pide IP65) ni si trae visera y soporte, y figuraba agotado el 04/12/2026: hay que confirmarlo con el distribuidor antes del pedido."
+  "motivo_cambio": "Para reducir proveedores: semáforo LED rojo/verde de 230 V de Aprimatic en Orbita Digital. La ficha no indica el grado IP (la medición pide IP65) ni si trae visera y soporte, y figuraba agotado el 04/12/2026: hay que confirmarlo con el distribuidor antes del pedido.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 177.02
+  }
  },
  "T25": {
   "pvp": 173.9,
@@ -1210,7 +1716,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 210.42 con IVA (ud)",
   "nombre_original": "Cuadro de maniobra y control de semáforos (medición X5 2.9.6.1)",
-  "motivo_cambio": "Para reducir proveedores: placa de control Aprimatic de Orbita Digital («cuadro electrónico de control para 2 semáforos de 2 o 3 colores 220VAC»); se ponen 2 para los 4 semáforos, cada una en una caja estanca IP66 (la medición pide el cuadro en armario estanco). La ficha no detalla la lógica de prioridad ni las entradas de detector, y figuraba agotada el 04/12/2026: confirmarlo con Aprimatic antes del pedido."
+  "motivo_cambio": "Para reducir proveedores: placa de control Aprimatic de Orbita Digital («cuadro electrónico de control para 2 semáforos de 2 o 3 colores 220VAC»); se ponen 2 para los 4 semáforos, cada una en una caja estanca IP66 (la medición pide el cuadro en armario estanco). La ficha no detalla la lógica de prioridad ni las entradas de detector, y figuraba agotada el 04/12/2026: confirmarlo con Aprimatic antes del pedido.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 173.9
+  }
  },
  "T26": {
   "pvp": 115.04,
@@ -1222,7 +1732,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 139.19 con IVA (ud)",
   "nombre_original": "Detector de lazo magnético (medición X5 2.9.6.1)",
-  "motivo_cambio": "Para reducir proveedores: detector JCM disponible en Orbita Digital; la espira va aparte."
+  "motivo_cambio": "Para reducir proveedores: detector JCM disponible en Orbita Digital; la espira va aparte.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 115.03
+  }
  },
  "MO01": {
   "pvp": 30.5,
@@ -1339,7 +1853,17 @@
   "ref": "Sofamel T101420 (cód. Elektra 0119872)",
   "desc": "Pica de tierra Sofamel T101420 Ø14 2 m",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 29.21 sin IVA (€/ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 29.21 sin IVA (€/ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 29.21
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "Ilumitec",
+   "precio": 10.92,
+   "url": "https://www.ilumitec.es/pica-tierra-2-m"
+  }
  },
  "E03G": {
   "pvp": 3.12,
@@ -1349,7 +1873,11 @@
   "ref": "KLK KU-1616 GALV (cód. Elektra 0003951)",
   "desc": "Grapa para pica KLK KU-1616",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 3.12 sin IVA (€/ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 3.12 sin IVA (€/ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 3.12
+  }
  },
  "E03B": {
   "pvp": 35.57,
@@ -1359,7 +1887,11 @@
   "ref": "Famatel 3092 (cód. Elektra 0118325)",
   "desc": "Caja de puente de seccionamiento Famatel 3092",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 35.57 sin IVA (€/ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 35.57 sin IVA (€/ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 35.57
+  }
  },
  "E09B": {
   "pvp": 1.0,
@@ -1379,7 +1911,11 @@
   "ref": "Schneider NU946054 + keystone Cat.6A (cód. Elektra 0648368)",
   "desc": "Carátula RJ45 1 módulo keystone NEW UNICA antracita Schneider NU946054",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 11.38 sin IVA (€/ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Grupo Elektra: 11.38 sin IVA (€/ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 11.38
+  }
  },
  "E13B": {
   "pvp": 1.71,
@@ -1389,7 +1925,17 @@
   "ref": "NU7002 (Cód. Elektra 0648288)",
   "desc": "Bastidor NEW UNICA 1 elemento",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 1.71 sin IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 1.71 sin IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.71
+  },
+  "oferta": {
+   "fecha": "09/12/2026",
+   "proveedor": "GroupSumi",
+   "precio": 0.91,
+   "url": "https://groupsumi.es/electricidad/mecanismos-electricos/mecanismos-schneider/bastidor-universal-de-plastico-zamak-nu7002"
+  }
  },
  "E13C": {
   "pvp": 5.7,
@@ -1399,7 +1945,11 @@
   "ref": "NU600254 (Cód. Elektra 0718678)",
   "desc": "Marco NEW UNICA 1 elemento antracita",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 5.7 sin IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 5.7 sin IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 5.7
+  }
  },
  "E14A": {
   "pvp": 4.76,
@@ -1409,7 +1959,11 @@
   "ref": "TEL5226 (Televés 5226)",
   "desc": "Toma separadora TV+FM/SAT Televés 5226",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 5.76 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en TDT Profesional: 5.76 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 4.76
+  }
  },
  "E14B": {
   "pvp": 5.96,
@@ -1419,7 +1973,11 @@
   "ref": "NU944154 (Cód. Elektra 0648365)",
   "desc": "Carátula R-TV/SAT NEW UNICA antracita",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 5.96 sin IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 5.96 sin IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 5.96
+  }
  },
  "E22": {
   "pvp": 83.78,
@@ -1431,7 +1989,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: Grupo Elektra (catálogo de clientes), 83.78 sin IVA (ud (cartucho 310 ml))",
   "nombre_original": "Masilla intumescente para sellado cortafuegos",
-  "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado."
+  "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 83.78
+  }
  },
  "E23": {
   "pvp": 5.45,
@@ -1453,7 +2015,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: Ekanet (ekanet.es, Madrid), 0.59 sin IVA (ud)",
   "nombre_original": "Frontal 45x45 para 1 RJ45 (Openetics)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.59
+  }
  },
  "B05B": {
   "pvp": 1.63,
@@ -1465,7 +2031,11 @@
   "estimado": false,
   "fuente": "Ficha comprobada el 03/12/2026: Ekanet (ekanet.es, Madrid), 1.63 sin IVA (ud)",
   "nombre_original": "Soporte y marco 45x45 (Openetics)",
-  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+  "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 1.63
+  }
  },
  "B07B": {
   "pvp": 0.79,
@@ -1477,7 +2047,11 @@
   "estimado": false,
   "nombre_original": "Caja mural de superficie IP66-IK08",
   "motivo_cambio": "No hay caja IP66 para RJ45 con precio público; la JSL J80B es IP65/IK08 y el conector que aloja es IP67 (compra mínima 10 uds).",
-  "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 0,79 € sin IVA"
+  "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 0,79 € sin IVA",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 0.79
+  }
  },
  "B09K": {
   "pvp": 2.18,
@@ -1487,7 +2061,11 @@
   "ref": "0880.INDKIT",
   "desc": "Tapa IP67 roscada para conector RJ45",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 2,18 € sin IVA"
+  "fuente": "Ficha comprobada el 03/12/2026: Ekanet, 2,18 € sin IVA",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 2.18
+  }
  },
  "T04A": {
   "pvp": 43.8,
@@ -1497,7 +2075,11 @@
   "ref": "televes-3010",
   "desc": "Mástil Televés 3010 de 3 m Ø45",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 53.0 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 53.0 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 43.8
+  }
  },
  "T04B": {
   "pvp": 35.27,
@@ -1507,7 +2089,11 @@
   "ref": "Televés 3029 (SKU TEL3029)",
   "desc": "Herraje empotrable Televés 3029 para torre 180",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 42.68 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 42.68 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 35.27
+  }
  },
  "T04C": {
   "pvp": 199.74,
@@ -1517,7 +2103,11 @@
   "ref": "Televés 3031 (SKU TEL3031)",
   "desc": "Tramo intermedio 3 m torre 180 Televés 3031",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 241.69 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 241.69 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 199.74
+  }
  },
  "T04D": {
   "pvp": 199.74,
@@ -1527,7 +2117,11 @@
   "ref": "Televés 3032 (SKU TEL3032)",
   "desc": "Tramo superior 3 m torre 180 Televés 3032",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 241.69 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 241.69 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 199.74
+  }
  },
  "T04E": {
   "pvp": 42.77,
@@ -1537,7 +2131,11 @@
   "ref": "Televés 3038 (SKU TEL3038)",
   "desc": "Base fija atornillable torre 180 Televés 3038",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 51.75 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: TDT Profesional (España), 51.75 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 42.77
+  }
  },
  "C19B": {
   "pvp": 702.47,
@@ -1547,7 +2145,11 @@
   "ref": "P73-08338",
   "desc": "Licencia Windows Server 2022 Standard 16 núcleos",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026: PcComponentes (España); vendido y enviado por PcLicencias, 849.99 con IVA (ud)"
+  "fuente": "Ficha comprobada el 03/12/2026: PcComponentes (España); vendido y enviado por PcLicencias, 849.99 con IVA (ud)",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 702.47
+  }
  },
  "T26B": {
   "pvp": 29.66,
@@ -1557,7 +2159,11 @@
   "ref": "JCM DMS-W10",
   "desc": "Espira JCM DMS-W10 precableada de hasta 10 m",
   "estimado": false,
-  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 35,89 € con IVA"
+  "fuente": "Ficha comprobada el 03/12/2026 en Orbita Digital: 35,89 € con IVA",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 29.66
+  }
  },
  "E09C": {
   "pvp": 20.12,
@@ -1568,7 +2174,11 @@
   "desc": "Suspensión Omega S-PLUS GS PEMSA 63022304 para Rejiband de 300 mm",
   "estimado": false,
   "unidad_precio": "ud",
-  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2012.00 €/C = 20.12 € sin IVA (ud), «Ancho 300 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja"
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2012.00 €/C = 20.12 € sin IVA (ud), «Ancho 300 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 20.12
+  }
  },
  "E09D": {
   "pvp": 25.78,
@@ -1579,7 +2189,11 @@
   "desc": "Suspensión Omega S-PLUS GS PEMSA 63022404 para Rejiband de 400 mm",
   "estimado": false,
   "unidad_precio": "ud",
-  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2578.00 €/C = 25.78 € sin IVA (ud), «Ancho 400 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja"
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2578.00 €/C = 25.78 € sin IVA (ud), «Ancho 400 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 25.78
+  }
  },
  "E09E": {
   "pvp": 29.63,
@@ -1590,7 +2204,11 @@
   "desc": "Suspensión Omega S-PLUS GS PEMSA 63022504 para Rejiband de 500 mm",
   "estimado": false,
   "unidad_precio": "ud",
-  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2963.00 €/C = 29.63 € sin IVA (ud), «Ancho 500 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja"
+  "fuente": "Ficha comprobada el 04/12/2026 en Grupo Elektra: 2963.00 €/C = 29.63 € sin IVA (ud), «Ancho 500 mm». PEMSA: una varilla central hasta 300 mm; 400 y 500 con dos. Mismo descuento de tarifa PEMSA que el resto de la bandeja",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 29.63
+  }
  },
  "T25B": {
   "pvp": 65.62,
@@ -1600,17 +2218,24 @@
   "ref": "Bysecur AWB403020",
   "desc": "Caja estanca de ABS IP66 400x300x200 con placa base Bysecur AWB403020",
   "estimado": false,
-  "fuente": "Ficha comprobada el 04/12/2026 en Orbita Digital: 79,40 € con IVA (ud); «IP 66», placa de 235 x 335 mm"
+  "fuente": "Ficha comprobada el 04/12/2026 en Orbita Digital: 79,40 € con IVA (ud); «IP 66», placa de 235 x 335 mm",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 65.62
+  }
  },
  "C19C": {
   "pvp": 300.0,
   "descuento": 0.0,
-  "url": "",
-  "proveedor": "HPE (distribuidor)",
-  "ref": "",
+  "url": "https://www.senetic.es/product/P47394-B21",
+  "proveedor": "Senetic España",
+  "ref": "HPE P47394-B21",
   "desc": "Kit de raíles HPE para montar el ML110 Gen11 en el rack",
   "estimado": true,
-  "sin_ficha": "Precio estimado del kit de conversión a rack de HPE; confirmar la referencia con el distribuidor.",
-  "fuente": "Estimación"
+  "fuente": "Precio estimado; el 09/12/2026 Senetic España vende el kit HPE P47394-B21 a 335,01 € sin IVA.",
+  "web": {
+   "fecha": "09/12/2026",
+   "precio": 335.01
+  }
  }
 }

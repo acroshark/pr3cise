@@ -4,7 +4,7 @@
   "titulo_corto": "L5 Hotel Labastida 5",
   "descripcion": "Telecomunicaciones (canalización, cableado estructurado, fibra y electrónica de red), CCTV, videoportero, intrusión, TV/IPTV y llamada de aseos accesibles de un hotel de 73 habitaciones. Oferta a Constructora San José, obra 281590 Residencia Xaudaró 5 · Hotel Labastida 5 · Domo.",
   "ubicacion": "Calle Labastida 5, Fuencarral-El Pardo (Madrid)",
-  "referencia": "PR3-281590-L5-2026",
+  "referencia": "Obra 281590 · L5",
   "destinatario": "Constructora San José — solicitud de oferta L5 del 27/11/2026",
   "archivo_excel": "Presupuesto_L5_Hotel_Labastida_5.xlsx",
   "logo": "assets/img/logo.png",
@@ -532,7 +532,7 @@
      "precio": 26.0
     }
    ],
-   "longDesc": "Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al Openetics 0850C de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.",
+   "longDesc": "Cable de 4 pares U/UTP Categoría 6A, 500 MHz, 10 Gbps, Televés 219312 (equivalente al cable Openetics de la medición), clase Cca (EN 50575), libre de halógenos; instalado, conexionado, etiquetado, verificado y certificado.",
    "old_id": "2.3.2.3 · 3d3tt16.02.03",
    "cant_original": 9802.4,
    "motivo": "Sin cambio de medición. El título de la constructora dice «650 MHz» y la descripción «500 MHz»: se presupuesta Cat.6A (500 MHz), que es lo que exige la norma."
@@ -811,7 +811,7 @@
    "longDesc": "Latiguillo RJ45/RJ45 U/UTP Cat.6A de 2 m, LSZH, para conectar equipos en las tomas interiores; instalado.",
    "old_id": "2.3.2.8 · 3d3tt16.02.08",
    "cant_original": 294,
-   "motivo": "El texto de la constructora pide latiguillos «para tomas en exteriores, IP20-IP67» para las 294 tomas del edificio, pero la referencia que da (Openetics 67202) es un latiguillo normal de interior y Openetics no fabrica latiguillos IP67. Se presupuesta el de interior para las 271 tomas interiores y uno IP67 para las 23 tomas IP66 de exterior (partida siguiente)."
+   "motivo": "El texto de la constructora pide latiguillos «para tomas en exteriores, IP20-IP67» para las 294 tomas del edificio, pero Openetics no fabrica latiguillos IP67 y las tomas interiores no los necesitan. Se presupuesta el de interior para las 271 tomas interiores y uno IP67 para las 23 tomas IP66 de exterior (partida siguiente)."
   },
   {
    "id": "02.009",
@@ -994,7 +994,7 @@
      "precio": 30.5
     }
    ],
-   "longDesc": "Switch gestionable Cisco C1300-48MGP-4X (48 puertos PoE+ multigigabit y 4 SFP+ 10G), incluso módulo de fibra 10G SFP multimodo; instalado, configurado y funcionando.",
+   "longDesc": "Switch gestionable Cisco C1300-48MGP-4X (48 puertos PoE+: 32 de 1G y 16 multigigabit de 2,5G, y 4 SFP+ 10G), incluso módulo de fibra 10G SFP multimodo; instalado, configurado y funcionando.",
    "old_id": "2.3.3.1 · 3d3tt16.03.01",
    "cant_original": 1
   },
@@ -1232,7 +1232,7 @@
    "longDesc": "SAI on-line doble conversión VFI Salicru SLC-3000-TWIN RT3 (3000 VA / 3000 W, FP 1), rack 2U convertible a torre, entrada y salida monofásica 230 V, baterías AGM, Ethernet de serie y slot para tarjeta SNMP; instalado y funcionando.",
    "old_id": "2.3.3.6 · 3d3tt16.03.07",
    "cant_original": 2,
-   "motivo": "La descripción original dice a la vez «3 kW de potencia activa» y «factor de potencia en salida 0,9», que no casan (con FP 0,9 serían 2,7 kW). La ficha de Salicru da al RT2 3000 VA / 3000 W (FP 1): el «0,9» es un error del texto. Además el RT2 está descatalogado: se presupuesta su sustituto, el SLC-3000-TWIN RT3, con las mismas prestaciones.",
+   "motivo": "La descripción pide a la vez «3 kW de potencia activa» y «factor de potencia en salida 0,9», que no casan (3 kVA × 0,9 = 2,7 kW). El RT2 está descatalogado: se presupuesta su sustituto, el SLC-3000-TWIN RT3 (3 kVA / 3 kW, FP 1), que da los 3 kW.",
    "cambio_modelo": true,
    "titulo_original": "SAI II / II 3 kW - 10min 50 Hz (Salicru SLC 3000 TWIN RT2)"
   },
@@ -1318,7 +1318,7 @@
    "longDesc": "Adaptador SNMP en formato tarjeta para integrar el SAI en la red (IP), con software, cable de configuración, MIB y entradas para sondas de temperatura y humedad.",
    "old_id": "2.3.3.8 · 3d3tt16.03.09",
    "cant_original": 2,
-   "motivo": "Se presupuesta la medición: 2 tarjetas para 3 SAI (2 de 3 kVA y 1 de 10 kVA). Propuesta de mejora: una tercera tarjeta para supervisar por red el tercer SAI."
+   "motivo": "Se presupuesta la medición: 2 tarjetas para 3 SAI (2 de 3 kVA y 1 de 10 kVA). El PRO3 de 10 kVA ya trae Ethernet de serie; una tercera tarjeta solo haría falta si la propiedad quiere los 3 SAI en el mismo sistema SNMP."
   },
   {
    "id": "03.010",
@@ -1555,10 +1555,10 @@
      "precio": 30.5
     }
    ],
-   "longDesc": "Bandeja de fibra extraíble 19\" y 1U Televés 533152 (24 huecos SC simplex, en los que encajan 24 adaptadores LC dúplex; equivalente al Openetics 50402 de la medición), para fibra OM4, con organizador de empalmes; los adaptadores se miden aparte; instalada.",
+   "longDesc": "Bandeja de fibra extraíble 19\" y 1U Televés 533152 (24 huecos SC simplex, en los que encajan 24 adaptadores LC dúplex; equivalente al panel Openetics de la medición), para fibra OM4, con organizador de empalmes; los adaptadores se miden aparte; instalada.",
    "old_id": "2.3.4.4 · 3d3tt16.04.04",
    "cant_original": 2,
-   "motivo": "Las 32 fibras OM4 (2 cables de 8 fibras con sus dos extremos) llegan a 3 racks: hace falta una bandeja en el rack principal y una en cada rack de planta = 3, no 2. (La descripción habla de paneles de 12 puertos, pero la referencia Openetics 50402 admite 24 LC dúplex.)"
+   "motivo": "Los 2 cables OM4 de 8 fibras (16 fibras, 32 extremos) llegan a 3 racks: hace falta una bandeja en el rack principal y una en cada rack de planta = 3, no 2."
   },
   {
    "id": "04.006",
@@ -1825,7 +1825,7 @@
    "longDesc": "Adaptador OM4 LC dúplex con aletas",
    "old_id": "2.3.4.12 · 3d3tt16.04.12",
    "cant_original": 70,
-   "motivo": "Se miden 70 adaptadores dúplex para 32 fibras OM4: bastan 16 (uno por cada par de fibras)."
+   "motivo": "Se miden 70 adaptadores dúplex para 16 fibras OM4 (32 extremos): bastan 16, uno por cada par de extremos."
   },
   {
    "id": "04.014",
@@ -1996,7 +1996,7 @@
     }
    ],
    "longDesc": "Proyecto, visado colegial, presentación y seguimiento ante Industria y entidades colaboradoras, tasas, pruebas reglamentarias y documentación final de obra (planos as-built, protocolos, certificados y garantías).",
-   "motivo": "No figura en la hoja de L5 (X5 sí la mide, 2.3.5.2). La legalización de la red de voz y datos ante Industria es obligatoria en los edificios sujetos al reglamento de ICT (viviendas), no en un hotel: se deja como opcional por si la constructora o la propiedad la piden.",
+   "motivo": "No figura en la hoja de L5 (X5 sí la mide, 2.3.5.2). Se deja como opcional: la legalización ante Industria solo es obligatoria si el edificio está sujeto al reglamento de ICT (por ejemplo, en propiedad horizontal o arrendado más de un año), y eso hay que confirmarlo con la propiedad.",
    "nueva": true,
    "oculto": true,
    "etiqueta_oculto": "OPCIONAL · no suma en el total"
@@ -2030,7 +2030,7 @@
     }
    ],
    "longDesc": "Certificación de todos los enlaces de cobre en clase EA según ISO/IEC 11801 y de la fibra óptica, con certificador propio del instalador, con entrega de informes y del certificado de calibración del equipo.",
-   "motivo": "L5 no tiene partida de certificación, pero sus tomas se piden «verificadas y certificadas» (2.3.2.4 a 2.3.2.7): la certificación es obligatoria y se valora aquí. Se certifican 347 enlaces de cobre y 80 fibras, con certificador propio del instalador.",
+   "motivo": "L5 no tiene partida de certificación, pero sus tomas se piden «verificadas y certificadas» (2.3.2.4 a 2.3.2.7): la certificación es obligatoria y se valora aquí. Se certifican 347 enlaces de cobre y 40 fibras (80 extremos), con certificador propio del instalador.",
    "nueva": true
   },
   {
@@ -2075,7 +2075,7 @@
    "motivo": "Se miden 53 cámaras (4 bullet + 45 domo 3441 + 4 domo 5442) y un solo NVR de 32 canales: 21 cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales: 1 ud = 64 canales.",
    "cambio_modelo": true,
    "titulo_original": "CENTRAL DE GRABACIÓN NVR5432-16P-I (32 canales)",
-   "nota_cliente": "El NVR5864-EI2 admite RAID 1 pero no RAID 5. Si la propiedad exige redundancia de grabación (RAID 5/6), el modelo es el NVR5864-XI, unos 900 € más por equipo."
+   "nota_cliente": "El NVR5864-EI2 admite RAID 0/1/5/6/10 (ficha de Dahua). Si la propiedad pide RAID 5 o 6, se pierde capacidad útil de grabación y habría que recalcular los discos."
   },
   {
    "id": "06.002",
@@ -2726,10 +2726,10 @@
    "longDesc": "Servidor HPE ProLiant ML110 Gen11 (Xeon Silver 4510, 12 núcleos, 32 GB, 8 TB, fuente redundante), montado en rack con kit de raíles, con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.",
    "old_id": "2.9.1.17 · 3d3tt22.01.16",
    "cant_original": 1,
-   "motivo": "El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y su licencia de Windows Server, que el modelo original traía y el nuevo no. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.",
+   "motivo": "El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y una licencia de Windows Server, porque el servidor HPE se entrega sin sistema operativo. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.",
    "cambio_modelo": true,
    "titulo_original": "Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3",
-   "nota_cliente": "El kit de raíles para montar el ML110 en el rack está presupuestado en 300 € estimados: confirmar la referencia de HPE y su precio con el distribuidor."
+   "nota_cliente": "El kit de raíles para montar el ML110 en el rack (HPE P47394-B21) está presupuestado en 300 € estimados; el 09/12/2026 Senetic lo tenía a 335,01 € sin IVA: confirmar el precio con el distribuidor."
   },
   {
    "id": "06.018",
@@ -3550,7 +3550,7 @@
     {
      "tipo": "mat",
      "codigo": "T20A",
-     "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-2",
+     "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-1 (021047)",
      "ud": "ud",
      "rend": 1,
      "precio": 73.71
@@ -4264,7 +4264,7 @@
      "precio": 857.63
     }
    ],
-   "longDesc": "2 furgonetas de carga mediana en alquiler de larga duración durante 1.5 meses y una sola en el medio mes de remates (3.5 meses-furgoneta). Mano de obra del presupuesto: 582 h de técnico y 424 h de auxiliar. Con un equipo de 3 técnicos y 2 auxiliares (8 h/día, 21 días/mes) son 1.3 meses de trabajo; se cuentan 2.0 meses con la puesta en marcha y los remates.",
+   "longDesc": "2 furgonetas de carga mediana en alquiler de larga duración durante 1,5 meses y una sola en el medio mes de remates (3,5 meses-furgoneta). Mano de obra del presupuesto: 582 h de técnico y 424 h de auxiliar. Con un equipo de 3 técnicos y 2 auxiliares (8 h/día, 21 días/mes) son 1,3 meses de trabajo; se cuentan 2 meses con la puesta en marcha y los remates.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4287,7 +4287,7 @@
      "precio": 205.0
     }
    ],
-   "longDesc": "Combustible (unos 1.200 km al mes por furgoneta, una sola obra fija) y aparcamiento regulado (SER), 3.5 meses-furgoneta. Las furgonetas deben tener etiqueta ambiental C o ECO para entrar en la Zona de Bajas Emisiones de Madrid.",
+   "longDesc": "Combustible (unos 1.200 km al mes por furgoneta, una sola obra fija) y aparcamiento regulado (SER), 3,5 meses-furgoneta. Las furgonetas deben tener al menos etiqueta ambiental B: sin etiqueta no pueden circular por Madrid.",
    "nueva": true,
    "motivo": "Partida propia del instalador (no figura en la solicitud): en la oferta a la constructora este coste se reparte dentro de los precios unitarios."
   },
@@ -4345,7 +4345,7 @@
   },
   {
    "id": "TIT-0",
-   "desc": "CAPÍTULO 1 · CANALIZACIÓN, TIERRAS Y CABLEADO ELÉCTRICO (SALTOKI)",
+   "desc": "CAPÍTULO 1 · CANALIZACIÓN, TIERRAS Y CABLEADO ELÉCTRICO",
    "ud": "",
    "cant": 0,
    "precio": 0,
@@ -4362,7 +4362,11 @@
    "tipo": "mat",
    "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/50mm/cable-cobre-desnudo-50-m-m-general-cable-ccu50.html",
    "proveedor": "Luxtock",
-   "ref_proveedor": "CCU50"
+   "ref_proveedor": "CCU50",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 6.31
+   }
   },
   {
    "id": "E02",
@@ -4377,7 +4381,11 @@
    "ref_proveedor": "20302881",
    "cambio": true,
    "nombre_original": "Cable RV-K 0,6/1 kV (línea principal de tierra)",
-   "motivo_cambio": "Hotel y residencia son locales de pública concurrencia (ITC-BT-28): se usa RZ1-K, la versión libre de halógenos del RV-K."
+   "motivo_cambio": "Hotel y residencia son locales de pública concurrencia (ITC-BT-28): se usa RZ1-K, la versión libre de halógenos del RV-K.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2.68
+   }
   },
   {
    "id": "E03A",
@@ -4389,7 +4397,17 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/119872/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Sofamel T101420 (cód. Elektra 0119872)"
+   "ref_proveedor": "Sofamel T101420 (cód. Elektra 0119872)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 29.21
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Ilumitec",
+    "precio": 10.92,
+    "url": "https://www.ilumitec.es/pica-tierra-2-m"
+   }
   },
   {
    "id": "E03G",
@@ -4401,7 +4419,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/003951/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "KLK KU-1616 GALV (cód. Elektra 0003951)"
+   "ref_proveedor": "KLK KU-1616 GALV (cód. Elektra 0003951)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 3.12
+   }
   },
   {
    "id": "E03B",
@@ -4413,7 +4435,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/118325/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Famatel 3092 (cód. Elektra 0118325)"
+   "ref_proveedor": "Famatel 3092 (cód. Elektra 0118325)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 35.57
+   }
   },
   {
    "id": "E04",
@@ -4428,7 +4454,11 @@
    "ref_proveedor": "PEMSA 60513100 (Cód. Elektra 0683560)",
    "cambio": true,
    "nombre_original": "Rejiband 100x100 EZ (clásica)",
-   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 49.39
+   }
   },
   {
    "id": "E05",
@@ -4443,7 +4473,11 @@
    "ref_proveedor": "PEMSA 60513200 (Cód. Elektra 0683562)",
    "cambio": true,
    "nombre_original": "Rejiband 100x200 EZ (clásica)",
-   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 64.27
+   }
   },
   {
    "id": "E06",
@@ -4458,7 +4492,11 @@
    "ref_proveedor": "PEMSA 60513300 (Cód. Elektra 0683563)",
    "cambio": true,
    "nombre_original": "Rejiband 100x300 EZ (clásica)",
-   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click)."
+   "motivo_cambio": "La Rejiband clásica de esa medida no tiene ficha con precio público; se toma la Rejiband RAPIDE de PEMSA (mismas medidas y acabado EZ, unión click).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 84.3
+   }
   },
   {
    "id": "E09",
@@ -4470,7 +4508,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/144974/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "PEMSA 67010046 (Cód. Elektra 0144974)"
+   "ref_proveedor": "PEMSA 67010046 (Cód. Elektra 0144974)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2.97
+   }
   },
   {
    "id": "E09B",
@@ -4495,7 +4537,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285046/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "PEMSA 63022304 (cód. Elektra 0285046)"
+   "ref_proveedor": "PEMSA 63022304 (cód. Elektra 0285046)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 20.12
+   }
   },
   {
    "id": "E10",
@@ -4507,7 +4553,11 @@
    "tipo": "mat",
    "url": "https://www.luxtock.com/cable/cables-especiales/cable-cobre-desnudo/6mm/cable-cobre-desnudo-6-m-m-general-cable-ccu6.html",
    "proveedor": "Luxtock",
-   "ref_proveedor": "CCU6"
+   "ref_proveedor": "CCU6",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.87
+   }
   },
   {
    "id": "E11",
@@ -4519,7 +4569,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/652845/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "TUPERSA 114200025 (Cód. Elektra 0652845)"
+   "ref_proveedor": "TUPERSA 114200025 (Cód. Elektra 0652845)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2.29
+   }
   },
   {
    "id": "E12",
@@ -4531,7 +4585,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/046520/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Solera 6625 (cód. Elektra 0046520)"
+   "ref_proveedor": "Solera 6625 (cód. Elektra 0046520)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.63
+   }
   },
   {
    "id": "E13A",
@@ -4543,7 +4601,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648368/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "Schneider NU946054 + keystone Cat.6A (cód. Elektra 0648368)"
+   "ref_proveedor": "Schneider NU946054 + keystone Cat.6A (cód. Elektra 0648368)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 11.38
+   }
   },
   {
    "id": "E13B",
@@ -4555,7 +4617,17 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648288/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "NU7002 (Cód. Elektra 0648288)"
+   "ref_proveedor": "NU7002 (Cód. Elektra 0648288)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.71
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "GroupSumi",
+    "precio": 0.91,
+    "url": "https://groupsumi.es/electricidad/mecanismos-electricos/mecanismos-schneider/bastidor-universal-de-plastico-zamak-nu7002"
+   }
   },
   {
    "id": "E13C",
@@ -4567,7 +4639,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/718678/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "NU600254 (Cód. Elektra 0718678)"
+   "ref_proveedor": "NU600254 (Cód. Elektra 0718678)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 5.7
+   }
   },
   {
    "id": "E14A",
@@ -4579,7 +4655,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/en/take-tv-fm-sat-final-1-5-db.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "TEL5226 (Televés 5226)"
+   "ref_proveedor": "TEL5226 (Televés 5226)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 4.76
+   }
   },
   {
    "id": "E14B",
@@ -4591,7 +4671,11 @@
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648365/1",
    "proveedor": "Grupo Elektra",
-   "ref_proveedor": "NU944154 (Cód. Elektra 0648365)"
+   "ref_proveedor": "NU944154 (Cód. Elektra 0648365)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 5.96
+   }
   },
   {
    "id": "E15",
@@ -4603,7 +4687,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/en/coaxial-cable-t100plus-class-a-cu-cu-214122-bovine-250m-televes.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "TEL214122C (Televés 214122)"
+   "ref_proveedor": "TEL214122C (Televés 214122)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.89
+   }
   },
   {
    "id": "E16",
@@ -4615,7 +4703,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/en/compression-connector-rg6-t100-televes.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "TEL4104"
+   "ref_proveedor": "TEL4104",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.03
+   }
   },
   {
    "id": "E17",
@@ -4627,7 +4719,11 @@
    "tipo": "mat",
    "url": "https://www.letronic.de/en/products/lapp/unitronic-j-hsth/j-hsthbd-4x2x08",
    "proveedor": "Letronic",
-   "ref_proveedor": "LAPP 30017788"
+   "ref_proveedor": "LAPP 30017788",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.92
+   }
   },
   {
    "id": "E18",
@@ -4642,7 +4738,11 @@
    "ref_proveedor": "LAZSA 9215",
    "cambio": true,
    "nombre_original": "Manguera apantallada J-H(St)H 2x2x0,6",
-   "motivo_cambio": "Cable bus apantallado 2x2x0,8 libre de halógenos, disponible en Luxtock junto con el resto de cables."
+   "motivo_cambio": "Cable bus apantallado 2x2x0,8 libre de halógenos, disponible en Luxtock junto con el resto de cables.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.69
+   }
   },
   {
    "id": "E19",
@@ -4654,7 +4754,11 @@
    "tipo": "mat",
    "url": "https://www.luxtock.com/cable/cbllibre-halog-cpr-rz1-k-06-1kv-3g25-bob-general-cable-20302900.html",
    "proveedor": "Luxtock",
-   "ref_proveedor": "20302900"
+   "ref_proveedor": "20302900",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.48
+   }
   },
   {
    "id": "E20",
@@ -4668,8 +4772,12 @@
    "proveedor": "TDT Profesional",
    "ref_proveedor": "TEL219312C (Televés 219312)",
    "cambio": true,
-   "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP (Openetics 0850C)",
-   "motivo_cambio": "Es el único con clase Cca, la que exige la medición (los anteriores eran Dca), y está en TDT Profesional."
+   "nombre_original": "Cable 4 p LSZH Cat.6A U/UTP (OPENET o equivalente)",
+   "motivo_cambio": "Es de clase Cca, la que exige la medición, y tiene precio público en TDT Profesional.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.78
+   }
   },
   {
    "id": "E21",
@@ -4697,7 +4805,11 @@
    "ref_proveedor": "OBO 7202322 FBA-SP, gama PYROPLUG (Cód. Elektra 0329946)",
    "cambio": true,
    "nombre_original": "Masilla intumescente para sellado cortafuegos",
-   "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado."
+   "motivo_cambio": "Es la masilla ignífuga con ficha y precio público encontrada; hay que confirmar con OBO su clasificación EI para pasos de forjado.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 83.78
+   }
   },
   {
    "id": "TIT-1",
@@ -4720,8 +4832,12 @@
    "proveedor": "Grupo Elektra",
    "ref_proveedor": "Legrand 032551 (cód. Elektra 0653510)",
    "cambio": true,
-   "nombre_original": "Manguera 24 fibras monomodo armado metálico OS2 G657A2 (Openetics 05245)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público. El Legrand 032525 que se había puesto tiene cubierta de polietileno (no es libre de halógenos): se cambia por el 032551, libre de halógenos (Dca), con armadura de hilos de vidrio antirroedores en lugar de metálica y fibra G.657A1/G.652D (no hay en el mercado un 24 fibras G.657A2 armado y libre de halógenos con precio público)."
+   "nombre_original": "Manguera 24 fibras monomodo armado metálico OS2 G657A2 (OPENET)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público. Se ofrece el Legrand 032551: libre de halógenos (Dca), con armadura de hilos de vidrio antirroedores en lugar de metálica y fibra G.657A1/G.652D (no hay en el mercado un cable de 24 fibras G.657A2 armado y libre de halógenos con precio público).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 5.53
+   }
   },
   {
    "id": "B03",
@@ -4735,8 +4851,12 @@
    "proveedor": "Grupo Elektra",
    "ref_proveedor": "Legrand 032544 (cód. Elektra 0653504)",
    "cambio": true,
-   "nombre_original": "Cable 8 f.o. OM4 interior armado dieléctrico B2ca (Openetics 05152 / 05222)",
-   "motivo_cambio": "Openetics no lo vende con precio público. Equivalente libre de halógenos con armadura dieléctrica de hilos de vidrio (antirroedores). Es de clase Dca: la medición pide B2ca, que solo hay bajo consulta (Gaestopas GF206OM408-B2CA); si la DF la exige, se pide ese."
+   "nombre_original": "Cable 8 f.o. OM4 interior, armado dieléctrico, clase B2ca (OPENET o equivalente)",
+   "motivo_cambio": "Openetics no lo vende con precio público. Equivalente libre de halógenos con armadura dieléctrica de hilos de vidrio (antirroedores). Es de clase Dca: la medición pide B2ca, que solo hay bajo consulta (Gaestopas GF206OM408-B2CA); si la DF la exige, se pide ese.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 7.03
+   }
   },
   {
    "id": "B04",
@@ -4750,8 +4870,18 @@
    "proveedor": "PcComponentes",
    "ref_proveedor": "WPC-KEY-6AUP-TL/R (P/N ANEAAA0267, cód. PcComponentes 10902732)",
    "cambio": true,
-   "nombre_original": "Conector keystone RJ45 Cat.6A UTP tool-less Openetics 5854",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "nombre_original": "Base RJ45 UTP Cat.6A 45x45 (OPENET o equivalente)",
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 5.22
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "PcBox",
+    "precio": 3.76,
+    "url": "https://www.pcbox.com/wpc-key-6aup-tl-r-wp-keystone-cat--6a-utp-rj45-hembra--rojo/p"
+   }
   },
   {
    "id": "B05A",
@@ -4766,7 +4896,11 @@
    "ref_proveedor": "0661.M451KB",
    "cambio": true,
    "nombre_original": "Frontal 45x45 para 1 RJ45 (Openetics)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.59
+   }
   },
   {
    "id": "B05B",
@@ -4781,7 +4915,11 @@
    "ref_proveedor": "0661.MS4545",
    "cambio": true,
    "nombre_original": "Soporte y marco 45x45 (Openetics)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.63
+   }
   },
   {
    "id": "B06",
@@ -4796,7 +4934,11 @@
    "ref_proveedor": "0661.A8080B",
    "cambio": true,
    "nombre_original": "Caja de superficie independiente 45x45 (Openetics)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.5
+   }
   },
   {
    "id": "B07",
@@ -4811,7 +4953,11 @@
    "ref_proveedor": "0880.INDCAC",
    "cambio": true,
    "nombre_original": "Base RJ45 con placa de montaje y tapón IP67 (caja mural IP66)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 7.15
+   }
   },
   {
    "id": "B07B",
@@ -4826,7 +4972,11 @@
    "ref_proveedor": "JSL J80B",
    "cambio": true,
    "nombre_original": "Caja mural de superficie IP66-IK08",
-   "motivo_cambio": "No hay caja IP66 para RJ45 con precio público; la JSL J80B es IP65/IK08 y el conector que aloja es IP67 (compra mínima 10 uds)."
+   "motivo_cambio": "No hay caja IP66 para RJ45 con precio público; la JSL J80B es IP65/IK08 y el conector que aloja es IP67 (compra mínima 10 uds).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.79
+   }
   },
   {
    "id": "B08",
@@ -4838,7 +4988,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/latiguillo-utp-cat6a-con-conector-rj45-2m-gris-de-openetics-ope67202.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "OPE67202 (Openetics 67202, EAN 8435571200283)"
+   "ref_proveedor": "OPE67202 (Openetics 67202, EAN 8435571200283)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 3.74
+   }
   },
   {
    "id": "B09",
@@ -4851,9 +5005,10 @@
    "url": "https://ekanet.es/latiguillo-cat6a-barato/3235-latiguillo-cat6a-sftp-exterior-3-mts-negro.html",
    "proveedor": "Ekanet",
    "ref_proveedor": "02EX.ATS03N",
-   "cambio": true,
-   "nombre_original": "Latiguillo RJ45/RJ45 U/UTP Cat.6A IP67 para exteriores 2 m",
-   "motivo_cambio": "No hay latiguillo con conectores IP67 a la venta con precio público: se usa latiguillo de exterior y el extremo de la toma se termina con conector de campo y tapa IP67."
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 4.1
+   }
   },
   {
    "id": "B09K",
@@ -4865,7 +5020,11 @@
    "tipo": "mat",
    "url": "https://ekanet.es/inicio/3196-tapa-ip67-para-rj45-roscada-.html",
    "proveedor": "Ekanet",
-   "ref_proveedor": "0880.INDKIT"
+   "ref_proveedor": "0880.INDKIT",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2.18
+   }
   },
   {
    "id": "B10",
@@ -4877,7 +5036,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/latiguillo-utp-cat6a-6u-lszh-de-1m-en-color-gris-de-openetics-ope67201.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "67201"
+   "ref_proveedor": "67201",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2.52
+   }
   },
   {
    "id": "B11",
@@ -4892,7 +5055,11 @@
    "ref_proveedor": "Televes 230609 (TEL230609)",
    "cambio": true,
    "nombre_original": "Pigtail OS2 LC 1 m (Openetics 50567)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.65
+   }
   },
   {
    "id": "B12",
@@ -4907,7 +5074,11 @@
    "ref_proveedor": "SF-LC-UPC-OM4-0015M-D09-A",
    "cambio": true,
    "nombre_original": "Pigtail OM4 LC/UPC 1 m (Openetics 50575)",
-   "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital (1,5 m en lugar de 1 m)."
+   "motivo_cambio": "Para reducir proveedores: equivalente disponible en Orbita Digital (1,5 m en lugar de 1 m).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1.39
+   }
   },
   {
    "id": "B13",
@@ -4922,7 +5093,11 @@
    "ref_proveedor": "ADALCUPCDXOM4",
    "cambio": true,
    "nombre_original": "Pasamuro OM4 LC dúplex con aletas (Openetics 5493)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.4
+   }
   },
   {
    "id": "B14",
@@ -4935,9 +5110,10 @@
    "url": "https://www.tdtprofesional.com/es/adaptador-fibra-optica-lc-upc-monomodo-duplex-adalcupcdx.html",
    "proveedor": "TDT Profesional",
    "ref_proveedor": "ADALCUPCDX",
-   "cambio": true,
-   "nombre_original": "Pasamuro OS2 LC dúplex con aletas (Openetics 5086)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.9
+   }
   },
   {
    "id": "B15",
@@ -4951,8 +5127,12 @@
    "proveedor": "TDT Profesional",
    "ref_proveedor": "TEL533152",
    "cambio": true,
-   "nombre_original": "Panel fibra óptica 19\" 1U (Openetics 50402)",
-   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex."
+   "nombre_original": "Panel de 12 puertos LC/SC dúplex 19\" 1U con bandeja extraíble (OPENET o equivalente)",
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional; los adaptadores LC dúplex encajan en sus huecos SC simplex.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 42.8
+   }
   },
   {
    "id": "B16",
@@ -4964,7 +5144,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/panel-para-rack-19-vacio-1u-hasta-24-puertos-utp-stp-slim-de-openetics-ope05614.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "05614"
+   "ref_proveedor": "05614",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 21.23
+   }
   },
   {
    "id": "B17",
@@ -4976,7 +5160,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/panel-pasabables-horizontal-con-5-guias-metalicas-de-openetics-ope5526.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "5526"
+   "ref_proveedor": "5526",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 6.33
+   }
   },
   {
    "id": "B18",
@@ -4988,7 +5176,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/protector-para-fusion-de-fibra-optico-43mm-de-televes-tel232701.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "232701"
+   "ref_proveedor": "232701",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.33
+   }
   },
   {
    "id": "B19",
@@ -5003,7 +5195,11 @@
    "ref_proveedor": "Gaestopas VS1801042 (cód. Elektra 0680456)",
    "cambio": true,
    "nombre_original": "Rack 19\" 42U 2000x800x1000 Openetics 4281DPDP (puertas perforadas)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público. Se toma la serie VS de Gaestopas porque el kit de unión en batería (GCR4) y las bandejas solo encajan en armarios de esa serie. Diferencia: el VS1 lleva puerta delantera de cristal y trasera ciega, y la medición pide perforadas; si la DF las exige, Gaestopas fabrica el VS3801042 (puertas delantera y trasera perforadas), que hay que pedir al distribuidor."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público. Se toma la serie VS de Gaestopas porque el kit de unión en batería (GCR4) y las bandejas solo encajan en armarios de esa serie. Diferencia: el VS1 lleva puerta delantera de cristal y trasera ciega, y la medición pide perforadas; si la DF las exige, Gaestopas fabrica el VS3801042 (puertas delantera y trasera perforadas), que hay que pedir al distribuidor.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1234.83
+   }
   },
   {
    "id": "B20",
@@ -5018,7 +5214,11 @@
    "ref_proveedor": "Aiten Data AI8842 (vendedor COLORS IT en PcComponentes)",
    "cambio": true,
    "nombre_original": "Rack 19\" 42U 2000x800x800 Openetics (medición: ref. 4281DPDP)",
-   "motivo_cambio": "El Openetics de 800x800 cuesta 1.230 € sin descuento. El Aiten AI8842 tiene las mismas prestaciones o más (puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta). La línea nombra Openetics sin «o equivalente»: la DF tiene que aprobar el cambio."
+   "motivo_cambio": "El Openetics de 800x800 cuesta 1.230 € sin descuento. El Aiten AI8842 tiene las mismas prestaciones o más (puerta de cristal, trasera perforada, ventiladores, 2 bandejas y regleta). La línea nombra Openetics sin «o equivalente»: la DF tiene que aprobar el cambio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 701.61
+   }
   },
   {
    "id": "B21",
@@ -5030,7 +5230,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/regleta-electrica-profesional-8-tomas-schuko-con-interruptor-de-openetics-ope02397.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "02397"
+   "ref_proveedor": "02397",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 15.91
+   }
   },
   {
    "id": "B22",
@@ -5045,7 +5249,11 @@
    "ref_proveedor": "Lanberg AK-1302-S (cód. artículo PcComponentes 10902478)",
    "cambio": true,
    "nombre_original": "Conjunto de fijación Openetics 2352",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.26
+   }
   },
   {
    "id": "B23",
@@ -5060,7 +5268,11 @@
    "ref_proveedor": "Televés 200101 (cód. Elektra 0705360)",
    "cambio": true,
    "nombre_original": "Sistema de autocierre 13 mm rollo 25 m (Openetics 8400)",
-   "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra."
+   "motivo_cambio": "Para reducir proveedores: equivalente en Grupo Elektra.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 13
+   }
   },
   {
    "id": "B24",
@@ -5075,7 +5287,17 @@
    "ref_proveedor": "Lanberg AK-1010-B (cód. artículo PcComponentes 10898769)",
    "cambio": true,
    "nombre_original": "Bandeja fija 1U para rack de 800 mm (Openetics 2555)",
-   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio."
+   "motivo_cambio": "Openetics no vende esta referencia con precio público; se toma un equivalente con ficha y precio.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 33.88
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Probyte",
+    "precio": 27.54,
+    "url": "https://www.probyte.com/es/lanberg-ak-1010-b-rack-accessory-rack-shelf-en-90817"
+   }
   },
   {
    "id": "B25",
@@ -5090,7 +5312,11 @@
    "ref_proveedor": "Gaestopas BF10VS (cód. Elektra 0721101)",
    "cambio": true,
    "nombre_original": "Bandeja regulable con 4 soportes para rack de 1000 mm (Openetics 2553)",
-   "motivo_cambio": "La 2553 ya no está en el catálogo de Openetics. Se pone la bandeja de 4 puntos de la serie VS para fondo 1000 mm, la que encaja en el armario presupuestado (no es regulable en fondo: está hecha a la medida de ese armario)."
+   "motivo_cambio": "La 2553 ya no está en el catálogo de Openetics. Se pone la bandeja de 4 puntos de la serie VS para fondo 1000 mm, la que encaja en el armario presupuestado (no es regulable en fondo: está hecha a la medida de ese armario).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 48.15
+   }
   },
   {
    "id": "B26",
@@ -5105,7 +5331,11 @@
    "ref_proveedor": "Gaestopas GCR4 (cód. Elektra 0726597)",
    "cambio": true,
    "nombre_original": "Conjunto montaje en batería Smart Rack Pack (Openetics 2560)",
-   "motivo_cambio": "La referencia 2560 no existe en los catálogos de Openetics. El GCR4 es el kit de unión de la serie VS de Gaestopas, la de los dos armarios de 800x1000 que se unen («Para unión de armarios SERIE VS de GAESTOPAS»)."
+   "motivo_cambio": "La referencia 2560 no existe en los catálogos de Openetics. El GCR4 es el kit de unión de la serie VS de Gaestopas, la de los dos armarios de 800x1000 que se unen («Para unión de armarios SERIE VS de GAESTOPAS»).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 15.4
+   }
   },
   {
    "id": "B27",
@@ -5117,7 +5347,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/conector-rj45-macho-tipo-grip-cat6a-televes.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "209924"
+   "ref_proveedor": "209924",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 5.58
+   }
   },
   {
    "id": "TIT-2",
@@ -5138,7 +5372,17 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/conmutador-cisco-catalyst-c1300-48mgp-4x-gestionado-l2-l3-48-puertos-gigabit-poe",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "C1300-48MGP-4X"
+   "ref_proveedor": "C1300-48MGP-4X",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2431.09
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 2329.5,
+    "url": "https://www.senetic.es/product/C1300-48MGP-4X"
+   }
   },
   {
    "id": "D02",
@@ -5150,7 +5394,11 @@
    "tipo": "mat",
    "url": "https://www.senetic.es/product/C1300-12XS",
    "proveedor": "Senetic España",
-   "ref_proveedor": "C1300-12XS (EAN 0889728521598)"
+   "ref_proveedor": "C1300-12XS (EAN 0889728521598)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1231.02
+   }
   },
   {
    "id": "D03",
@@ -5162,7 +5410,11 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/convertidor-de-red-cisco-sfp-10g-sr-10gbps-300-m-fibra-optica-lc-mmf",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "SFP-10G-SR="
+   "ref_proveedor": "SFP-10G-SR=",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 152.44
+   }
   },
   {
    "id": "D04",
@@ -5174,7 +5426,17 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/soporte-de-montaje-en-rack-cisco-rckmnt-cmpct-1k-para-conmutadores-compactos",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "RCKMNT-CMPCT-1K="
+   "ref_proveedor": "RCKMNT-CMPCT-1K=",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 55.55
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 33.26,
+    "url": "https://www.senetic.es/product/RCKMNT-CMPCT-1K="
+   }
   },
   {
    "id": "D05",
@@ -5186,7 +5448,17 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/router-mikrotik-ccr2116-12g-4s-plus-gigabit-ethernet-10-100-1000mbps-4-sfp-plus-ddr4-2000mhz-blanco",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "CCR2116-12G-4S+ (cód. 10883999)"
+   "ref_proveedor": "CCR2116-12G-4S+ (cód. 10883999)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 816.97
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 769.71,
+    "url": "https://www.senetic.es/product/CCR2116-12G-4S+"
+   }
   },
   {
    "id": "D06",
@@ -5198,7 +5470,17 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/mikrotik-s-85dlc03d-red-modulo-transceptor-fibra-optica-10000-mbit-s-sfp-850-nm",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "S+85DLC03D (cód. 10854068)"
+   "ref_proveedor": "S+85DLC03D (cód. 10854068)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 52.11
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 43.5,
+    "url": "https://www.senetic.es/product/S+85DLC03D"
+   }
   },
   {
    "id": "D07",
@@ -5213,7 +5495,11 @@
    "ref_proveedor": "SLC-3000-TWIN RT3 (6B4AA000004); el RT2 pedido es 698CA000005",
    "cambio": true,
    "nombre_original": "SAI Salicru SLC 3000 TWIN RT2",
-   "motivo_cambio": "El RT2 está descatalogado; el SLC-3000-TWIN RT3 es su sustituto (3 kVA / 3 kW, Ethernet de serie)."
+   "motivo_cambio": "El RT2 está descatalogado; el SLC-3000-TWIN RT3 es su sustituto (3 kVA / 3 kW, Ethernet de serie).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 966.12
+   }
   },
   {
    "id": "D08",
@@ -5228,7 +5514,17 @@
    "ref_proveedor": "6B5AB000005 (cód. 10740459)",
    "cambio": true,
    "nombre_original": "SAI Salicru SLC-10000-TWIN PRO2",
-   "motivo_cambio": "La serie PRO2 está descatalogada; el PRO3 es su sucesor y está en PcComponentes."
+   "motivo_cambio": "La serie PRO2 está descatalogada; el PRO3 es su sucesor y está en PcComponentes.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2172.73
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "PcBox",
+    "precio": 2151,
+    "url": "https://www.pcbox.com/6b5ab000005-slc-10000-twin-pro3/p"
+   }
   },
   {
    "id": "D09",
@@ -5240,7 +5536,11 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/salicru-snmp-card-gx5-cs141mini",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "663AA002207"
+   "ref_proveedor": "663AA002207",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 255.68
+   }
   },
   {
    "id": "D10",
@@ -5252,7 +5552,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/36487-ajax-aj-hub2-4g-b-central-de-alarma-profesional-grado-2-comunicacion.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "33151.108.BL1 (AJ-HUB2-4G-B)"
+   "ref_proveedor": "33151.108.BL1 (AJ-HUB2-4G-B)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 298.33
+   }
   },
   {
    "id": "D11",
@@ -5264,7 +5568,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/22735-ajax-aj-keypadplus-b-teclado-independiente-con-lector-rfid-grado-2.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "26077.83.BL1 (AJ-KEYPADPLUS-B)"
+   "ref_proveedor": "26077.83.BL1 (AJ-KEYPADPLUS-B)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 112.88
+   }
   },
   {
    "id": "D12",
@@ -5276,7 +5584,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/detectores/36443-ajax-aj-doorprotectplus-b-contacto-magnetico-puerta-ventana-grado-2-detector.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "9996.21.BL1 (AJ-DOORPROTECTPLUS-B)"
+   "ref_proveedor": "9996.21.BL1 (AJ-DOORPROTECTPLUS-B)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 56.44
+   }
   },
   {
    "id": "D13",
@@ -5288,7 +5600,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/detectores/36448-ajax-aj-motionprotect-b-detector-pir-grado-2-inalambrico-868-mhz-jeweller.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "5314.09.BL1 (AJ-MOTIONPROTECT-B)"
+   "ref_proveedor": "5314.09.BL1 (AJ-MOTIONPROTECT-B)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 61.28
+   }
   },
   {
    "id": "D14",
@@ -5300,7 +5616,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/2921-ajax-aj-spacecontrol-b-mando-a-distancia-grado-2-inalambrico-868-mhz.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "6108.04.BL1 (AJ-SPACECONTROL-B)"
+   "ref_proveedor": "6108.04.BL1 (AJ-SPACECONTROL-B)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 30.64
+   }
   },
   {
    "id": "D15",
@@ -5312,7 +5632,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/6033-ajax-aj-streetsiren-b-sirena-para-exterior-certificado-grado-2.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "7661.07.BL1 (AJ-STREETSIREN-B)"
+   "ref_proveedor": "7661.07.BL1 (AJ-STREETSIREN-B)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 122.56
+   }
   },
   {
    "id": "D16",
@@ -5324,7 +5648,17 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/22742-ajax-aj-tag-b-llavero-de-acceso-sin-contacto-tecnologia-mifare.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "23525.90.BL (pack 3) — cotizado como 3x AJ-TAG-B"
+   "ref_proveedor": "23525.90.BL (pack 3) — cotizado como 3x AJ-TAG-B",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 25.26
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Orbita Digital",
+    "precio": 16.83,
+    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/57712-ajax-10xaj-tag-b-pack-de-10-llaveros-de-acceso-sin-contacto.html"
+   }
   },
   {
    "id": "TIT-3",
@@ -5348,7 +5682,11 @@
    "ref_proveedor": "DHI-NVR5864-EI2 (sustituto vigente del NVR5864-EI, descatalogado)",
    "cambio": true,
    "nombre_original": "NVR Dahua NVR5432-16P-I (32 canales, 16 PoE, 4 discos)",
-   "motivo_cambio": "Un NVR de 32 canales no puede grabar todas las cámaras medidas."
+   "motivo_cambio": "Un NVR de 32 canales no puede grabar todas las cámaras medidas.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 898.48
+   }
   },
   {
    "id": "C03",
@@ -5363,7 +5701,17 @@
    "ref_proveedor": "ST4000VX016",
    "cambio": true,
    "nombre_original": "HDD SATA 4TB Seagate SATA4000SV35 SKYHAWK",
-   "motivo_cambio": "La referencia SATA4000SV35 no existe en el catálogo de Seagate; el SkyHawk de 4 TB es el ST4000VX016."
+   "motivo_cambio": "La referencia SATA4000SV35 no existe en el catálogo de Seagate; el SkyHawk de 4 TB es el ST4000VX016.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 156.98
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 151.94,
+    "url": "https://www.senetic.es/product/ST4000VX016"
+   }
   },
   {
    "id": "C04",
@@ -5378,7 +5726,11 @@
    "ref_proveedor": "DH-S5436-24GF8GT4XF (el PFS5936-24GF8GT4XF está descatalogado)",
    "cambio": true,
    "nombre_original": "Switch Dahua PFS5936-24GF8GT4XF",
-   "motivo_cambio": "Modelo descatalogado; el S5436-24GF8GT4XF es su sustituto con los mismos puertos."
+   "motivo_cambio": "Modelo descatalogado; el S5436-24GF8GT4XF es su sustituto con los mismos puertos.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 920.31
+   }
   },
   {
    "id": "C05",
@@ -5393,7 +5745,11 @@
    "ref_proveedor": "DH-PFS4226-24ET-360-V3",
    "cambio": true,
    "nombre_original": "Switch PoE Dahua PFS4226-24ET-360",
-   "motivo_cambio": "Versión vigente del mismo modelo (-V3)."
+   "motivo_cambio": "Versión vigente del mismo modelo (-V3).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 115.4
+   }
   },
   {
    "id": "C06",
@@ -5405,7 +5761,17 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/network-telephony/transceivers-converters/34591-dahua-gsfp-1310t-20-smf-sfp-singlemode-sm-lc-125gbps-20km.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "GSFP-1310T-20-SMF (ref. Dahua 1.0.01.20.10751)"
+   "ref_proveedor": "GSFP-1310T-20-SMF (ref. Dahua 1.0.01.20.10751)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 33.65
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 32.9,
+    "url": "https://www.senetic.es/product/GSFP-1310T-20-SMF"
+   }
   },
   {
    "id": "C07",
@@ -5417,7 +5783,17 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/network-telephony/transceivers-converters/34989-dahua-gsfp-1310r-20-smf-sfp-singlemode-sm-lc-125gbps-20km.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "GSFP-1310R-20-SMF (ref. Dahua 1.0.01.20.10750)"
+   "ref_proveedor": "GSFP-1310R-20-SMF (ref. Dahua 1.0.01.20.10750)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 33.65
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 32.9,
+    "url": "https://www.senetic.es/product/GSFP-1310R-20-SMF"
+   }
   },
   {
    "id": "C09",
@@ -5429,7 +5805,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-ip/ip-cameras/bullet/37470-dh-ipc-hfw3441tp-zs-27135-s2.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DH-IPC-HFW3441TP-ZS-27135-S2 (= IPC-HFW3441T-ZS-S2)"
+   "ref_proveedor": "DH-IPC-HFW3441TP-ZS-27135-S2 (= IPC-HFW3441T-ZS-S2)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 161.4
+   }
   },
   {
    "id": "C10",
@@ -5441,7 +5821,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-ip/ip-cameras/domo/37475-dh-ipc-hdbw3441rp-zs-27135-s2.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DH-IPC-HDBW3441RP-ZS-27135-S2 (= IPC-HDBW3441R-ZS-S2)"
+   "ref_proveedor": "DH-IPC-HDBW3441RP-ZS-27135-S2 (= IPC-HDBW3441R-ZS-S2)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 168.93
+   }
   },
   {
    "id": "C11",
@@ -5456,7 +5840,11 @@
    "ref_proveedor": "IPC-HDBW5441E-ZE-HDMI-27135",
    "cambio": true,
    "nombre_original": "Domo IP DAHUA IPC-HDBW5442E-ZE",
-   "motivo_cambio": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida) y no tiene precio en tiendas; el IPC-HDBW5441E-ZE es el domo WizMind de 4 MP equivalente."
+   "motivo_cambio": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida) y no tiene precio en tiendas; el IPC-HDBW5441E-ZE es el domo WizMind de 4 MP equivalente.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 258.64
+   }
   },
   {
    "id": "C12",
@@ -5468,7 +5856,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/video-porters/video-intercoms/kits/31097-dhi-ktd01ls.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DHI-KTD01L(S) (código Bydemes DAHUA-3223; EAN 6939554920899)"
+   "ref_proveedor": "DHI-KTD01L(S) (código Bydemes DAHUA-3223; EAN 6939554920899)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 336.55
+   }
   },
   {
    "id": "C13",
@@ -5483,7 +5875,17 @@
    "ref_proveedor": "DHI-VTO2202F-P-S3 (sustituto vigente del VTO2202F-P-S2, descatalogado)",
    "cambio": true,
    "nombre_original": "Estación exterior Dahua VTO2202F-P-S2",
-   "motivo_cambio": "Sustituida por la versión S3, que no trae caja de superficie (va en la partida VTM115)."
+   "motivo_cambio": "Sustituida por la versión S3, que no trae caja de superficie (va en la partida VTM115).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 132.95
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 118.66,
+    "url": "https://www.senetic.es/product/VTO2202F-P-S3"
+   }
   },
   {
    "id": "C14",
@@ -5495,7 +5897,17 @@
    "tipo": "mat",
    "url": "https://orbitadigital.com/es/seguridad/videoporteros/dahua/17542-vtm115.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "VTM115"
+   "ref_proveedor": "VTM115",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 15.69
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 9.9,
+    "url": "https://www.senetic.es/product/VTM115"
+   }
   },
   {
    "id": "C15",
@@ -5507,7 +5919,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-ip/analitica-de-video/licenses/51290-dahua-dsspro8-video-base-license-software-base-dss-professional.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DSSPRO8-VIDEO-BASE-LICENSE (equivale a DHI-DSSPro8-Video-Base; código USA DSS8PRVB)"
+   "ref_proveedor": "DSSPRO8-VIDEO-BASE-LICENSE (equivale a DHI-DSSPro8-Video-Base; código USA DSS8PRVB)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 301.1
+   }
   },
   {
    "id": "C16",
@@ -5519,7 +5935,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-ip/analitica-de-video/licenses/51270-dahua-dsspro8-video-channel-license-dss-professional-v8-license.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DSSPRO8-VIDEO-CHANNEL-LICENSE (equivale a DHI-DSSPro8-Video-License)"
+   "ref_proveedor": "DSSPRO8-VIDEO-CHANNEL-LICENSE (equivale a DHI-DSSPro8-Video-License)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 23.46
+   }
   },
   {
    "id": "C17",
@@ -5531,7 +5951,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-ip/analitica-de-video/licenses/51291-dahua-dsspro8-door-base-license-base-software-dss-professional.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DSSPRO8-DOOR-BASE-LICENSE (equivale a DHI-DSSPro8-Door-Base)"
+   "ref_proveedor": "DSSPRO8-DOOR-BASE-LICENSE (equivale a DHI-DSSPro8-Door-Base)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 150.55
+   }
   },
   {
    "id": "C18",
@@ -5543,7 +5967,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-ip/analitica-de-video/licenses/51272-dahua-dsspro8-vdp-device-license-dss-professional-v8-license-for.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "DSSPRO8-VDP-DEVICE-LICENSE (equivale a DHI-DSSPro8-VDP-License; código USA DSS8PRVDP)"
+   "ref_proveedor": "DSSPRO8-VDP-DEVICE-LICENSE (equivale a DHI-DSSPro8-VDP-License; código USA DSS8PRVDP)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 17.98
+   }
   },
   {
    "id": "C19",
@@ -5558,7 +5986,17 @@
    "ref_proveedor": "HPE ProLiant ML110 Gen11 Xeon Silver 4510 32GB 8TB 2x1000W Rackable",
    "cambio": true,
    "nombre_original": "Servidor 4U 12 cores marca DAHUA modelo ADVANCE-SERVER-R3",
-   "motivo_cambio": "El ADVANCE-SERVER-R3 ya no se fabrica (plataforma i7 de 6.ª generación con Windows 10). Se cambia por un servidor actual de 12 núcleos montado en rack."
+   "motivo_cambio": "El ADVANCE-SERVER-R3 ya no se fabrica. Se cambia por un servidor actual de 12 núcleos montado en rack.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 4594.21
+   },
+   "oferta": {
+    "fecha": "09/12/2026",
+    "proveedor": "Senetic España",
+    "precio": 3970.95,
+    "url": "https://www.senetic.es/product/P77234-425"
+   }
   },
   {
    "id": "C19C",
@@ -5568,10 +6006,14 @@
    "precio": 300.0,
    "pvp": 300.0,
    "tipo": "mat",
-   "url": "",
-   "proveedor": "HPE (distribuidor)",
+   "url": "https://www.senetic.es/product/P47394-B21",
+   "proveedor": "Senetic España",
+   "ref_proveedor": "HPE P47394-B21",
    "estimado": true,
-   "sin_ficha": "Precio estimado del kit de conversión a rack de HPE; confirmar la referencia con el distribuidor."
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 335.01
+   }
   },
   {
    "id": "C19B",
@@ -5583,7 +6025,11 @@
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/sistema-operativo-microsoft-windows-server-standard-2022-16core-x64-espanol-dvd",
    "proveedor": "PcComponentes",
-   "ref_proveedor": "P73-08338"
+   "ref_proveedor": "P73-08338",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 702.47
+   }
   },
   {
    "id": "C20",
@@ -5598,7 +6044,12 @@
    "ref_proveedor": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + PNY NVIDIA RTX A400 4 GB con 4 mini DisplayPort y adaptadores a HDMI",
    "cambio": true,
    "nombre_original": "Estación cliente Windows 10 PRO con 4 monitores",
-   "motivo_cambio": "Windows 10 está fuera de soporte desde octubre de 2025."
+   "motivo_cambio": "Windows 10 está fuera de soporte desde octubre de 2025.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1090.98,
+    "nota": "PC 784,30 € + gráfica PNY RTX A400 306,69 € (PcComponentes)"
+   }
   },
   {
    "id": "C21",
@@ -5613,7 +6064,11 @@
    "ref_proveedor": "DHI-NVD0405DU-2I-8K",
    "cambio": true,
    "nombre_original": "Decodificador Dahua NVD1805DH-4I-4K",
-   "motivo_cambio": "El NVD1805DH-4I-4K es un decodificador de 18 salidas HDMI para videowall y solo hay 4 monitores; además no tiene precio en Europa. El NVD0405DU-2I-8K da 4 salidas."
+   "motivo_cambio": "El NVD1805DH-4I-4K es un decodificador de 18 salidas HDMI para videowall y solo hay 4 monitores; además no tiene precio en Europa. El NVD0405DU-2I-8K da 4 salidas.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 1379.59
+   }
   },
   {
    "id": "C22",
@@ -5628,7 +6083,11 @@
    "ref_proveedor": "DHI-LM32-F200N-B4-V1 (en lugar de LM32-S200, sin precio en España)",
    "cambio": true,
    "nombre_original": "Monitor Dahua LM32-S200 32\" FHD",
-   "motivo_cambio": "El LM32-S200 no se encuentra a la venta en España; el LM32-F200N es el monitor Dahua de 32\" disponible."
+   "motivo_cambio": "El LM32-S200 no se encuentra a la venta en España; el LM32-F200N es el monitor Dahua de 32\" disponible.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 154.55
+   }
   },
   {
    "id": "C23",
@@ -5640,7 +6099,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/en/cctv-accessories/brackets/4986-dahua-pfb203w-b-soporte-de-pared-para-camaras-domo-apto-para-uso-en.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "PFB203W-B"
+   "ref_proveedor": "PFB203W-B",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 7.36
+   }
   },
   {
    "id": "TIT-4",
@@ -5664,7 +6127,11 @@
    "ref_proveedor": "EK BLUE IN 013027",
    "cambio": true,
    "nombre_original": "Antena Televés Ellipse UHF (CH21-CH48)",
-   "motivo_cambio": "Equivalente Ekselans admitido («o equivalente»), mismo fabricante que la cabecera IPTV."
+   "motivo_cambio": "Equivalente Ekselans admitido («o equivalente»), mismo fabricante que la cabecera IPTV.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 61.32
+   }
   },
   {
    "id": "T02",
@@ -5679,7 +6146,11 @@
    "ref_proveedor": "012003",
    "cambio": true,
    "nombre_original": "Antena FM circular (Televés / Ekselans FM IN) + antena DAB (Televés / Ekselans DAB IN): 2 antenas",
-   "motivo_cambio": "Una sola antena combinada FM + DAB de Ekselans sustituye a las dos y tiene precio público (las FM IN y DAB IN no)."
+   "motivo_cambio": "Una sola antena combinada FM + DAB de Ekselans sustituye a las dos y tiene precio público (las FM IN y DAB IN no).",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 54.5
+   }
   },
   {
    "id": "T04A",
@@ -5691,7 +6162,11 @@
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/satelite-terrestre/antenas/antenas-soportes/5722-mastil-rpr-3m-o45mm-espesor-2mm-televes.html",
    "proveedor": "Orbita Digital",
-   "ref_proveedor": "televes-3010"
+   "ref_proveedor": "televes-3010",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 43.8
+   }
   },
   {
    "id": "T04B",
@@ -5703,7 +6178,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/herraje-base-torre-180-especial-ict.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "Televés 3029 (SKU TEL3029)"
+   "ref_proveedor": "Televés 3029 (SKU TEL3029)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 35.27
+   }
   },
   {
    "id": "T04C",
@@ -5715,7 +6194,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/tramo-intermedio-torre-180-rpr-3-metros.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "Televés 3031 (SKU TEL3031)"
+   "ref_proveedor": "Televés 3031 (SKU TEL3031)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 199.74
+   }
   },
   {
    "id": "T04D",
@@ -5727,7 +6210,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/tramo-superior-torre-180-rpr-3-metros.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "Televés 3032 (SKU TEL3032)"
+   "ref_proveedor": "Televés 3032 (SKU TEL3032)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 199.74
+   }
   },
   {
    "id": "T04E",
@@ -5739,7 +6226,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/base-especial-ict-180-televes-3038.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "Televés 3038 (SKU TEL3038)"
+   "ref_proveedor": "Televés 3038 (SKU TEL3038)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 42.77
+   }
   },
   {
    "id": "T05A",
@@ -5754,7 +6245,11 @@
    "ref_proveedor": "509012",
    "cambio": true,
    "nombre_original": "Amplificadores Televés T12 FM 508212 y DAB 509912",
-   "motivo_cambio": "El 508212 está descatalogado y el 509912 ya no figura en la serie T12: el módulo vigente es el 509012, que amplifica FM y DAB a la vez."
+   "motivo_cambio": "El 508212 está descatalogado y el 509912 ya no figura en la serie T12: el módulo vigente es el 509012, que amplifica FM y DAB a la vez.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 60.28
+   }
   },
   {
    "id": "T05C",
@@ -5766,7 +6261,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/amplificador-monocanal-tdt-para-t03-t12-selectivo-tel509812.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "509812"
+   "ref_proveedor": "509812",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 80.71
+   }
   },
   {
    "id": "T05D",
@@ -5778,7 +6277,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/fuente-de-alimentacion-conmutada-t12.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "549812"
+   "ref_proveedor": "549812",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 81.46
+   }
   },
   {
    "id": "T05E",
@@ -5790,7 +6293,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/cofre-para-cabeceras-t03-t05-14-modulos-alimentacion.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "5069"
+   "ref_proveedor": "5069",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 108.17
+   }
   },
   {
    "id": "T06",
@@ -5802,7 +6309,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/multiswitch-estrella-final-de-cascada-9ex16s-sat-terr-21db-con-fa-incluida-de-ek-ek090046.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "MS QCF 916 090046"
+   "ref_proveedor": "MS QCF 916 090046",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 279
+   }
   },
   {
    "id": "T08",
@@ -5814,7 +6325,11 @@
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/071010-fa-2600p-fuente-de-alim-12-vdc-2600-ma-67080",
    "proveedor": "Maxim Miranda B2B",
-   "ref_proveedor": "071010"
+   "ref_proveedor": "071010",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 43.9
+   }
   },
   {
    "id": "T10",
@@ -5826,7 +6341,11 @@
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/080006-chr-tr-chasis-para-rack-6-unidades-67375",
    "proveedor": "Maxim Miranda B2B",
-   "ref_proveedor": "080006"
+   "ref_proveedor": "080006",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 154
+   }
   },
   {
    "id": "T11",
@@ -5838,7 +6357,11 @@
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/082045-fa-524-key-fuente-alim-modular-5v24a-cm-key-67400",
    "proveedor": "Maxim Miranda B2B",
-   "ref_proveedor": "082045"
+   "ref_proveedor": "082045",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 534
+   }
   },
   {
    "id": "T13",
@@ -5850,7 +6373,11 @@
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/082293-cm-8tc-ip-transmodulador-2-in-4-tuners-por-entrada-o-1-in-8-tuners-loop-tt2c-salida-ip-67393",
    "proveedor": "Maxim Miranda B2B",
-   "ref_proveedor": "082293"
+   "ref_proveedor": "082293",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2887
+   }
   },
   {
    "id": "T15",
@@ -5862,7 +6389,11 @@
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
    "proveedor": "Maxim Miranda B2B",
-   "ref_proveedor": "082262"
+   "ref_proveedor": "082262",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 2775
+   }
   },
   {
    "id": "T18",
@@ -5876,12 +6407,16 @@
    "proveedor": "TDT Profesional",
    "ref_proveedor": "CARF75 (Tecatel ref. 50891.00)",
    "cambio": true,
-   "nombre_original": "Carga terminal F 75 ohm Ekselans CF 2150",
-   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+   "nombre_original": "Cargas terminales (TELEVÉS o equivalente)",
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 0.19
+   }
   },
   {
    "id": "T20A",
-   "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-2",
+   "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-1 (021047)",
    "ud": "ud",
    "cant": 1,
    "precio": 73.71,
@@ -5889,7 +6424,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/antena-parabolica-82cm-tipo-offset-38-52db-ods-82-1-embalaje-individual-de-ek-ek021047.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "ODS 82 021048"
+   "ref_proveedor": "ODS 82-1 021047 (embalaje individual)",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 81.9
+   }
   },
   {
    "id": "T20B",
@@ -5902,9 +6441,10 @@
    "url": "https://www.tdtprofesional.com/en/support-for-wall-or-mast-antenna-o-40-mm-80-and-100-cm.html",
    "proveedor": "TDT Profesional",
    "ref_proveedor": "FTEPG40",
-   "cambio": true,
-   "nombre_original": "Soporte de pared Ekselans SP 40F",
-   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 12.6
+   }
   },
   {
    "id": "T20C",
@@ -5917,9 +6457,10 @@
    "url": "https://www.tdtprofesional.com/en/quattro-lnb-converter-televes-747701.html",
    "proveedor": "TDT Profesional",
    "ref_proveedor": "TEL747701",
-   "cambio": true,
-   "nombre_original": "LNB quattro Ekselans DRO 44 G",
-   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 27.8
+   }
   },
   {
    "id": "T21",
@@ -5931,7 +6472,11 @@
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/derivador-5-2400mhz-4d-20db-planta-6-a-8-tel519344.html",
    "proveedor": "TDT Profesional",
-   "ref_proveedor": "519344"
+   "ref_proveedor": "519344",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 7.13
+   }
   },
   {
    "id": "T22A",
@@ -6037,7 +6582,11 @@
    "ref_proveedor": "BATT-1212-U",
    "cambio": true,
    "nombre_original": "Batería Power Sonic PS-12120 12 V 12 Ah",
-   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional."
+   "motivo_cambio": "Para reducir proveedores: equivalente en TDT Profesional.",
+   "web": {
+    "fecha": "09/12/2026",
+    "precio": 25.2
+   }
   },
   {
    "id": "TIT-5",
@@ -6102,7 +6651,7 @@
   },
   {
    "titulo": "Partidas añadidas",
-   "texto": "5 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro)."
+   "texto": "5 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro). Tampoco figuran los medios auxiliares del capítulo 10 (furgonetas, combustible y portes), que van marcados igual."
   },
   {
    "titulo": "No incluido en el total (opcional)",
@@ -6118,11 +6667,11 @@
   },
   {
    "titulo": "Partidas a tanto alzado",
-   "texto": "La red de distribución vertical de TV, la distribución de llamadas de aseos y la semaforización vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán."
+   "texto": "La red de distribución vertical de TV y la distribución de llamadas de aseos vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán."
   },
   {
    "titulo": "Plazo estimado",
-   "texto": "Unos 2.0 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada."
+   "texto": "Unos 2 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada."
   },
   {
    "titulo": "IVA",
@@ -6160,7 +6709,7 @@
   },
   {
    "titulo": "Partidas medidas de menos",
-   "texto": "Al corregir la medición, algunas partidas suben (NVR, licencias, switches PoE, empalmes y latiguillos). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."
+   "texto": "Al corregir la medición, algunas partidas suben (pigtail OS2 9/125 LC 1 m, bandeja de fibra 19\" 1U para LC dúplex, conexión de fibra OM4 en panel, conexión de fibra monomodo OS2 en panel LC, licencia DSS Pro V8 de 1 canal de vídeo, licencia DSS Pro V8 de 1 videoportero, batería plomo-ácido 12 V 12 Ah VDE 0834). La constructora compara las ofertas con sus cantidades: el precio unitario manda, pero deja escrito en «Comentarios» que la cantidad real es mayor para no comerte la diferencia en obra."
   },
   {
    "titulo": "Garantía y postventa",
@@ -6168,7 +6717,7 @@
   },
   {
    "titulo": "Herramienta propia",
-   "texto": "No se incluye alquiler de fusionadora de fibra ni de certificador de cableado: se suponen propios, como el resto de herramienta (crimpadoras, comprobadores, escaleras, taladros). Si no los tienes, el alquiler ronda 90-100 €/día la fusionadora y 150-170 €/día el certificador, y el certificador debe tener la calibración en vigor para que el certificado valga."
+   "texto": "No se incluye alquiler de fusionadora de fibra ni de certificador de cableado: se suponen propios, como el resto de herramienta (crimpadoras, comprobadores, escaleras, taladros). Si no los tienes, pide presupuesto de alquiler (como referencia orientativa, unos 90-100 €/día la fusionadora y 150-170 €/día el certificador); el certificador debe tener la calibración en vigor para que el certificado valga."
   },
   {
    "titulo": "Coordinación con el otro edificio",
@@ -6178,11 +6727,11 @@
  "notasMateriales": [
   {
    "titulo": "Riesgo de precio de Dahua",
-   "texto": "Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 8.800 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar."
+   "texto": "Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 8.600 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar."
   },
   {
    "titulo": "Precios a confirmar al comprar",
-   "texto": "Varilla roscada M10 de 1 m a 1,00 €: sale del buscador de Obramat (0,59 € sin IVA), porque su ficha no se pudo leer automáticamente. Kit de raíles del servidor: 300 € estimados. Armario Aiten de 800x800: vendedor externo en PcComponentes, confirmar existencias para todas las unidades y que la DF lo aprueba."
+   "texto": "Varilla roscada M10 de 1 m: Obramat la vende a unos 0,59 € sin IVA según su buscador (su ficha no se deja leer automáticamente); se presupuesta a 1,00 € para cubrir calidad DIN 975 y roturas. Kit de raíles del servidor (HPE P47394-B21): 300 € estimados; el 09/12/2026 Senetic lo tenía a 335,01 € sin IVA. Llamada de aseos Zettler Medicall 800: no tiene precio público; sus precios son estimados. Pídelos a Johnson Controls o a su distribuidor. También son estimaciones propias: pequeño material, combustible y aparcamiento, portes. Armario Aiten de 800x800: vendedor externo en PcComponentes; confirmar existencias para todas las unidades y que la DF lo aprueba."
   },
   {
    "titulo": "Keystone en las tomas de X5",
@@ -6194,7 +6743,7 @@
   },
   {
    "titulo": "Precios",
-   "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto. Neto = PVP menos el descuento habitual de instalador (estimado por marca). Confírmalos con tus distribuidores: con tu cuenta de Saltoki el neto real puede ser mejor o peor. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
+   "texto": "PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto; se comprobaron todos los enlaces el 09/12/2026 (columna «Precio web»). Neto = PVP menos el descuento de instalador estimado por marca (del 5 % al 75 %), que las webs públicas no muestran: confírmalo con tus distribuidores antes de cerrar, porque si se compra todo al precio de la web el material de este edificio cuesta unos 34.700 € más. Donde se ha encontrado un proveedor más barato, va en la columna «Oferta» con su enlace. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
   },
   {
    "titulo": "Envases y cortes mínimos",
@@ -6233,12 +6782,12 @@
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
   "Mediciones revisadas. Se han corregido 12 mediciones y 18 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
-  "Partidas añadidas. 5 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro).",
+  "Partidas añadidas. 5 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Latiguillo de parcheo Cat.6A LSZH 1 m (lado rack); Adaptador OS2 monomodo LC dúplex con aletas; Certificación del cableado estructurado clase EA (Cat.6A) y de la fibra; Sistema de captación de satélite (parabólica 82 cm y LNB quattro). Tampoco figuran los medios auxiliares del capítulo 10 (furgonetas, combustible y portes), que van marcados igual.",
   "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (6 ud); Legalización de la instalación de voz y datos (1 ud); Repetidor de señal Ajax ReX 2 (2 ud); Configuración remota del sistema IPTV (1 ud); Configuración de Smart TV de habitación (73 ud); Puesta en marcha del sistema IPTV con los televisores (1 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
   "Partidas suprimidas. Ninguna.",
   "Exclusiones. Ayudas de albañilería (rozas, taladros y recibidos, salvo los pasos de forjado de la fibra), canalizaciones no medidas, obra civil y tubo del garaje, alimentación eléctrica hasta racks y SAI, suministro de televisores, cuotas mensuales (CRA de alarmas, SIM de datos, línea de internet), licencias de mantenimiento de software y mantenimiento posterior.",
-  "Partidas a tanto alzado. La red de distribución vertical de TV, la distribución de llamadas de aseos y la semaforización vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán.",
-  "Plazo estimado. Unos 2.0 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada.",
+  "Partidas a tanto alzado. La red de distribución vertical de TV y la distribución de llamadas de aseos vienen en la solicitud como «1 ud» sin medición. Se han presupuestado con una estimación propia (descrita en cada partida); si los planos piden más recorrido, se revisarán.",
+  "Plazo estimado. Unos 2 meses de trabajo en obra con el equipo previsto, siempre que la obra permita trabajar de forma continuada.",
   "IVA. La factura va sin IVA, con la mención «inversión del sujeto pasivo»: es una subcontrata de ejecución de obra para el contratista principal en la construcción de un edificio (art. 84.Uno.2.º f de la Ley del IVA), y en ese caso el IVA lo declara la constructora, no el instalador. El tipo que declara es el 21 %: la Agencia Tributaria excluye a las subcontratas del 10 % y, además, un hotel no es vivienda. Si alguna parte no fuera ejecución de obra (por ejemplo, venta de equipos sin instalar), esa parte sí llevaría un 21 % de IVA en factura. Confírmalo con tu asesor.",
   "Validez. 30 días. Los precios de la electrónica (Dahua, Cisco, MikroTik, Salicru) dependen de la disponibilidad y del cambio euro/dólar. Los equipos Dahua van al precio del distribuidor de diciembre de 2026, que puede ser de promoción: se mantienen durante la validez de esta oferta y, en pedidos posteriores, se aplicará el precio del distribuidor en la fecha del pedido."
  ]
