@@ -13,7 +13,7 @@ reparto del transporte y las furgonetas de obra (capítulo 10 de nuestro
 presupuesto, que en la hoja de la constructora no tiene fila): un mismo
 porcentaje sobre todas las partidas, explicado en el comentario de la primera.
 Comentarios, cortos y solo donde hacen falta: modelo que se oferta, medición
-real (las cantidades de la hoja están bloqueadas: se certifica lo ejecutado),
+real (las cantidades de la hoja están bloqueadas: va como nota),
 partida que no se cobra y omisiones sin fila (en la fila más cercana).
 
 Además escribe «Comparación con el presupuesto.xlsx» (uso interno): total de
@@ -163,7 +163,7 @@ def rellenar(bid):
             if (bid, orden) in EXTRA:
                 notas.append(EXTRA[(bid, orden)])
             if abs(it['cant'] - cant_hoja) > 1e-9:
-                notas.append(f"Medición real: {num(it['cant'])} {it['ud']} (esta hoja indica {num(cant_hoja)}); se certifica lo ejecutado.")
+                notas.append(f"Medición real: {num(it['cant'])} {it['ud']} (esta hoja indica {num(cant_hoja)}).")
                 medicion_real.append((orden, it, cant_hoja))
         notas += anotaciones.get(orden, [])
         ws.cell(r, 6).value = precio
@@ -174,7 +174,7 @@ def rellenar(bid):
     general = ("Precios unitarios sin IVA (inversión del sujeto pasivo, art. 84.Uno.2.º f LIVA). "
                f"Incluyen el transporte, las furgonetas de obra y los portes, que no tienen fila en esta hoja ({euros(cap10)}), "
                f"repartidos con un {pct} en todas las partidas. "
-               "Donde la medición real no coincide con la de esta hoja se indica en «Comentarios»: se certificará la obra realmente ejecutada a estos precios unitarios. "
+               "Donde la medición real no coincide con la de esta hoja, se indica en «Comentarios». "
                "Donde se oferta otra marca o modelo, se indica en «Comentarios»; el motivo de cada cambio está en el documento de justificación adjunto.")
     actual = ws.cell(primera, 8).value
     ws.cell(primera, 8).value = general + ((' ' + actual) if actual else '')

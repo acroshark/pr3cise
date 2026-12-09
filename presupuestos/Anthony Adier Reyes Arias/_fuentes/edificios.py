@@ -228,22 +228,15 @@ def notas_para(bid, E, plazo, dataCoste):
     confirmar = []
     if 'E09B' in usados:
         confirmar.append('Varilla roscada M10 de 1 m: Obramat la vende a unos 0,59 € sin IVA según su buscador (su ficha no se deja leer automáticamente); se presupuesta a 1,00 € para cubrir calidad DIN 975 y roturas.')
-    if 'C19C' in usados:
-        confirmar.append('Kit de raíles del servidor (HPE P47394-B21): 300 € estimados; el 09/12/2026 Senetic lo tenía a 335,01 € sin IVA.')
+    if 'C19C' in usados and (PRECIOS.get('C19C') or {}).get('estimado'):
+        confirmar.append('Kit de raíles del servidor: precio estimado.')
     if any(c.startswith('T22') for c in usados):
-        confirmar.append('Llamada de aseos Zettler Medicall 800: no tiene precio público; sus precios son estimados. Pídelos a Johnson Controls o a su distribuidor.')
+        confirmar.append('Llamada de aseos Zettler Medicall 800: no tiene precio público; sus precios son estimados (sin descuento). Pídelos a Johnson Controls o a su distribuidor.')
     otros = [n for c, n in (('LEG01', 'honorarios de legalización'), ('SUB01', 'corte de pavimento de los lazos'), ('E21', 'pequeño material'), ('S04', 'combustible y aparcamiento'), ('S05', 'portes')) if c in usados]
     if otros:
         confirmar.append('También son estimaciones propias: ' + ', '.join(otros) + '.')
     if 'B20' in usados:
         confirmar.append('Armario Aiten de 800x800: vendedor externo en PcComponentes; confirmar existencias para todas las unidades y que la DF lo aprueba.')
-    # sobrecoste si el material se compra al precio de la web (sin el descuento de instalador)
-    sobre = 0.0
-    for c, q in usados.items():
-        w = (PRECIOS.get(c) or {}).get('web')
-        if w and w.get('precio') is not None:
-            sobre += max(0.0, w['precio'] - material(c)['precio']) * q
-    sobre_txt = f"{round(sobre, -2):,.0f}".replace(',', '.')
 
     notas_cliente = [
         {'titulo': 'Qué incluye', 'texto': 'Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.'},
@@ -273,11 +266,10 @@ def notas_para(bid, E, plazo, dataCoste):
     ]
 
     notas_materiales = [
-        {'titulo': 'Riesgo de precio de Dahua', 'texto': 'Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 8.600 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar.'},
+        {'titulo': 'Riesgo de precio de Dahua', 'texto': 'Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 13.000 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar.'},
         {'titulo': 'Precios a confirmar al comprar', 'texto': ' '.join(confirmar) if confirmar else 'Ninguno.'},
         {'titulo': 'Keystone en las tomas de X5', 'texto': 'La hoja de X5 pide conectores con certificación ETL (Openetics 5854). El keystone WP presupuestado no la acredita en su ficha de tienda: si la DF la exige, hay que pedir el Openetics 5854 a un distribuidor (no tiene precio público).'},
-        {'titulo': 'Posible ahorro en el tubo', 'texto': 'El tubo libre de halógenos de 750 N se presupuesta a 1,03 €/m (Grupo Elektra). Si un distribuidor lo da a 0,75 €/m o menos, se ahorran unos 3.700 € entre los dos edificios; no se ha aplicado porque no hay precio publicado que lo respalde.'},
-        {'titulo': 'Precios', 'texto': f"PVP = precio de tarifa o de tienda online sin IVA, con enlace al producto; se comprobaron todos los enlaces el 09/12/2026 (columna «Precio web»). Neto = PVP menos el descuento de instalador estimado por marca (del 5 % al 75 %), que las webs públicas no muestran: confírmalo con tus distribuidores antes de cerrar, porque si se compra todo al precio de la web el material de este edificio cuesta unos {sobre_txt} € más. Donde se ha encontrado un proveedor más barato, va en la columna «Oferta» con su enlace. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."},
+        {'titulo': 'Precios', 'texto': 'Precio de cada material = precio del proveedor comprobado en su enlace el 09/12/2026, sin IVA y sin descuentos (columna «Precio web»); donde hay un proveedor más barato, su oferta y su enlace van en la columna «Oferta». Si el precio de hoy era más bajo que el del presupuesto anterior, se mantiene el del presupuesto (no se baja la oferta). Si tu distribuidor te hace descuento sobre tarifa (es habitual en bandeja, tubo, cable y racks), el material te saldrá más barato. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control.'},
         {'titulo': 'Envases y cortes mínimos', 'texto': 'El cable Cat.6A va en cajas de 305 m o bobinas de 500 m, la bandeja en tramos de 3 m, la fibra en bobinas, las fijaciones en envases de 50. Siempre sobra algo que se paga: se aplica un 3 % de mermas al material que se vende por metro (cable, tubo, bandeja y fibra), no el sobrante de envase. Se ajusta con el control de mermas.'},
         {'titulo': 'Portes y pedidos mínimos', 'texto': 'Los pedidos pequeños o urgentes llevan portes. Se incluyen unos portes en el capítulo 10; los pedidos urgentes por imprevistos no.'},
         {'titulo': 'Plazos de entrega', 'texto': 'La electrónica Cisco y algunos equipos Dahua pueden tardar de 4 a 8 semanas. Pídelos con tiempo: un retraso por material puede acarrear penalizaciones de la constructora.'},

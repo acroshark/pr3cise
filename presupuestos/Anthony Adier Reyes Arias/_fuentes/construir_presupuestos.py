@@ -603,7 +603,7 @@ def cctv(E, n_bullet, n_d3441, n_d5442, nvr, hdd_orig, hdd, agr_orig, agr, poe_o
         [('C18', 1), ('MO01', 0.25)], cant=vdp['cant'], motivo=vdp['motivo']))
     a(P('06', '2.9.1.17', '3d3tt22.01.16', 'ud', 'Servidor rack de 12 núcleos para DSS Pro', 1,
         [('C19', 1), ('C19C', 1), ('C19B', 1), ('MO01', 6)],
-        nota='El kit de raíles para montar el ML110 en el rack (HPE P47394-B21) está presupuestado en 300 € estimados; el 09/12/2026 Senetic lo tenía a 335,01 € sin IVA: confirmar el precio con el distribuidor.',
+        nota='El ML110 se monta en el rack con el kit de conversión torre/rack HPE P47394-B21.',
         titulo_original='Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3',
         motivo='El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y una licencia de Windows Server, porque el servidor HPE se entrega sin sistema operativo. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.',
         long_desc='Servidor HPE ProLiant ML110 Gen11 (Xeon Silver 4510, 12 núcleos, 32 GB, 8 TB, fuente redundante), montado en rack con kit de raíles, con Windows Server 2022 Standard, para el software DSS Pro; instalado, configurado y funcionando.'))
