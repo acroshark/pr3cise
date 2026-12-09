@@ -140,6 +140,7 @@ CAT = {
     # --- Red, SAI y seguridad ---
     'D01': ('Switch Cisco Catalyst C1300-48MGP-4X', 'ud', 3300.0, 0.15, ''),
     'D02': ('Switch Cisco Catalyst C1300-12XS', 'ud', 1700.0, 0.15, ''),
+    'D02X': ('Switch Cisco Catalyst C1300-24XS', 'ud', 2096.0, 0.05, ''),
     'D03': ('Módulo Cisco SFP-10G-SR', 'ud', 130.0, 0.15, ''),
     'D04': ('Soporte de rack Cisco RCKMNT-CMPCT-1K=', 'ud', 60.0, 0.15, ''),
     'D05': ('Router MikroTik CCR2116-12G-4S+', 'ud', 1050.0, 0.10, ''),
@@ -389,10 +390,12 @@ def partidas_comunes(E):
         etiqueta='OPCIONAL · no suma en el total',
         motivo=f"Hay {E['tomas_total']} tomas RJ45 y solo 1 switch de 48 puertos: faltan unos {E['tomas_total'] - 48} puertos. Si la electrónica de las habitaciones la aporta la propiedad o el operador, no hace falta; si no, son {E['sw_extra']} switches más. Confirmar con la constructora antes de ofertar.",
         long_desc='Switches de acceso adicionales para dar servicio al resto de tomas RJ45 del edificio. Partida a confirmar con la constructora.'))
-    a(P('03', E['o']['sw12'], '3d3tt16.03.02', 'ud', 'Switch Cisco Catalyst C1300-12XS', 1,
-        [('D02', 1), ('MO01', 2)],
+    agr = E.get('sw_agr') or dict(cod='D02', modelo='C1300-12XS', titulo_original=None,
+                                  long_desc='Switch de agregación Cisco C1300-12XS (12 puertos SFP+ 10G); instalado, configurado y funcionando.')
+    a(P('03', E['o']['sw12'], '3d3tt16.03.02', 'ud', f"Switch Cisco Catalyst {agr['modelo']}", 1,
+        [(agr['cod'], 1), ('MO01', 2)], titulo_original=agr['titulo_original'],
         motivo='Código corregido: en el original aparece «3d3tt16.03.02¶» con un carácter extraño que rompe las búsquedas en Excel.' + E.get('motivo_12xs', ''),
-        long_desc='Switch de agregación Cisco C1300-12XS (12 puertos SFP+ 10G); instalado, configurado y funcionando.'))
+        long_desc=agr['long_desc']))
     a(P('03', E['o']['sfp10'], '3d3tt16.03.03', 'ud', 'Módulo Cisco SFP-10G-SR', 4,
         [('D03', 1), ('MO01', 0.1)]))
     a(P('03', E['o']['router'], '3d3tt16.03.05', 'ud', 'Router MikroTik CCR2116-12G-4S+', 1,
@@ -414,8 +417,9 @@ def partidas_comunes(E):
         long_desc='Adaptador SNMP en formato tarjeta para integrar el SAI en la red (IP), con software, cable de configuración, MIB y entradas para sondas de temperatura y humedad.'))
     a(P('03', E['o']['rck'], '3d3tt16.03.11', 'ud', 'Soporte de rack 19" Cisco RCKMNT-CMPCT-1K= (para el C1300-12XS)', E['rck'],
         [('D04', 1), ('MO01', 0.25)], cant=1,
-        motivo=('El C1300-12XS no mide 19" ni trae orejas: necesita este soporte (Cisco lo indica para los modelos de 8, 12 y 16 puertos). El C1300-48MGP-4X sí trae orejas. Hace falta 1, no ' + str(E['rck']) + '.') if E['rck'] != 1 else
-               'Necesario: el C1300-12XS no mide 19" ni trae orejas y Cisco indica este soporte para él.'))
+        oculto=bool(E.get('motivo_rck')), etiqueta=('SUPRIMIDA · no hace falta' if E.get('motivo_rck') else None),
+        motivo=E.get('motivo_rck') or (('El C1300-12XS no mide 19" ni trae orejas: necesita este soporte (Cisco lo indica para los modelos de 8, 12 y 16 puertos). El C1300-48MGP-4X sí trae orejas. Hace falta 1, no ' + str(E['rck']) + '.') if E['rck'] != 1 else
+               'Necesario: el C1300-12XS no mide 19" ni trae orejas y Cisco indica este soporte para él.')))
     # ---------------- 04 ARMARIOS ----------------
     a(P('04', E['o']['rack1000'], '3d3tt16.04.16', 'ud', 'Armario rack de suelo 19" 42U 2000x800x1000', E['rack1000'],
         [('B19', 1), ('E21', 5), ('MO01', 2.5), ('MO02', 2.5)],

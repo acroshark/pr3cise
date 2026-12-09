@@ -558,6 +558,18 @@
   "desc": "Switch Cisco Catalyst C1300-12XS",
   "estimado": false
  },
+ "D02X": {
+  "pvp": 2096.0,
+  "descuento": 0.05,
+  "url": "https://www.senetic.es/product/C1300-24XS",
+  "proveedor": "Senetic España",
+  "ref": "C1300-24XS",
+  "unidad_precio": "ud",
+  "fuente": "Ficha comprobada el 09/12/2026: Senetic España, 2.096,00 € sin IVA (2.536,16 € con IVA), 6 ud en stock. Alternativa: Bechtle España 2.122,00 € sin IVA. Mismo descuento de distribuidor que el C1300-12XS.",
+  "producto": "Switch Cisco Catalyst 1300 24 puertos 10G SFP+ (1U, 19\", orejas de rack incluidas)",
+  "desc": "Switch Cisco Catalyst C1300-24XS",
+  "estimado": false
+ },
  "D03": {
   "pvp": 152.44,
   "descuento": 0.15,
@@ -1213,20 +1225,20 @@
   "motivo_cambio": "Para reducir proveedores: detector JCM disponible en Orbita Digital; la espira va aparte."
  },
  "MO01": {
-  "pvp": 25.52,
+  "pvp": 30.5,
   "descuento": 0,
   "url": "https://generadordeprecios.info/obra_nueva/Instalaciones/Audiovisuales/Red_de_cables_coaxiales/Amplificador_de_linea.html",
   "proveedor": "CYPE Generador de precios (Madrid)",
   "ref": "mo001",
-  "fuente": "Coste horario de oficial 1ª instalador de telecomunicaciones en CYPE; rango de venta en Madrid 30-45 €/h"
+  "fuente": "Tarifa fijada por RACON el 09/12/2026: 30,50 €/h (antes 25,52 €/h, coste horario de CYPE en Madrid)"
  },
  "MO02": {
-  "pvp": 23.54,
+  "pvp": 26.0,
   "descuento": 0,
   "url": "https://generadordeprecios.info/obra_nueva/Instalaciones/Audiovisuales/Red_de_cables_coaxiales/Amplificador_de_linea.html",
   "proveedor": "CYPE Generador de precios (Madrid)",
   "ref": "mo056",
-  "fuente": "Coste horario de ayudante instalador de telecomunicaciones en CYPE; rango de venta en Madrid 22-32 €/h"
+  "fuente": "Tarifa fijada por RACON el 09/12/2026: 26,00 €/h (antes 23,54 €/h, coste horario de CYPE en Madrid)"
  },
  "S03": {
   "pvp": 857.63,

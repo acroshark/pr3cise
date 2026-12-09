@@ -23,6 +23,7 @@ Replica los cálculos del presupuesto online (js/script.js):
 import json
 import math
 import os
+import struct
 import sys
 
 import xlsxwriter
@@ -395,7 +396,12 @@ ws_cli.fit_to_pages(1, 0)
 for col, w in zip('ABCDE', [3, 30, 30, 22, 2]):
     ws_cli.set_column(f'{col}:{col}', w)
 if os.path.exists(LOGO_PATH):
-    ws_cli.insert_image('B2', LOGO_PATH, {'x_offset': 160, 'y_offset': 8, 'x_scale': 0.30, 'y_scale': 0.30})
+    # Logo de la empresa: 220 px de ancho, centrado sobre las columnas B:D (unos 590 px),
+    # sea cual sea su tamaño original (ancho leído de la cabecera del PNG).
+    with open(LOGO_PATH, 'rb') as fl:
+        ancho_png = struct.unpack('>I', fl.read(24)[16:20])[0]
+    escala = 220 / ancho_png
+    ws_cli.insert_image('B2', LOGO_PATH, {'x_offset': 185, 'y_offset': 2, 'x_scale': escala, 'y_scale': escala, 'object_position': 3})
 
 rc = 7
 ws_cli.merge_range(rc, 1, rc, 3, info.get('titulo', ''), st_h1); ws_cli.set_row(rc, 34); rc += 1
@@ -431,7 +437,9 @@ for cap in CAPS:
         ws_cli.set_row(rc, alto(t, 55, 13, 16)); rc += 1
         fmt_mid = F(bg_color='white', left=1, border_color='#E5E8E8', font_size=9, font_color='#7F8C8D', italic=True)
         ws_cli.merge_range(rc, 1, rc, 2, "", fmt_mid)
-        ws_cli.write_formula(rc, 1, f"=TEXT({DT}!{c['cant']},\"#,##0.00\")&\" {it.get('ud', '')} x \"&TEXT({DT}!{c['unit']}*(1+{GGc}+{BIc}),\"#,##0.00 €\")", fmt_mid)
+        # FIXED usa los separadores del idioma de Excel (TEXT con «#,##0.00» sale mal en un Excel en español)
+        cant_ref = f"{DT}!{c['cant']}"
+        ws_cli.write_formula(rc, 1, f"=FIXED({cant_ref},IF({cant_ref}=INT({cant_ref}),0,2))&\" {it.get('ud', '')} x \"&FIXED({DT}!{c['unit']}*(1+{GGc}+{BIc}),2)&\" €\"", fmt_mid)
         ws_cli.write(rc, 3, "", F(bg_color='white', right=1, border_color='#E5E8E8')); rc += 1
         texto = it.get('longDesc') or it.get('desc', '')
         if it.get('cant_original') is not None and it.get('cant_original') != it.get('cant'):
