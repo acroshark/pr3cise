@@ -94,8 +94,9 @@ def rellenar(bid):
     for it in partidas:
         lin = it.get('mat_lineal', 0)
         coste = (lin * fm + (it['mat'] - lin)) * fv + it['mo']   # igual que la web (costeMaterialPartida)
-        it['_pv'] = r2(coste * f)
-        it['_pv_exacto'] = coste * f   # la web suma sin redondear el precio unitario
+        fi = f + it.get('bi_modifier', 0) / 100       # margen propio del capítulo, como la web
+        it['_pv'] = r2(coste * fi)
+        it['_pv_exacto'] = coste * fi   # la web suma sin redondear el precio unitario
         it['_orden'] = it['old_id'].split(' · ')[0] if it.get('old_id') else None
 
     # Reparto del capítulo 10 (transporte, furgonetas y portes) en todas las partidas

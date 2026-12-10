@@ -270,11 +270,29 @@ ws_tec.write(row, 5, BI, st_pct)
 ws_tec.write(row, 6, "Base imponible", st_t_r)
 GGc = f"{DT}!$D${row + 1}"
 BIc = f"{DT}!$F${row + 1}"
+
+
+def fmar(it):
+    """Factor de venta de una partida: 1 + GG + BI, con el ajuste de BI de su capítulo si lo tiene (como la web)."""
+    m = it.get('bi_modifier', 0)
+    return f"(1+{GGc}+{BIc}{m / 100:+g})" if m else f"(1+{GGc}+{BIc})"
+
+
+# Ajuste de BI por capítulo (bi_modifier): se suma a la base imponible y al importe del BI
+grupos_bi = {}
+for it in activas:
+    if it.get('bi_modifier') and it['id'] in celdas:
+        grupos_bi.setdefault(it['bi_modifier'], []).append(celdas[it['id']]['total'])
+corr_bi = ''.join(f"+({m / 100:g})*({'+'.join(refs)})" for m, refs in grupos_bi.items())
 ws_tec.write_formula(row + 1, 1, f"={cem}", st_val)
 ws_tec.merge_range(row + 1, 2, row + 1, 3, f"={cem}*D{row + 1}", st_val)
-ws_tec.merge_range(row + 1, 4, row + 1, 5, f"={cem}*F{row + 1}", st_val)
-ws_tec.write_formula(row + 1, 6, f"={cem}*(1+D{row + 1}+F{row + 1})", st_bas)
+ws_tec.merge_range(row + 1, 4, row + 1, 5, f"={cem}*F{row + 1}{corr_bi}", st_val)
+ws_tec.write_formula(row + 1, 6, f"={cem}*(1+D{row + 1}+F{row + 1}){corr_bi}", st_bas)
 base_tec = f"{DT}!$G${row + 2}"
+if grupos_bi:
+    caps_bi = sorted({it['cap'] for it in activas if it.get('bi_modifier')})
+    m0 = next(iter(grupos_bi))
+    ws_tec.write(row + 2, 1, f"BI del {(BI * 100 + m0):g} % (margen total del {(GG + BI) * 100 + m0:g} %) en los capítulos {', '.join(caps_bi[:-1])} y {caps_bi[-1]}; el resto, con el BI de arriba.", F(font_size=8, italic=True, color='#566573'))
 row += 4
 
 if apartadas:
@@ -435,20 +453,23 @@ for cap in CAPS:
         continue
     ws_cli.merge_range(rc, 1, rc, 2, f"{cap}. {capitulos[cap]}", st_cap_bar)
     refs = ",".join(f"{DT}!{celdas[p['id']]['total']}" for p in items)
-    ws_cli.write_formula(rc, 3, f"=SUM({refs})*(1+{GGc}+{BIc})", st_cap_tot)
+    por_factor = {}
+    for p in items:
+        por_factor.setdefault(fmar(p), []).append(f"{DT}!{celdas[p['id']]['total']}")
+    ws_cli.write_formula(rc, 3, "=" + "+".join(f"SUM({','.join(r)})*{fac}" for fac, r in por_factor.items()), st_cap_tot)
     rc += 2
     for it in items:
         c = celdas[it['id']]
         roja = it.get('nueva') and not it.get('oculto')
         t = f"{it['id']} — {it.get('titulo') or it.get('desc', '')}" + (' *' if it.get('cambio_modelo') else '') + ('  [añadida · obligatoria]' if roja else '')
         ws_cli.merge_range(rc, 1, rc, 2, t, F(bold=True, font_size=10, bg_color='white', top=1, left=1, border_color='#E5E8E8', font_color='#B91C1C' if roja else '#2C3E50', text_wrap=True, valign='top'))
-        ws_cli.write_formula(rc, 3, f"={DT}!{c['total']}*(1+{GGc}+{BIc})", F(bold=True, font_size=10, bg_color='white', top=1, right=1, border_color='#E5E8E8', num_format='#,##0.00 €', align='right', font_color='#2C3E50'))
+        ws_cli.write_formula(rc, 3, f"={DT}!{c['total']}*{fmar(it)}", F(bold=True, font_size=10, bg_color='white', top=1, right=1, border_color='#E5E8E8', num_format='#,##0.00 €', align='right', font_color='#2C3E50'))
         ws_cli.set_row(rc, alto(t, 55, 13, 16)); rc += 1
         fmt_mid = F(bg_color='white', left=1, border_color='#E5E8E8', font_size=9, font_color='#7F8C8D', italic=True)
         ws_cli.merge_range(rc, 1, rc, 2, "", fmt_mid)
         # FIXED usa los separadores del idioma de Excel (TEXT con «#,##0.00» sale mal en un Excel en español)
         cant_ref = f"{DT}!{c['cant']}"
-        ws_cli.write_formula(rc, 1, f"=FIXED({cant_ref},IF({cant_ref}=INT({cant_ref}),0,2))&\" {it.get('ud', '')} x \"&FIXED({DT}!{c['unit']}*(1+{GGc}+{BIc}),2)&\" €\"", fmt_mid)
+        ws_cli.write_formula(rc, 1, f"=FIXED({cant_ref},IF({cant_ref}=INT({cant_ref}),0,2))&\" {it.get('ud', '')} x \"&FIXED({DT}!{c['unit']}*{fmar(it)},2)&\" €\"", fmt_mid)
         ws_cli.write(rc, 3, "", F(bg_color='white', right=1, border_color='#E5E8E8')); rc += 1
         texto = it.get('longDesc') or it.get('desc', '')
         if it.get('cant_original') is not None and it.get('cant_original') != it.get('cant'):

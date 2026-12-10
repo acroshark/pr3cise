@@ -316,6 +316,10 @@ def P(cap, orden, codigo, ud, titulo, cant_orig, rec, cant=None, motivo=None, nu
                 desc=desc, long_desc=long_desc)
 
 
+# Margen del 18 % (GG 15 % + BI 3 %) en estos capítulos, a petición del cliente (10/12/2026);
+# el resto sigue con el 25 %. bi_modifier = puntos que se suman al BI general (10 %).
+MARGEN_CAP = {'03': -7, '06': -7, '07': -7, '08': -7}
+
 CAPITULOS = {
     '01': 'Canalización y puesta a tierra',
     '02': 'Red de cableado estructurado',
@@ -796,6 +800,8 @@ def construir(EDIF):
             item['etiqueta_oculto'] = p['etiqueta'] or 'No suma'
         if p['nota']:
             item['nota_cliente'] = p['nota']
+        if p['cap'] in MARGEN_CAP:
+            item['bi_modifier'] = MARGEN_CAP[p['cap']]
         dataCoste.append(item)
 
     # ---------- medios auxiliares, transporte y vehículos (según duración) ----------

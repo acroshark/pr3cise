@@ -43,7 +43,7 @@
  },
  "E04": {
   "pvp": 49.39,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683560/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 60513100 (Cód. Elektra 0683560)",
@@ -61,7 +61,7 @@
  },
  "E05": {
   "pvp": 64.27,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683562/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 60513200 (Cód. Elektra 0683562)",
@@ -79,7 +79,7 @@
  },
  "E06": {
   "pvp": 84.3,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683563/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 60513300 (Cód. Elektra 0683563)",
@@ -97,7 +97,7 @@
  },
  "E07": {
   "pvp": 112.43,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285013/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 60213400 (Cód. Elektra 0285013)",
@@ -113,7 +113,7 @@
  },
  "E08": {
   "pvp": 135.61,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683566/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 60513500 (Cód. Elektra 0683566)",
@@ -131,7 +131,7 @@
  },
  "E09": {
   "pvp": 2.97,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/144974/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 67010046 (Cód. Elektra 0144974)",
@@ -163,7 +163,7 @@
  },
  "E11": {
   "pvp": 2.29,
-  "descuento": 0,
+  "descuento": 0.3,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/652845/1",
   "proveedor": "Grupo Elektra",
   "ref": "TUPERSA 114200025 (Cód. Elektra 0652845)",
@@ -179,7 +179,7 @@
  },
  "E12": {
   "pvp": 0.63,
-  "descuento": 0,
+  "descuento": 0.225,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/046520/1",
   "proveedor": "Grupo Elektra",
   "ref": "Solera 6625 (cód. Elektra 0046520)",
@@ -434,7 +434,7 @@
  },
  "C03": {
   "pvp": 156.98,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.pccomponentes.com/seagate-skyhawk-st4000vx016-4tb-35-sata3",
   "proveedor": "PcComponentes",
   "ref": "ST4000VX016",
@@ -679,7 +679,7 @@
  },
  "C19": {
   "pvp": 4594.21,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.pccomponentes.com/servidor-hpe-proliant-ml110-gen11-intel-xeon-silver-4510-32gb-8tb-2x1000w-rackable",
   "proveedor": "PcComponentes",
   "ref": "HPE ProLiant ML110 Gen11 Xeon Silver 4510 32GB 8TB 2x1000W Rackable",
@@ -701,7 +701,7 @@
  },
  "C20": {
   "pvp": 1090.98,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.pccomponentes.com/pccom-work-intel-core-i7-12700-32gb-1tb-ssd-v2-windows-11-pro",
   "proveedor": "PcComponentes",
   "ref": "PcCom Work i7-12700/32GB/1TB SSD V2/W11 Pro (art. 11034629) + PNY NVIDIA RTX A400 4 GB con 4 mini DisplayPort y adaptadores a HDMI",
@@ -754,7 +754,7 @@
  },
  "D01": {
   "pvp": 2431.09,
-  "descuento": 0,
+  "descuento": 0.075,
   "url": "https://www.pccomponentes.com/conmutador-cisco-catalyst-c1300-48mgp-4x-gestionado-l2-l3-48-puertos-gigabit-poe",
   "proveedor": "PcComponentes",
   "ref": "C1300-48MGP-4X",
@@ -770,12 +770,11 @@
    "proveedor": "Senetic España",
    "precio": 2329.5,
    "url": "https://www.senetic.es/product/C1300-48MGP-4X"
-  },
-  "neto": 2329.5
+  }
  },
  "D02": {
   "pvp": 1231.02,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.senetic.es/product/C1300-12XS",
   "proveedor": "Senetic España",
   "ref": "C1300-12XS (EAN 0889728521598)",
@@ -791,7 +790,7 @@
  },
  "D02X": {
   "pvp": 2096,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.senetic.es/product/C1300-24XS",
   "proveedor": "Senetic España",
   "ref": "C1300-24XS",
@@ -807,7 +806,7 @@
  },
  "D03": {
   "pvp": 152.44,
-  "descuento": 0,
+  "descuento": 0.075,
   "url": "https://www.pccomponentes.com/convertidor-de-red-cisco-sfp-10g-sr-10gbps-300-m-fibra-optica-lc-mmf",
   "proveedor": "PcComponentes",
   "ref": "SFP-10G-SR=",
@@ -821,7 +820,7 @@
  },
  "D04": {
   "pvp": 55.55,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.pccomponentes.com/soporte-de-montaje-en-rack-cisco-rckmnt-cmpct-1k-para-conmutadores-compactos",
   "proveedor": "PcComponentes",
   "ref": "RCKMNT-CMPCT-1K=",
@@ -888,7 +887,7 @@
  },
  "D07": {
   "pvp": 966.12,
-  "descuento": 0,
+  "descuento": 0.075,
   "url": "https://www.pccomponentes.com/salicru-slc-3000-twin-rt3-sai-doble-conversion-3000va-3000w",
   "proveedor": "PcComponentes",
   "ref": "SLC-3000-TWIN RT3 (6B4AA000004); el RT2 pedido es 698CA000005",
@@ -898,7 +897,8 @@
   "web": {
    "fecha": "09/12/2026",
    "precio": 966.12
-  }
+  },
+  "neto": 915.07
  },
  "D08": {
   "pvp": 2172.73,
@@ -926,7 +926,7 @@
  },
  "D09": {
   "pvp": 255.68,
-  "descuento": 0,
+  "descuento": 0.075,
   "url": "https://www.pccomponentes.com/salicru-snmp-card-gx5-cs141mini",
   "proveedor": "PcComponentes",
   "ref": "663AA002207",
@@ -940,7 +940,7 @@
  },
  "D10": {
   "pvp": 298.33,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/36487-ajax-aj-hub2-4g-b-central-de-alarma-profesional-grado-2-comunicacion.html",
   "proveedor": "Orbita Digital",
   "ref": "33151.108.BL1 (AJ-HUB2-4G-B)",
@@ -954,7 +954,7 @@
  },
  "D11": {
   "pvp": 112.88,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/22735-ajax-aj-keypadplus-b-teclado-independiente-con-lector-rfid-grado-2.html",
   "proveedor": "Orbita Digital",
   "ref": "26077.83.BL1 (AJ-KEYPADPLUS-B)",
@@ -968,7 +968,7 @@
  },
  "D12": {
   "pvp": 56.44,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/detectores/36443-ajax-aj-doorprotectplus-b-contacto-magnetico-puerta-ventana-grado-2-detector.html",
   "proveedor": "Orbita Digital",
   "ref": "9996.21.BL1 (AJ-DOORPROTECTPLUS-B)",
@@ -982,7 +982,7 @@
  },
  "D13": {
   "pvp": 61.28,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/detectores/36448-ajax-aj-motionprotect-b-detector-pir-grado-2-inalambrico-868-mhz-jeweller.html",
   "proveedor": "Orbita Digital",
   "ref": "5314.09.BL1 (AJ-MOTIONPROTECT-B)",
@@ -996,7 +996,7 @@
  },
  "D14": {
   "pvp": 30.64,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/2921-ajax-aj-spacecontrol-b-mando-a-distancia-grado-2-inalambrico-868-mhz.html",
   "proveedor": "Orbita Digital",
   "ref": "6108.04.BL1 (AJ-SPACECONTROL-B)",
@@ -1010,7 +1010,7 @@
  },
  "D15": {
   "pvp": 122.56,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/6033-ajax-aj-streetsiren-b-sirena-para-exterior-certificado-grado-2.html",
   "proveedor": "Orbita Digital",
   "ref": "7661.07.BL1 (AJ-STREETSIREN-B)",
@@ -1024,7 +1024,7 @@
  },
  "D16": {
   "pvp": 25.26,
-  "descuento": 0,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/22742-ajax-aj-tag-b-llavero-de-acceso-sin-contacto-tecnologia-mifare.html",
   "proveedor": "Orbita Digital",
   "ref": "23525.90.BL (pack 3) — cotizado como 3x AJ-TAG-B",
@@ -1045,7 +1045,7 @@
  },
  "D17": {
   "pvp": 187.07,
-  "descuento": 0.25,
+  "descuento": 0.125,
   "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/24058-ajax-aj-rex2-b-repetidor-certificado-nfa2p-y-grado-2-conexion-via.html",
   "proveedor": "Orbita Digital",
   "ref": "AJ-REX2-B",
@@ -1069,7 +1069,7 @@
  },
  "B01": {
   "pvp": 5.53,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653510/1",
   "proveedor": "Grupo Elektra",
   "ref": "Legrand 032551 (cód. Elektra 0653510)",
@@ -1085,7 +1085,7 @@
  },
  "B02": {
   "pvp": 3.61,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653481/1",
   "proveedor": "Grupo Elektra",
   "ref": "Legrand 032503 (cód. Elektra 0653481)",
@@ -1101,7 +1101,7 @@
  },
  "B03": {
   "pvp": 7.03,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653504/1",
   "proveedor": "Grupo Elektra",
   "ref": "Legrand 032544 (cód. Elektra 0653504)",
@@ -1117,7 +1117,7 @@
  },
  "B04": {
   "pvp": 5.22,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.pccomponentes.com/keystone-wp-rojo-rj-45-hembra-10base-tx-utp-cat-6a-wpc-key-6aup-tl-r-plano",
   "proveedor": "PcComponentes",
   "ref": "WPC-KEY-6AUP-TL/R (P/N ANEAAA0267, cód. PcComponentes 10902732)",
@@ -1268,7 +1268,7 @@
  },
  "B19": {
   "pvp": 1234.83,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/680456/1",
   "proveedor": "Grupo Elektra",
   "ref": "Gaestopas VS1801042 (cód. Elektra 0680456)",
@@ -1300,7 +1300,7 @@
  },
  "B23": {
   "pvp": 13,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/705360/1",
   "proveedor": "Grupo Elektra",
   "ref": "Televés 200101 (cód. Elektra 0705360)",
@@ -1312,7 +1312,8 @@
   "web": {
    "fecha": "09/12/2026",
    "precio": 13
-  }
+  },
+  "neto": 12.19
  },
  "B24": {
   "pvp": 33.88,
@@ -1338,7 +1339,7 @@
  },
  "B25": {
   "pvp": 48.15,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/721101/1",
   "proveedor": "Grupo Elektra",
   "ref": "Gaestopas BF10VS (cód. Elektra 0721101)",
@@ -1354,7 +1355,7 @@
  },
  "B26": {
   "pvp": 15.4,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/726597/1",
   "proveedor": "Grupo Elektra",
   "ref": "Gaestopas GCR4 (cód. Elektra 0726597)",
@@ -1370,7 +1371,7 @@
  },
  "E17": {
   "pvp": 1.92,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.letronic.de/en/products/lapp/unitronic-j-hsth/j-hsthbd-4x2x08",
   "proveedor": "Letronic",
   "ref": "LAPP 30017788",
@@ -1384,7 +1385,7 @@
  },
  "T01": {
   "pvp": 61.32,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/antena-tdt-uhf-470-694mhz-conector-f-17db-lte2-5g-blue-in-de-ekselans-ek013027.html",
   "proveedor": "TDT Profesional",
   "ref": "EK BLUE IN 013027",
@@ -1396,7 +1397,7 @@
  },
  "T02": {
   "pvp": 54.5,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/antena-fm-dab-combinada-x2-conectores-f-1db-de-ekselans-ek012003.html",
   "proveedor": "TDT Profesional",
   "ref": "012003",
@@ -1409,7 +1410,7 @@
  },
  "T05A": {
   "pvp": 60.28,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/amplificador-monocanal-fm-dab-para-t03-t12.html",
   "proveedor": "TDT Profesional",
   "ref": "509012",
@@ -1422,7 +1423,7 @@
  },
  "T05C": {
   "pvp": 80.71,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/amplificador-monocanal-tdt-para-t03-t12-selectivo-tel509812.html",
   "proveedor": "TDT Profesional",
   "ref": "509812",
@@ -1434,7 +1435,7 @@
  },
  "T05D": {
   "pvp": 81.46,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/fuente-de-alimentacion-conmutada-t12.html",
   "proveedor": "TDT Profesional",
   "ref": "549812",
@@ -1446,7 +1447,7 @@
  },
  "T05E": {
   "pvp": 108.17,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/cofre-para-cabeceras-t03-t05-14-modulos-alimentacion.html",
   "proveedor": "TDT Profesional",
   "ref": "5069",
@@ -1459,7 +1460,7 @@
  },
  "T06": {
   "pvp": 279,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/multiswitch-estrella-final-de-cascada-9ex16s-sat-terr-21db-con-fa-incluida-de-ek-ek090046.html",
   "proveedor": "TDT Profesional",
   "ref": "MS QCF 916 090046",
@@ -1471,7 +1472,7 @@
  },
  "T08": {
   "pvp": 43.9,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/071010-fa-2600p-fuente-de-alim-12-vdc-2600-ma-67080",
   "proveedor": "Maxim Miranda B2B",
   "ref": "071010",
@@ -1485,7 +1486,7 @@
  },
  "T10": {
   "pvp": 154,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/080006-chr-tr-chasis-para-rack-6-unidades-67375",
   "proveedor": "Maxim Miranda B2B",
   "ref": "080006",
@@ -1499,7 +1500,7 @@
  },
  "T11": {
   "pvp": 534,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/082045-fa-524-key-fuente-alim-modular-5v24a-cm-key-67400",
   "proveedor": "Maxim Miranda B2B",
   "ref": "082045",
@@ -1513,7 +1514,7 @@
  },
  "T12": {
   "pvp": 2553,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/082255-cm-8sh-tc-transmodulador-8-tuners-s2-4xcofdmqam-flex-67368",
   "proveedor": "Maxim Miranda B2B",
   "ref": "082255",
@@ -1527,7 +1528,7 @@
  },
  "T13": {
   "pvp": 2887,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/082293-cm-8tc-ip-transmodulador-2-in-4-tuners-por-entrada-o-1-in-8-tuners-loop-tt2c-salida-ip-67393",
   "proveedor": "Maxim Miranda B2B",
   "ref": "082293",
@@ -1541,7 +1542,7 @@
  },
  "T14": {
   "pvp": 2281,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/082261-cm-4t-ci-ip-transmodulador-4-tuners-tt2c-salida-ip-2ci-67392",
   "proveedor": "Maxim Miranda B2B",
   "ref": "082261",
@@ -1555,7 +1556,7 @@
  },
  "T15": {
   "pvp": 2775,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
   "proveedor": "Maxim Miranda B2B",
   "ref": "082262",
@@ -1569,7 +1570,7 @@
  },
  "T16": {
   "pvp": 2775,
-  "descuento": 0,
+  "descuento": 0.15,
   "url": "https://b2b.maximmiranda.com/shop/082295-cm-8s-2ci-ip-transmodulador-8-tuners-s2-salida-ip-2ci-64-streams-67389",
   "proveedor": "Maxim Miranda B2B",
   "ref": "082295",
@@ -1583,7 +1584,7 @@
  },
  "T17": {
   "pvp": 0.47,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/conector-f-macho-roscado-con-aletas-y-ring-para-cable-6-6-7-3mm-de-ek-ekcfr6.html",
   "proveedor": "TDT Profesional",
   "ref": "CFR 6 EK 162015",
@@ -1627,7 +1628,7 @@
  },
  "T20A": {
   "pvp": 81.9,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/antena-parabolica-82cm-tipo-offset-38-52db-ods-82-1-embalaje-individual-de-ek-ek021047.html",
   "proveedor": "TDT Profesional",
   "ref": "ODS 82-1 021047 (embalaje individual)",
@@ -1672,7 +1673,7 @@
  },
  "T21": {
   "pvp": 7.13,
-  "descuento": 0,
+  "descuento": 0.05,
   "url": "https://www.tdtprofesional.com/es/derivador-5-2400mhz-4d-20db-planta-6-a-8-tel519344.html",
   "proveedor": "TDT Profesional",
   "ref": "519344",
@@ -1813,7 +1814,7 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 680.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "T22B": {
   "url": "",
@@ -1822,7 +1823,7 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 125.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "T22C": {
   "url": "",
@@ -1831,7 +1832,7 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 65.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "T22D": {
   "url": "",
@@ -1840,7 +1841,7 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 230.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "T22E": {
   "url": "",
@@ -1849,7 +1850,7 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 115.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "T22F": {
   "url": "",
@@ -1858,7 +1859,7 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 100.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "T22G": {
   "url": "",
@@ -1867,11 +1868,11 @@
   "sin_ficha": "Zettler Medicall no se vende en tiendas con precio público: hay que pedir precio a Johnson Controls o a su distribuidor.",
   "fuente": "Sin precio público: estimación de mercado",
   "pvp": 490.0,
-  "descuento": 0
+  "descuento": 0.125
  },
  "E03A": {
   "pvp": 29.21,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/119872/1",
   "proveedor": "Grupo Elektra",
   "ref": "Sofamel T101420 (cód. Elektra 0119872)",
@@ -1892,7 +1893,7 @@
  },
  "E03G": {
   "pvp": 3.12,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/003951/1",
   "proveedor": "Grupo Elektra",
   "ref": "KLK KU-1616 GALV (cód. Elektra 0003951)",
@@ -1906,7 +1907,7 @@
  },
  "E03B": {
   "pvp": 35.57,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/118325/1",
   "proveedor": "Grupo Elektra",
   "ref": "Famatel 3092 (cód. Elektra 0118325)",
@@ -1930,7 +1931,7 @@
  },
  "E13A": {
   "pvp": 11.38,
-  "descuento": 0,
+  "descuento": 0.225,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648368/1",
   "proveedor": "Grupo Elektra",
   "ref": "Schneider NU946054 + keystone Cat.6A (cód. Elektra 0648368)",
@@ -1944,7 +1945,7 @@
  },
  "E13B": {
   "pvp": 1.71,
-  "descuento": 0,
+  "descuento": 0.225,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648288/1",
   "proveedor": "Grupo Elektra",
   "ref": "NU7002 (Cód. Elektra 0648288)",
@@ -1965,7 +1966,7 @@
  },
  "E13C": {
   "pvp": 5.7,
-  "descuento": 0,
+  "descuento": 0.225,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/718678/1",
   "proveedor": "Grupo Elektra",
   "ref": "NU600254 (Cód. Elektra 0718678)",
@@ -1993,7 +1994,7 @@
  },
  "E14B": {
   "pvp": 5.96,
-  "descuento": 0,
+  "descuento": 0.225,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648365/1",
   "proveedor": "Grupo Elektra",
   "ref": "NU944154 (Cód. Elektra 0648365)",
@@ -2007,7 +2008,7 @@
  },
  "E22": {
   "pvp": 83.78,
-  "descuento": 0,
+  "descuento": 0.2,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/329946/1",
   "proveedor": "Grupo Elektra",
   "ref": "OBO 7202322 FBA-SP, gama PYROPLUG (Cód. Elektra 0329946)",
@@ -2109,7 +2110,7 @@
  },
  "T04B": {
   "pvp": 35.27,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.tdtprofesional.com/es/herraje-base-torre-180-especial-ict.html",
   "proveedor": "TDT Profesional",
   "ref": "Televés 3029 (SKU TEL3029)",
@@ -2123,7 +2124,7 @@
  },
  "T04C": {
   "pvp": 199.74,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.tdtprofesional.com/es/tramo-intermedio-torre-180-rpr-3-metros.html",
   "proveedor": "TDT Profesional",
   "ref": "Televés 3031 (SKU TEL3031)",
@@ -2137,7 +2138,7 @@
  },
  "T04D": {
   "pvp": 199.74,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.tdtprofesional.com/es/tramo-superior-torre-180-rpr-3-metros.html",
   "proveedor": "TDT Profesional",
   "ref": "Televés 3032 (SKU TEL3032)",
@@ -2151,7 +2152,7 @@
  },
  "T04E": {
   "pvp": 42.77,
-  "descuento": 0,
+  "descuento": 0.025,
   "url": "https://www.tdtprofesional.com/es/base-especial-ict-180-televes-3038.html",
   "proveedor": "TDT Profesional",
   "ref": "Televés 3038 (SKU TEL3038)",
@@ -2193,7 +2194,7 @@
  },
  "E09C": {
   "pvp": 20.12,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285046/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 63022304 (cód. Elektra 0285046)",
@@ -2208,7 +2209,7 @@
  },
  "E09D": {
   "pvp": 25.78,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285047/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 63022404 (cód. Elektra 0285047)",
@@ -2223,7 +2224,7 @@
  },
  "E09E": {
   "pvp": 29.63,
-  "descuento": 0,
+  "descuento": 0.4,
   "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285048/1",
   "proveedor": "Grupo Elektra",
   "ref": "PEMSA 63022504 (cód. Elektra 0285048)",

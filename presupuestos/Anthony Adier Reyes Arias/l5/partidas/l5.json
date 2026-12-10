@@ -45,7 +45,7 @@
    "desc": "Puesta a tierra de la instalación de comunicaciones",
    "cant": 1,
    "mo": 452.0,
-   "mat": 333.79,
+   "mat": 318.33,
    "mat_lineal": 211.35,
    "descompuesto": [
     {
@@ -78,7 +78,7 @@
      "desc": "Grapa para pica KLK KU-1616",
      "ud": "ud",
      "rend": 2,
-     "precio": 3.12
+     "precio": 2.5
     },
     {
      "tipo": "mat",
@@ -86,7 +86,7 @@
      "desc": "Caja de puente de seccionamiento Famatel 3092",
      "ud": "ud",
      "rend": 2,
-     "precio": 35.57
+     "precio": 28.46
     },
     {
      "tipo": "mat",
@@ -126,8 +126,8 @@
    "desc": "Bandeja de rejilla Rejiband 100x100",
    "cant": 82,
    "mo": 7.35,
-   "mat": 53.64,
-   "mat_lineal": 50.26,
+   "mat": 33.05,
+   "mat_lineal": 30.5,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -135,7 +135,7 @@
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
      "ud": "m",
      "rend": 1,
-     "precio": 49.39
+     "precio": 29.63
     },
     {
      "tipo": "mat",
@@ -143,7 +143,7 @@
      "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 2.97
+     "precio": 1.78
     },
     {
      "tipo": "mat",
@@ -198,8 +198,8 @@
    "desc": "Bandeja de rejilla Rejiband 200x100",
    "cant": 125,
    "mo": 9.04,
-   "mat": 68.52,
-   "mat_lineal": 65.14,
+   "mat": 41.98,
+   "mat_lineal": 39.43,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -207,7 +207,7 @@
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
      "ud": "m",
      "rend": 1,
-     "precio": 64.27
+     "precio": 38.56
     },
     {
      "tipo": "mat",
@@ -215,7 +215,7 @@
      "desc": "Soporte de suspensión central PEMSA para Rejiband",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 2.97
+     "precio": 1.78
     },
     {
      "tipo": "mat",
@@ -270,8 +270,8 @@
    "desc": "Bandeja de rejilla Rejiband 300x100",
    "cant": 206,
    "mo": 11.3,
-   "mat": 100.55,
-   "mat_lineal": 85.17,
+   "mat": 61.2,
+   "mat_lineal": 51.45,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -279,7 +279,7 @@
      "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
      "ud": "m",
      "rend": 1,
-     "precio": 84.3
+     "precio": 50.58
     },
     {
      "tipo": "mat",
@@ -287,7 +287,7 @@
      "desc": "Suspensión Omega S-PLUS GS PEMSA 63022304 para Rejiband de 300 mm",
      "ud": "ud",
      "rend": 0.7,
-     "precio": 20.12
+     "precio": 12.07
     },
     {
      "tipo": "mat",
@@ -343,8 +343,8 @@
    "desc": "Punto de canalización de comunicaciones",
    "cant": 288,
    "mo": 12.15,
-   "mat": 18.82,
-   "mat_lineal": 18.32,
+   "mat": 13.3,
+   "mat_lineal": 12.8,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -352,7 +352,7 @@
      "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 8,
-     "precio": 2.29
+     "precio": 1.6
     },
     {
      "tipo": "mat",
@@ -392,8 +392,8 @@
    "desc": "Cable de fibra OS2 24 fibras monomodo armado",
    "cant": 20,
    "mo": 4.52,
-   "mat": 9.77,
-   "mat_lineal": 5.53,
+   "mat": 8.1,
+   "mat_lineal": 4.7,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -401,7 +401,7 @@
      "desc": "Cable de fibra OS2 24 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032551",
      "ud": "m",
      "rend": 1,
-     "precio": 5.53
+     "precio": 4.7
     },
     {
      "tipo": "mat",
@@ -409,7 +409,7 @@
      "desc": "Masilla ignífuga OBO FBA-SP 310 ml para sellado de pasos",
      "ud": "ud",
      "rend": 0.05,
-     "precio": 83.78
+     "precio": 67.02
     },
     {
      "tipo": "mat",
@@ -448,8 +448,8 @@
    "desc": "Cable de fibra OM4 8 fibras de interior",
    "cant": 34,
    "mo": 2.54,
-   "mat": 7.08,
-   "mat_lineal": 7.03,
+   "mat": 5.67,
+   "mat_lineal": 5.62,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -457,7 +457,7 @@
      "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
      "ud": "m",
      "rend": 1,
-     "precio": 7.03
+     "precio": 5.62
     },
     {
      "tipo": "mat",
@@ -716,7 +716,7 @@
    "desc": "Toma RJ45 Cat.6A UTP en mecanismo NEW UNICA (habitaciones)",
    "cant": 146,
    "mo": 9.15,
-   "mat": 24.42,
+   "mat": 20.44,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -733,7 +733,7 @@
      "desc": "Carátula RJ45 1 módulo keystone NEW UNICA antracita Schneider NU946054",
      "ud": "ud",
      "rend": 1,
-     "precio": 11.38
+     "precio": 8.82
     },
     {
      "tipo": "mat",
@@ -749,7 +749,7 @@
      "desc": "Marco NEW UNICA 1 elemento antracita",
      "ud": "ud",
      "rend": 1,
-     "precio": 5.7
+     "precio": 4.42
     },
     {
      "tipo": "mat",
@@ -757,7 +757,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mat",
@@ -966,7 +966,7 @@
    "desc": "Switch Cisco Catalyst C1300-48MGP-4X",
    "cant": 1,
    "mo": 91.5,
-   "mat": 2481.94,
+   "mat": 2389.77,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -975,7 +975,7 @@
      "desc": "Switch Cisco Catalyst C1300-48MGP-4X",
      "ud": "ud",
      "rend": 1,
-     "precio": 2329.5
+     "precio": 2248.76
     },
     {
      "tipo": "mat",
@@ -983,7 +983,7 @@
      "desc": "Módulo Cisco SFP-10G-SR",
      "ud": "ud",
      "rend": 1,
-     "precio": 152.44
+     "precio": 141.01
     },
     {
      "tipo": "mo",
@@ -996,7 +996,8 @@
    ],
    "longDesc": "Switch gestionable Cisco C1300-48MGP-4X (48 puertos PoE+: 32 de 1G y 16 multigigabit de 2,5G, y 4 SFP+ 10G), incluso módulo de fibra 10G SFP multimodo; instalado, configurado y funcionando.",
    "old_id": "2.3.3.1 · 3d3tt16.03.01",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "03.002",
@@ -1006,7 +1007,7 @@
    "desc": "OPCIONAL — Switches de acceso adicionales Cisco C1300-48MGP-4X",
    "cant": 6,
    "mo": 123.48,
-   "mat": 2585.26,
+   "mat": 2493.09,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1015,7 +1016,7 @@
      "desc": "Switch Cisco Catalyst C1300-48MGP-4X",
      "ud": "ud",
      "rend": 1,
-     "precio": 2329.5
+     "precio": 2248.76
     },
     {
      "tipo": "mat",
@@ -1023,7 +1024,7 @@
      "desc": "Módulo Cisco SFP-10G-SR",
      "ud": "ud",
      "rend": 1,
-     "precio": 152.44
+     "precio": 141.01
     },
     {
      "tipo": "mo",
@@ -1054,7 +1055,8 @@
    "motivo": "Hay 294 tomas RJ45 y solo 1 switch de 48 puertos: faltan unos 246 puertos. Si la electrónica de las habitaciones la aporta la propiedad o el operador, no hace falta; si no, son 6 switches más. Confirmar con la constructora antes de ofertar.",
    "nueva": true,
    "oculto": true,
-   "etiqueta_oculto": "OPCIONAL · no suma en el total"
+   "etiqueta_oculto": "OPCIONAL · no suma en el total",
+   "bi_modifier": -7
   },
   {
    "id": "03.003",
@@ -1064,7 +1066,7 @@
    "desc": "Switch Cisco Catalyst C1300-12XS",
    "cant": 1,
    "mo": 61.0,
-   "mat": 1231.02,
+   "mat": 1200.24,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1073,7 +1075,7 @@
      "desc": "Switch Cisco Catalyst C1300-12XS",
      "ud": "ud",
      "rend": 1,
-     "precio": 1231.02
+     "precio": 1200.24
     },
     {
      "tipo": "mo",
@@ -1087,7 +1089,8 @@
    "longDesc": "Switch de agregación Cisco C1300-12XS (12 puertos SFP+ 10G); instalado, configurado y funcionando.",
    "old_id": "2.3.3.2 · 3d3tt16.03.02",
    "cant_original": 1,
-   "motivo": "Código corregido: en el original aparece «3d3tt16.03.02¶» con un carácter extraño que rompe las búsquedas en Excel."
+   "motivo": "Código corregido: en el original aparece «3d3tt16.03.02¶» con un carácter extraño que rompe las búsquedas en Excel.",
+   "bi_modifier": -7
   },
   {
    "id": "03.004",
@@ -1097,7 +1100,7 @@
    "desc": "Módulo Cisco SFP-10G-SR",
    "cant": 4,
    "mo": 3.05,
-   "mat": 152.44,
+   "mat": 141.01,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1106,7 +1109,7 @@
      "desc": "Módulo Cisco SFP-10G-SR",
      "ud": "ud",
      "rend": 1,
-     "precio": 152.44
+     "precio": 141.01
     },
     {
      "tipo": "mo",
@@ -1119,7 +1122,8 @@
    ],
    "longDesc": "Módulo Cisco SFP-10G-SR",
    "old_id": "2.3.3.3 · 3d3tt16.03.03",
-   "cant_original": 4
+   "cant_original": 4,
+   "bi_modifier": -7
   },
   {
    "id": "03.005",
@@ -1151,7 +1155,8 @@
    ],
    "longDesc": "Router MikroTik CCR2116-12G-4S+; instalado, configurado y funcionando.",
    "old_id": "2.3.3.4 · 3d3tt16.03.05",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "03.006",
@@ -1183,7 +1188,8 @@
    ],
    "longDesc": "Módulo MikroTik S+85DLC03D (10G SR)",
    "old_id": "2.3.3.5 · 3d3tt16.03.06",
-   "cant_original": 2
+   "cant_original": 2,
+   "bi_modifier": -7
   },
   {
    "id": "03.007",
@@ -1193,7 +1199,7 @@
    "desc": "SAI Salicru SLC-3000-TWIN RT3 (3 kVA / 3 kW)",
    "cant": 2,
    "mo": 56.5,
-   "mat": 968.12,
+   "mat": 917.07,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1202,7 +1208,7 @@
      "desc": "SAI Salicru SLC-3000-TWIN RT3 (3 kVA / 3 kW, rack 2U)",
      "ud": "ud",
      "rend": 1,
-     "precio": 966.12
+     "precio": 915.07
     },
     {
      "tipo": "mat",
@@ -1234,7 +1240,8 @@
    "cant_original": 2,
    "motivo": "La descripción pide a la vez «3 kW de potencia activa» y «factor de potencia en salida 0,9», que no casan (3 kVA × 0,9 = 2,7 kW). El RT2 está descatalogado: se presupuesta su sustituto, el SLC-3000-TWIN RT3 (3 kVA / 3 kW, FP 1), que da los 3 kW.",
    "cambio_modelo": true,
-   "titulo_original": "SAI II / II 3 kW - 10min 50 Hz (Salicru SLC 3000 TWIN RT2)"
+   "titulo_original": "SAI II / II 3 kW - 10min 50 Hz (Salicru SLC 3000 TWIN RT2)",
+   "bi_modifier": -7
   },
   {
    "id": "03.008",
@@ -1285,7 +1292,8 @@
    "cant_original": 1,
    "motivo": "La serie PRO2 de 4 a 10 kVA está descatalogada. Se presupuesta su sucesor, el SLC-10000-TWIN PRO3: 10 kVA / 10 kW, FP 1, con Ethernet de serie.",
    "cambio_modelo": true,
-   "titulo_original": "SAI SCL10000-TWIN PRO2 (Salicru SLC-10000-TWIN PRO2)"
+   "titulo_original": "SAI SCL10000-TWIN PRO2 (Salicru SLC-10000-TWIN PRO2)",
+   "bi_modifier": -7
   },
   {
    "id": "03.009",
@@ -1295,7 +1303,7 @@
    "desc": "Tarjeta SNMP para SAI",
    "cant": 2,
    "mo": 15.25,
-   "mat": 255.68,
+   "mat": 236.5,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1304,7 +1312,7 @@
      "desc": "Tarjeta SNMP Salicru GX5 CS141MINI (663AA002207)",
      "ud": "ud",
      "rend": 1,
-     "precio": 255.68
+     "precio": 236.5
     },
     {
      "tipo": "mo",
@@ -1318,7 +1326,8 @@
    "longDesc": "Adaptador SNMP en formato tarjeta para integrar el SAI en la red (IP), con software, cable de configuración, MIB y entradas para sondas de temperatura y humedad.",
    "old_id": "2.3.3.8 · 3d3tt16.03.09",
    "cant_original": 2,
-   "motivo": "Se presupuesta la medición: 2 tarjetas para 3 SAI (2 de 3 kVA y 1 de 10 kVA). El PRO3 de 10 kVA ya trae Ethernet de serie; una tercera tarjeta solo haría falta si la propiedad quiere los 3 SAI en el mismo sistema SNMP."
+   "motivo": "Se presupuesta la medición: 2 tarjetas para 3 SAI (2 de 3 kVA y 1 de 10 kVA). El PRO3 de 10 kVA ya trae Ethernet de serie; una tercera tarjeta solo haría falta si la propiedad quiere los 3 SAI en el mismo sistema SNMP.",
+   "bi_modifier": -7
   },
   {
    "id": "03.010",
@@ -1351,7 +1360,8 @@
    "longDesc": "Soporte de rack 19\" Cisco RCKMNT-CMPCT-1K= (para el C1300-12XS)",
    "old_id": "2.3.3.10 · 3d3tt16.03.11",
    "cant_original": 2,
-   "motivo": "El C1300-12XS no mide 19\" ni trae orejas: necesita este soporte (Cisco lo indica para los modelos de 8, 12 y 16 puertos). El C1300-48MGP-4X sí trae orejas. Hace falta 1, no 2."
+   "motivo": "El C1300-12XS no mide 19\" ni trae orejas: necesita este soporte (Cisco lo indica para los modelos de 8, 12 y 16 puertos). El C1300-48MGP-4X sí trae orejas. Hace falta 1, no 2.",
+   "bi_modifier": -7
   },
   {
    "id": "04.001",
@@ -1361,7 +1371,7 @@
    "desc": "Armario rack de suelo 19\" 42U 2000x800x1000",
    "cant": 2,
    "mo": 141.25,
-   "mat": 1239.83,
+   "mat": 992.86,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1370,7 +1380,7 @@
      "desc": "Armario rack de suelo 19\" 42U 800x1000 Gaestopas VS1801042 (puerta delantera de cristal, trasera ciega)",
      "ud": "ud",
      "rend": 1,
-     "precio": 1234.83
+     "precio": 987.86
     },
     {
      "tipo": "mat",
@@ -1769,7 +1779,7 @@
    "desc": "Sistema de autocierre 13 mm negro, rollo 25 m",
    "cant": 12,
    "mo": 2.6,
-   "mat": 20.31,
+   "mat": 19.05,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1778,7 +1788,7 @@
      "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
      "ud": "ud",
      "rend": 1.5625,
-     "precio": 13
+     "precio": 12.19
     },
     {
      "tipo": "mo",
@@ -1900,7 +1910,7 @@
    "desc": "Bandeja regulable con 4 soportes para rack de 1000 mm",
    "cant": 2,
    "mo": 6.5,
-   "mat": 48.15,
+   "mat": 38.52,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1909,7 +1919,7 @@
      "desc": "Bandeja fija 19\" de 4 puntos Gaestopas BF10VS para armario VS de 1000 mm",
      "ud": "ud",
      "rend": 1,
-     "precio": 48.15
+     "precio": 38.52
     },
     {
      "tipo": "mo",
@@ -1932,7 +1942,7 @@
    "desc": "Kit de unión en batería de armarios rack",
    "cant": 1,
    "mo": 56.5,
-   "mat": 15.4,
+   "mat": 12.32,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -1941,7 +1951,7 @@
      "desc": "Kit de unión de racks Gaestopas GCR4",
      "ud": "ud",
      "rend": 1,
-     "precio": 15.4
+     "precio": 12.32
     },
     {
      "tipo": "mo",
@@ -2075,7 +2085,8 @@
    "motivo": "Se miden 53 cámaras (4 bullet + 45 domo 3441 + 4 domo 5442) y un solo NVR de 32 canales: 21 cámaras se quedarían sin grabar. Se cambia a NVR de 64 canales: 1 ud = 64 canales.",
    "cambio_modelo": true,
    "titulo_original": "CENTRAL DE GRABACIÓN NVR5432-16P-I (32 canales)",
-   "nota_cliente": "El NVR5864-EI2 admite RAID 0/1/5/6/10 (ficha de Dahua). Si la propiedad pide RAID 5 o 6, se pierde capacidad útil de grabación y habría que recalcular los discos."
+   "nota_cliente": "El NVR5864-EI2 admite RAID 0/1/5/6/10 (ficha de Dahua). Si la propiedad pide RAID 5 o 6, se pierde capacidad útil de grabación y habría que recalcular los discos.",
+   "bi_modifier": -7
   },
   {
    "id": "06.002",
@@ -2110,7 +2121,8 @@
    "cant_original": 4,
    "motivo": "«SATA4000SV35» no es un modelo de Seagate (es un código interno de un distribuidor): el SkyHawk de 4 TB es el ST4000VX016. Se presupuesta la medición: 4 discos (16 TB) dan unos 14 días de grabación continua a 2 Mbps por cámara. Propuesta de mejora, a criterio de la propiedad: con 8 discos por NVR (8) se llega a unos 28 días (la AEPD permite hasta 30).",
    "cambio_modelo": true,
-   "titulo_original": "HDD SATA 4TB Seagate SATA4000SV35"
+   "titulo_original": "HDD SATA 4TB Seagate SATA4000SV35",
+   "bi_modifier": -7
   },
   {
    "id": "06.003",
@@ -2145,7 +2157,8 @@
    "cant_original": 3,
    "motivo": "Se presupuesta la medición: un switch de agregación por cada switch PoE medido (3). Propuesta de mejora, a criterio de la DF: un solo equipo de 24 puertos SFP agruparía la fibra de todos los switches de planta (3 enlaces).",
    "cambio_modelo": true,
-   "titulo_original": "Switch 24 puertos PFS5936-24GF8GT4XF"
+   "titulo_original": "Switch 24 puertos PFS5936-24GF8GT4XF",
+   "bi_modifier": -7
   },
   {
    "id": "06.004",
@@ -2178,7 +2191,8 @@
    "longDesc": "Switch PoE Dahua PFS4226-24ET-360: 24 puertos PoE (2 de 90 W), 2 uplink combo RJ45/SFP, 360 W; instalado.",
    "old_id": "2.9.1.4 · 3d3tt22.01.04",
    "cant_original": 3,
-   "motivo": "Código corregido («3d3tt22.01.04¶» llevaba un carácter extraño). Los 72 puertos PoE cubren las 53 cámaras y las 2 placas de calle."
+   "motivo": "Código corregido («3d3tt22.01.04¶» llevaba un carácter extraño). Los 72 puertos PoE cubren las 53 cámaras y las 2 placas de calle.",
+   "bi_modifier": -7
   },
   {
    "id": "06.005",
@@ -2212,7 +2226,8 @@
    "old_id": "2.9.1.5 · 3d3tt22.01.05",
    "cant_original": 8,
    "motivo": "Se presupuesta la medición (8 de cada), coherente con los 3 switches de agregación medidos. Si se agrupa todo en un solo switch de agregación (propuesta de mejora), bastan 3: un módulo T y uno R por switch PoE.",
-   "nota_cliente": "Los módulos medidos son monomodo y la fibra que llega a los racks de planta es multimodo OM4: un SFP monomodo no debe usarse sobre fibra multimodo. Antes de pedirlos, la dirección facultativa debe confirmar por qué fibra van los enlaces del CCTV; si es la OM4, se cambian por SFP multimodo (más baratos)."
+   "nota_cliente": "Los módulos medidos son monomodo y la fibra que llega a los racks de planta es multimodo OM4: un SFP monomodo no debe usarse sobre fibra multimodo. Antes de pedirlos, la dirección facultativa debe confirmar por qué fibra van los enlaces del CCTV; si es la OM4, se cambian por SFP multimodo (más baratos).",
+   "bi_modifier": -7
   },
   {
    "id": "06.006",
@@ -2245,7 +2260,8 @@
    "longDesc": "Módulo SFP Dahua GSFP-1310R-20-SMF, BiDi monomodo LC 1 Gbps 20 km; instalado.",
    "old_id": "2.9.1.6 · 3d3tt22.01.06",
    "cant_original": 8,
-   "motivo": "Pareja del módulo anterior (uno por enlace)."
+   "motivo": "Pareja del módulo anterior (uno por enlace).",
+   "bi_modifier": -7
   },
   {
    "id": "06.007",
@@ -2301,7 +2317,8 @@
    ],
    "longDesc": "Cámara bullet Dahua IPC-HFW3441T-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, WDR, micrófono, PoE, con soporte; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.7 · 3d3tt22.01.07",
-   "cant_original": 4
+   "cant_original": 4,
+   "bi_modifier": -7
   },
   {
    "id": "06.008",
@@ -2357,7 +2374,8 @@
    ],
    "longDesc": "Cámara domo Dahua IPC-HDBW3441R-ZS-S2, 4 MP, óptica motorizada 2,7-13,5 mm, Starlight, micrófono, PoE; incluso conectores RJ45 de campo en los dos extremos del cable (la cámara va directa al switch PoE, sin pasar por el panel). Instalada, orientada y configurada.",
    "old_id": "2.9.1.8 · 3d3tt22.01.08",
-   "cant_original": 45
+   "cant_original": 45,
+   "bi_modifier": -7
   },
   {
    "id": "06.009",
@@ -2416,7 +2434,8 @@
    "cant_original": 4,
    "motivo": "El IPC-HDBW5442E-ZE está descatalogado (fin de vida en Dahua) y no se encuentra a la venta. Se presupuesta el IPC-HDBW5441E-ZE, domo WizMind de 4 MP con óptica motorizada 2,7-13,5 mm.",
    "cambio_modelo": true,
-   "titulo_original": "Domo IP DAHUA IPC-HDBW5442E-ZE"
+   "titulo_original": "Domo IP DAHUA IPC-HDBW5442E-ZE",
+   "bi_modifier": -7
   },
   {
    "id": "06.010",
@@ -2464,7 +2483,8 @@
    ],
    "longDesc": "Kit de videoportero IP 2 hilos de superficie Dahua KTD01L(S) con placa exterior y monitor interior; instalado, conexionado y probado.",
    "old_id": "2.9.1.10 · 3d3tt22.01.09",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "06.011",
@@ -2514,7 +2534,8 @@
    "old_id": "2.9.1.11 · 3d3tt22.01.10",
    "cant_original": 2,
    "cambio_modelo": true,
-   "titulo_original": "Estación exterior VTO2202F-P-S2"
+   "titulo_original": "Estación exterior VTO2202F-P-S2",
+   "bi_modifier": -7
   },
   {
    "id": "06.012",
@@ -2546,7 +2567,8 @@
    ],
    "longDesc": "Caja de superficie Dahua VTM115",
    "old_id": "2.9.1.12 · 3d3tt22.01.11",
-   "cant_original": 2
+   "cant_original": 2,
+   "bi_modifier": -7
   },
   {
    "id": "06.013",
@@ -2578,7 +2600,8 @@
    ],
    "longDesc": "Software base Dahua DSS Professional V8 vídeo (DSSPro8-Video-Base), instalado en el servidor, con alta de grabadores, cámaras y usuarios.",
    "old_id": "2.9.1.13 · 3d3tt22.01.12",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "06.014",
@@ -2611,7 +2634,8 @@
    "longDesc": "Licencia DSS Pro V8 de 1 canal de vídeo",
    "old_id": "2.9.1.14 · 3d3tt22.01.13",
    "cant_original": 1,
-   "motivo": "Hay 53 cámaras y la licencia base DSS Pro V8 incluye 16 canales: faltan 37 licencias de canal (la constructora mide 1)."
+   "motivo": "Hay 53 cámaras y la licencia base DSS Pro V8 incluye 16 canales: faltan 37 licencias de canal (la constructora mide 1).",
+   "bi_modifier": -7
   },
   {
    "id": "06.015",
@@ -2644,7 +2668,8 @@
    "longDesc": "Licencia base DSS Pro V8 control de accesos",
    "old_id": "2.9.1.15 · 3d3tt22.01.14",
    "cant_original": 1,
-   "motivo": "En la medición no hay ningún lector ni controlador de accesos. Esta licencia solo tiene sentido si la DF prevé control de accesos o si la exige la integración de los videoporteros: conviene preguntarlo."
+   "motivo": "En la medición no hay ningún lector ni controlador de accesos. Esta licencia solo tiene sentido si la DF prevé control de accesos o si la exige la integración de los videoporteros: conviene preguntarlo.",
+   "bi_modifier": -7
   },
   {
    "id": "06.016",
@@ -2677,7 +2702,8 @@
    "longDesc": "Licencia DSS Pro V8 de 1 videoportero",
    "old_id": "2.9.1.16 · 3d3tt22.01.15",
    "cant_original": 1,
-   "motivo": "Se licencia cada dispositivo de videoportero dado de alta en DSS: 3 placas exteriores (la del kit + 2 VTO2202F-P-S3) y el monitor interior del kit = 4 licencias (la constructora mide 1)."
+   "motivo": "Se licencia cada dispositivo de videoportero dado de alta en DSS: 3 placas exteriores (la del kit + 2 VTO2202F-P-S3) y el monitor interior del kit = 4 licencias (la constructora mide 1).",
+   "bi_modifier": -7
   },
   {
    "id": "06.017",
@@ -2729,7 +2755,8 @@
    "motivo": "El ADVANCE-SERVER-R3 ya no se fabrica. Se presupuesta un servidor actual con el mismo número de núcleos que pide la hoja (12): HPE ProLiant ML110 Gen11 con Xeon Silver 4510, montado en el rack con su kit de raíles, y una licencia de Windows Server, porque el servidor HPE se entrega sin sistema operativo. DSS Pro solo gestiona (la grabación la hacen los NVR): 32 GB bastan.",
    "cambio_modelo": true,
    "titulo_original": "Servidor 4U 12 cores Dahua ADVANCE-SERVER-R3",
-   "nota_cliente": "El ML110 se monta en el rack con el kit de conversión torre/rack HPE P47394-B21."
+   "nota_cliente": "El ML110 se monta en el rack con el kit de conversión torre/rack HPE P47394-B21.",
+   "bi_modifier": -7
   },
   {
    "id": "06.018",
@@ -2739,7 +2766,7 @@
    "desc": "Estación cliente Windows 11 Pro para videovigilancia",
    "cant": 1,
    "mo": 91.5,
-   "mat": 1090.98,
+   "mat": 1063.71,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2748,7 +2775,7 @@
      "desc": "Estación cliente PC Windows 11 Pro con gráfica de 4 salidas",
      "ud": "ud",
      "rend": 1,
-     "precio": 1090.98
+     "precio": 1063.71
     },
     {
      "tipo": "mo",
@@ -2764,7 +2791,8 @@
    "cant_original": 1,
    "motivo": "Windows 10 está sin soporte desde octubre de 2025: se presupuesta Windows 11 Pro. La medición pide «4 monitores» en la estación y además mide 4 monitores Dahua de 32\" aparte: se entiende que son los mismos (los 32\" van a la estación y al decodificador) y no se duplican.",
    "cambio_modelo": true,
-   "titulo_original": "Estac.Cliente Win10 PRO 4Mon"
+   "titulo_original": "Estac.Cliente Win10 PRO 4Mon",
+   "bi_modifier": -7
   },
   {
    "id": "06.019",
@@ -2799,7 +2827,8 @@
    "cant_original": 1,
    "motivo": "El NVD1805DH-4I-4K es un decodificador de videowall de 18 salidas HDMI (chasis de 2,5U) para mover solo 4 monitores, y no tiene precio en Europa. Se presupuesta el NVD0405DU-2I-8K, de 4 salidas.",
    "cambio_modelo": true,
-   "titulo_original": "Decodificador NVD1805DH-4I-4K"
+   "titulo_original": "Decodificador NVD1805DH-4I-4K",
+   "bi_modifier": -7
   },
   {
    "id": "06.020",
@@ -2835,7 +2864,8 @@
    "motivo": "El LM32-S200 no se encuentra a la venta en España. Se presupuesta el LM32-F200N, el monitor Dahua de 32\" disponible. Si la propiedad exige uso 24/7 o 500 nits, hay que pedir precio del S200.",
    "cambio_modelo": true,
    "titulo_original": "Monitor LM32-S200",
-   "nota_cliente": "Se instala con su propia peana, como pide la medición. Si los monitores van a pared, hace falta un soporte VESA por monitor (no incluido)."
+   "nota_cliente": "Se instala con su propia peana, como pide la medición. Si los monitores van a pared, hace falta un soporte VESA por monitor (no incluido).",
+   "bi_modifier": -7
   },
   {
    "id": "06.021",
@@ -2845,7 +2875,7 @@
    "desc": "Central Ajax Hub 2 (4G)",
    "cant": 1,
    "mo": 61.0,
-   "mat": 298.33,
+   "mat": 261.04,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2854,7 +2884,7 @@
      "desc": "Ajax Hub 2 (4G) negro",
      "ud": "ud",
      "rend": 1,
-     "precio": 298.33
+     "precio": 261.04
     },
     {
      "tipo": "mo",
@@ -2867,7 +2897,8 @@
    ],
    "longDesc": "Central Ajax Hub 2 (4G)",
    "old_id": "2.9.1.21 · 3d3tt22.01.21",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "06.022",
@@ -2877,7 +2908,7 @@
    "desc": "Teclado Ajax KeyPad Plus",
    "cant": 1,
    "mo": 15.25,
-   "mat": 112.88,
+   "mat": 98.77,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2886,7 +2917,7 @@
      "desc": "Ajax KeyPad Plus negro",
      "ud": "ud",
      "rend": 1,
-     "precio": 112.88
+     "precio": 98.77
     },
     {
      "tipo": "mo",
@@ -2899,7 +2930,8 @@
    ],
    "longDesc": "Teclado Ajax KeyPad Plus",
    "old_id": "2.9.1.22 · 3d3tt22.01.22",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "06.023",
@@ -2909,7 +2941,7 @@
    "desc": "Contacto magnético Ajax DoorProtect Plus",
    "cant": 22,
    "mo": 9.15,
-   "mat": 56.44,
+   "mat": 49.38,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2918,7 +2950,7 @@
      "desc": "Ajax DoorProtect Plus negro",
      "ud": "ud",
      "rend": 1,
-     "precio": 56.44
+     "precio": 49.38
     },
     {
      "tipo": "mo",
@@ -2931,7 +2963,8 @@
    ],
    "longDesc": "Contacto magnético Ajax DoorProtect Plus",
    "old_id": "2.9.1.23 · 3d3tt22.01.23",
-   "cant_original": 22
+   "cant_original": 22,
+   "bi_modifier": -7
   },
   {
    "id": "06.024",
@@ -2941,7 +2974,7 @@
    "desc": "Detector PIR Ajax MotionProtect",
    "cant": 21,
    "mo": 9.15,
-   "mat": 61.28,
+   "mat": 53.62,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2950,7 +2983,7 @@
      "desc": "Ajax MotionProtect negro",
      "ud": "ud",
      "rend": 1,
-     "precio": 61.28
+     "precio": 53.62
     },
     {
      "tipo": "mo",
@@ -2963,7 +2996,8 @@
    ],
    "longDesc": "Detector PIR Ajax MotionProtect",
    "old_id": "2.9.1.24 · 3d3tt22.01.24",
-   "cant_original": 21
+   "cant_original": 21,
+   "bi_modifier": -7
   },
   {
    "id": "06.025",
@@ -2973,7 +3007,7 @@
    "desc": "Mando Ajax SpaceControl",
    "cant": 4,
    "mo": 4.58,
-   "mat": 30.64,
+   "mat": 26.81,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -2982,7 +3016,7 @@
      "desc": "Ajax SpaceControl negro",
      "ud": "ud",
      "rend": 1,
-     "precio": 30.64
+     "precio": 26.81
     },
     {
      "tipo": "mo",
@@ -2995,7 +3029,8 @@
    ],
    "longDesc": "Mando Ajax SpaceControl",
    "old_id": "2.9.1.25 · 3d3tt22.01.25",
-   "cant_original": 4
+   "cant_original": 4,
+   "bi_modifier": -7
   },
   {
    "id": "06.026",
@@ -3027,7 +3062,8 @@
    ],
    "longDesc": "Llaveros Ajax Tag (3 unidades)",
    "old_id": "2.9.1.27 · 3d3tt22.01.27",
-   "cant_original": 10
+   "cant_original": 10,
+   "bi_modifier": -7
   },
   {
    "id": "06.027",
@@ -3037,7 +3073,7 @@
    "desc": "Sirena exterior Ajax StreetSiren",
    "cant": 1,
    "mo": 42.38,
-   "mat": 124.56,
+   "mat": 109.24,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3046,7 +3082,7 @@
      "desc": "Ajax StreetSiren negra",
      "ud": "ud",
      "rend": 1,
-     "precio": 122.56
+     "precio": 107.24
     },
     {
      "tipo": "mat",
@@ -3075,7 +3111,8 @@
    ],
    "longDesc": "Sirena exterior Ajax StreetSiren",
    "old_id": "2.9.1.26 · 3d3tt22.01.26",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "06.028",
@@ -3085,7 +3122,7 @@
    "desc": "OPCIONAL — Repetidor de señal Ajax ReX 2",
    "cant": 2,
    "mo": 30.5,
-   "mat": 140.3,
+   "mat": 163.69,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3094,7 +3131,7 @@
      "desc": "Ajax ReX 2 repetidor de señal",
      "ud": "ud",
      "rend": 1,
-     "precio": 140.3
+     "precio": 163.69
     },
     {
      "tipo": "mo",
@@ -3109,7 +3146,8 @@
    "motivo": "Con 43 detectores repartidos por varias plantas, la radio del hub puede no llegar a todos (forjados de hormigón). Se recomienda una prueba de cobertura; si falla, 2 repetidores.",
    "nueva": true,
    "oculto": true,
-   "etiqueta_oculto": "OPCIONAL · no suma en el total"
+   "etiqueta_oculto": "OPCIONAL · no suma en el total",
+   "bi_modifier": -7
   },
   {
    "id": "06.029",
@@ -3142,7 +3180,8 @@
    "longDesc": "Soporte de pared exterior para cámara domo",
    "old_id": "2.9.1.28 · 3d3tt22.01.28",
    "cant_original": 4,
-   "motivo": "Solo se miden 4 soportes para 49 domos. Si hay más domos en exterior o en fachada, harán falta más. Confirmar con planos."
+   "motivo": "Solo se miden 4 soportes para 49 domos. Si hay más domos en exterior o en fachada, harán falta más. Confirmar con planos.",
+   "bi_modifier": -7
   },
   {
    "id": "07.001",
@@ -3152,7 +3191,7 @@
    "desc": "Sistema de captación RTV (UHF, FM y DAB) con mástil y torreta",
    "cant": 1,
    "mo": 565.0,
-   "mat": 688.92,
+   "mat": 671.19,
    "mat_lineal": 35.6,
    "descompuesto": [
     {
@@ -3161,7 +3200,7 @@
      "desc": "Antena UHF Ekselans EK BLUE (LTE2, filtro 5G)",
      "ud": "ud",
      "rend": 1,
-     "precio": 61.32
+     "precio": 58.25
     },
     {
      "tipo": "mat",
@@ -3169,7 +3208,7 @@
      "desc": "Antena combinada FM + DAB Ekselans 012003 (sustituye a las antenas FM y DAB separadas)",
      "ud": "ud",
      "rend": 1,
-     "precio": 54.5
+     "precio": 51.77
     },
     {
      "tipo": "mat",
@@ -3185,7 +3224,7 @@
      "desc": "Herraje empotrable Televés 3029 para torre 180",
      "ud": "ud",
      "rend": 1,
-     "precio": 35.27
+     "precio": 34.39
     },
     {
      "tipo": "mat",
@@ -3193,7 +3232,7 @@
      "desc": "Tramo intermedio 3 m torre 180 Televés 3031",
      "ud": "ud",
      "rend": 1,
-     "precio": 199.74
+     "precio": 194.75
     },
     {
      "tipo": "mat",
@@ -3201,7 +3240,7 @@
      "desc": "Tramo superior 3 m torre 180 Televés 3032",
      "ud": "ud",
      "rend": 1,
-     "precio": 199.74
+     "precio": 194.75
     },
     {
      "tipo": "mat",
@@ -3209,7 +3248,7 @@
      "desc": "Base fija atornillable torre 180 Televés 3038",
      "ud": "ud",
      "rend": 1,
-     "precio": 42.77
+     "precio": 41.7
     },
     {
      "tipo": "mat",
@@ -3254,7 +3293,8 @@
    ],
    "longDesc": "Antena UHF Ekselans EK BLUE y antena combinada FM + DAB Ekselans (equivalentes a las Televés de la medición), mástil de 3 m Ø45 y torreta autoestable serie 180, incluso cable coaxial hasta la cabecera; instalado.",
    "old_id": "2.9.2.1.1 · 3d3tt22.02.02.01",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "07.002",
@@ -3264,7 +3304,7 @@
    "desc": "Equipo de cabecera terrestre Televés T12",
    "cant": 1,
    "mo": 183.0,
-   "mat": 1094.05,
+   "mat": 1041.16,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3273,7 +3313,7 @@
      "desc": "Amplificador Televés T12 FM/DAB 509012",
      "ud": "ud",
      "rend": 1,
-     "precio": 60.28
+     "precio": 57.27
     },
     {
      "tipo": "mat",
@@ -3281,7 +3321,7 @@
      "desc": "Amplificador monocanal Televés T12 UHF 509812",
      "ud": "ud",
      "rend": 10,
-     "precio": 80.71
+     "precio": 76.67
     },
     {
      "tipo": "mat",
@@ -3289,7 +3329,7 @@
      "desc": "Fuente de alimentación Televés T12 60 W 549812",
      "ud": "ud",
      "rend": 1,
-     "precio": 81.46
+     "precio": 77.39
     },
     {
      "tipo": "mat",
@@ -3297,7 +3337,7 @@
      "desc": "Cofre mural Televés 5069 para 1 fuente y 14 módulos T12",
      "ud": "ud",
      "rend": 1,
-     "precio": 108.17
+     "precio": 102.76
     },
     {
      "tipo": "mat",
@@ -3337,7 +3377,8 @@
    "cant_original": 1,
    "motivo": "El amplificador FM 508212 está descatalogado y el DAB 509912 ya no figura en la serie T12. Se presupuesta el módulo vigente 509012, que amplifica FM y DAB en uno.",
    "cambio_modelo": true,
-   "titulo_original": "Cabecera T12 con amplificador FM 508212 y amplificador DAB 509912"
+   "titulo_original": "Cabecera T12 con amplificador FM 508212 y amplificador DAB 509912",
+   "bi_modifier": -7
   },
   {
    "id": "07.003",
@@ -3347,8 +3388,8 @@
    "desc": "Punto de distribución a toma de TV",
    "cant": 1,
    "mo": 56.5,
-   "mat": 81.56,
-   "mat_lineal": 79.5,
+   "mat": 64.31,
+   "mat_lineal": 62.25,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -3364,7 +3405,7 @@
      "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 25,
-     "precio": 2.29
+     "precio": 1.6
     },
     {
      "tipo": "mat",
@@ -3396,7 +3437,8 @@
    "cant_original": 1,
    "motivo": "La medición pide el cable Televés T-100 gris ref. 215101, que ya no figura en el catálogo de Televés ni se vende. Se usa el mismo cable de la red vertical, Televés T100plus 214122 (blanco, libre de halógenos, clase Dca).",
    "cambio_modelo": true,
-   "titulo_original": "Punto de distribución a toma TV (cable Televés T-100 ref. 215101)"
+   "titulo_original": "Punto de distribución a toma TV (cable Televés T-100 ref. 215101)",
+   "bi_modifier": -7
   },
   {
    "id": "07.004",
@@ -3406,7 +3448,7 @@
    "desc": "Toma TV+FM/SAT empotrable NEW UNICA antracita",
    "cant": 1,
    "mo": 12.2,
-   "mat": 17.99,
+   "mat": 15.23,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3423,7 +3465,7 @@
      "desc": "Carátula R-TV/SAT NEW UNICA antracita",
      "ud": "ud",
      "rend": 1,
-     "precio": 5.96
+     "precio": 4.62
     },
     {
      "tipo": "mat",
@@ -3439,7 +3481,7 @@
      "desc": "Marco NEW UNICA 1 elemento antracita",
      "ud": "ud",
      "rend": 1,
-     "precio": 5.7
+     "precio": 4.42
     },
     {
      "tipo": "mat",
@@ -3447,7 +3489,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mo",
@@ -3460,7 +3502,8 @@
    ],
    "longDesc": "Toma de TV+FM/SAT separada Televés 5226 en mecanismo NEW UNICA antracita, con bastidor, marco, embellecedor y caja de empotrar; instalada.",
    "old_id": "2.9.2.1.4 · 3d3tt22.02.02.10",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "07.005",
@@ -3470,7 +3513,7 @@
    "desc": "Red de distribución vertical de TV (todo el edificio)",
    "cant": 1,
    "mo": 256.5,
-   "mat": 127.92,
+   "mat": 125.76,
    "mat_lineal": 53.4,
    "descompuesto": [
     {
@@ -3487,7 +3530,7 @@
      "desc": "Derivador de planta Televés 519344, 4 salidas",
      "ud": "ud",
      "rend": 6,
-     "precio": 7.13
+     "precio": 6.77
     },
     {
      "tipo": "mat",
@@ -3534,7 +3577,8 @@
    "old_id": "2.9.2.1.5 · 3d3tt22.02.02.11",
    "cant_original": 1,
    "motivo": "Partida a tanto alzado (1 ud) para «todo el edificio» sin metros ni plantas. Las habitaciones reciben la TV por IPTV (red de datos), así que se presupuesta solo el coaxial hasta la cabecera y las zonas comunes: 60 m de T100 y 6 derivadores. Si los planos piden coaxial a habitaciones, esta partida se multiplica.",
-   "nota_cliente": "Partida sin medición en el proyecto: el precio cubre una red vertical de coaxial de unos 60 m. Si hubiera que llevar coaxial a cada habitación, se revisaría."
+   "nota_cliente": "Partida sin medición en el proyecto: el precio cubre una red vertical de coaxial de unos 60 m. Si hubiera que llevar coaxial a cada habitación, se revisaría.",
+   "bi_modifier": -7
   },
   {
    "id": "07.006",
@@ -3544,7 +3588,7 @@
    "desc": "Sistema de captación de satélite (parabólica 82 cm y LNB quattro)",
    "cant": 1,
    "mo": 169.5,
-   "mat": 160.18,
+   "mat": 156.09,
    "mat_lineal": 26.7,
    "descompuesto": [
     {
@@ -3553,7 +3597,7 @@
      "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-1 (021047)",
      "ud": "ud",
      "rend": 1,
-     "precio": 81.9
+     "precio": 77.81
     },
     {
      "tipo": "mat",
@@ -3614,7 +3658,8 @@
    ],
    "longDesc": "Antena parabólica offset 82 cm, soporte de pared y LNB quattro, incluso cable coaxial hasta la cabecera; instalado y apuntado.",
    "motivo": "L5 mide un multiswitch de 8 entradas de satélite y una cabecera IPTV con receptor DVB-S/S2, pero no mide la antena parabólica. Sin ella no hay canales de satélite. Se añade igual que en X5.",
-   "nueva": true
+   "nueva": true,
+   "bi_modifier": -7
   },
   {
    "id": "07.007",
@@ -3624,7 +3669,7 @@
    "desc": "Cabecera IPTV Ekselans (satélite y TDT a IP)",
    "cant": 1,
    "mo": 244.0,
-   "mat": 6365.3,
+   "mat": 5412.8,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3633,7 +3678,7 @@
      "desc": "Chasis rack Ekselans CHR TR",
      "ud": "ud",
      "rend": 1,
-     "precio": 154
+     "precio": 130.9
     },
     {
      "tipo": "mat",
@@ -3641,7 +3686,7 @@
      "desc": "Fuente modular Ekselans FA 524 KEY",
      "ud": "ud",
      "rend": 1,
-     "precio": 534
+     "precio": 453.9
     },
     {
      "tipo": "mat",
@@ -3649,7 +3694,7 @@
      "desc": "Transmodulador Ekselans CM 8SH-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 2775
+     "precio": 2358.75
     },
     {
      "tipo": "mat",
@@ -3657,7 +3702,7 @@
      "desc": "Transmodulador Ekselans CM 8TC-IP",
      "ud": "ud",
      "rend": 1,
-     "precio": 2887
+     "precio": 2453.95
     },
     {
      "tipo": "mat",
@@ -3687,7 +3732,8 @@
    "longDesc": "Cabecera IPTV Ekselans formada por chasis de rack CHR TR, fuente modular FA 524 KEY con telecontrol, transmodulador DVB-S/S2 a IP CM 8SH-IP (con entrada HDMI y reproductor USB, que hacen de módulo A/V) y transmodulador DVB-T/T2 a IP CM 8TC-IP (los módulos llevan la salida IP integrada); instalada, programada y puesta en marcha.",
    "old_id": "2.9.2.2.1 · 3d3tt22.02.02.1",
    "cant_original": 1,
-   "motivo": "La medición nombra un «chasis EKS-IP-HE», un «módulo A/V» y un «módulo de salida IP» que no figuran en el catálogo actual de Ekselans. En la gama actual, la salida IP va dentro de cada transmodulador y la entrada de audio y vídeo propia la da el CM 8SH-IP (ficha de Ekselans: «1 HDMI input», «1 USB 2.0 input»): con él se puede emitir un canal propio del hotel sin módulos añadidos."
+   "motivo": "La medición nombra un «chasis EKS-IP-HE», un «módulo A/V» y un «módulo de salida IP» que no figuran en el catálogo actual de Ekselans. En la gama actual, la salida IP va dentro de cada transmodulador y la entrada de audio y vídeo propia la da el CM 8SH-IP (ficha de Ekselans: «1 HDMI input», «1 USB 2.0 input»): con él se puede emitir un canal propio del hotel sin módulos añadidos.",
+   "bi_modifier": -7
   },
   {
    "id": "07.008",
@@ -3697,7 +3743,7 @@
    "desc": "Fuente de alimentación Ekselans FA 2600P 12 V",
    "cant": 1,
    "mo": 7.63,
-   "mat": 43.9,
+   "mat": 37.31,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3706,7 +3752,7 @@
      "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
      "ud": "ud",
      "rend": 1,
-     "precio": 43.9
+     "precio": 37.31
     },
     {
      "tipo": "mo",
@@ -3721,7 +3767,8 @@
    "old_id": "2.9.2.2.2 · 3d3tt22.02.02.2",
    "cant_original": 1,
    "motivo": "Unidad en blanco en el original: se fija en «ud».",
-   "nota_cliente": "El multiswitch MS QCF 916 ya trae su propia fuente de alimentación (la ficha del distribuidor lo indica: «con FA incluida»). Esta segunda fuente la mide la constructora y se mantiene; si la dirección facultativa confirma que no hace falta, se puede quitar."
+   "nota_cliente": "El multiswitch MS QCF 916 ya trae su propia fuente de alimentación (la ficha del distribuidor lo indica: «con FA incluida»). Esta segunda fuente la mide la constructora y se mantiene; si la dirección facultativa confirma que no hace falta, se puede quitar.",
+   "bi_modifier": -7
   },
   {
    "id": "07.009",
@@ -3731,7 +3778,7 @@
    "desc": "Multiswitch Ekselans MS QCF 916 (9 entradas, 16 salidas)",
    "cant": 1,
    "mo": 30.5,
-   "mat": 297.54,
+   "mat": 283.59,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3740,7 +3787,7 @@
      "desc": "Multiswitch Ekselans MS QCF 916 (9 entradas, 16 salidas)",
      "ud": "ud",
      "rend": 1,
-     "precio": 279
+     "precio": 265.05
     },
     {
      "tipo": "mat",
@@ -3762,7 +3809,8 @@
    "longDesc": "Multiswitch Ekselans MS QCF 916 (9 entradas, 16 salidas)",
    "old_id": "2.9.2.2.3 · 3d3tt22.02.02.3",
    "cant_original": 1,
-   "motivo": "Unidad en blanco en el original: se fija en «ud»."
+   "motivo": "Unidad en blanco en el original: se fija en «ud».",
+   "bi_modifier": -7
   },
   {
    "id": "07.010",
@@ -3788,7 +3836,8 @@
    "motivo": "X5 la mide (2.9.2.3); en L5 no figura. La programación y la puesta en marcha de la cabecera ya van en su partida (2.9.2.2.1). Solo se añade si la constructora pide además la configuración remota del sistema.",
    "nueva": true,
    "oculto": true,
-   "etiqueta_oculto": "OPCIONAL · no suma en el total"
+   "etiqueta_oculto": "OPCIONAL · no suma en el total",
+   "bi_modifier": -7
   },
   {
    "id": "07.011",
@@ -3814,7 +3863,8 @@
    "motivo": "X5 la mide; en L5 no figura. Los televisores no están en esta oferta y su configuración la suele hacer quien los suministra. Si la constructora la pide: 73 televisores, uno por habitación.",
    "nueva": true,
    "oculto": true,
-   "etiqueta_oculto": "OPCIONAL · no suma en el total"
+   "etiqueta_oculto": "OPCIONAL · no suma en el total",
+   "bi_modifier": -7
   },
   {
    "id": "07.012",
@@ -3848,7 +3898,8 @@
    "motivo": "X5 la mide; en L5 no figura. La puesta en marcha de la cabecera ya va en su partida; esta es la prueba con todos los televisores, si la constructora la pide.",
    "nueva": true,
    "oculto": true,
-   "etiqueta_oculto": "OPCIONAL · no suma en el total"
+   "etiqueta_oculto": "OPCIONAL · no suma en el total",
+   "bi_modifier": -7
   },
   {
    "id": "08.001",
@@ -3858,7 +3909,7 @@
    "desc": "Display de supervisión para puesto de recepción de llamadas",
    "cant": 1,
    "mo": 61.0,
-   "mat": 680.63,
+   "mat": 595.49,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3867,7 +3918,7 @@
      "desc": "Zettler Medicall 800 display de supervisión 138.3101S",
      "ud": "ud",
      "rend": 1,
-     "precio": 680.0
+     "precio": 595.0
     },
     {
      "tipo": "mat",
@@ -3875,7 +3926,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mo",
@@ -3888,7 +3939,8 @@
    ],
    "longDesc": "Display de supervisión Zettler ref. 138.3101S sistema Medicall 800, homologado VDE 0834, material antimicrobiano, con display LCD, incluso caja de empotrar E2; instalado.",
    "old_id": "2.9.4.1 · 3d3tt22.04.01",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "08.002",
@@ -3898,7 +3950,7 @@
    "desc": "Caja de conexión y programación línea LON",
    "cant": 1,
    "mo": 15.25,
-   "mat": 125.0,
+   "mat": 109.38,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3907,7 +3959,7 @@
      "desc": "Zettler Medicall 800 caja de programación LON 700.021",
      "ud": "ud",
      "rend": 1,
-     "precio": 125.0
+     "precio": 109.38
     },
     {
      "tipo": "mo",
@@ -3920,7 +3972,8 @@
    ],
    "longDesc": "Caja de conexión y programación línea LON",
    "old_id": "2.9.4.2 · 3d3tt22.04.02",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "08.003",
@@ -3930,7 +3983,7 @@
    "desc": "Cable de programación línea LON",
    "cant": 1,
    "mo": 3.05,
-   "mat": 65.0,
+   "mat": 56.88,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3939,7 +3992,7 @@
      "desc": "Zettler Medicall 800 cable de programación LON 700.022",
      "ud": "ud",
      "rend": 1,
-     "precio": 65.0
+     "precio": 56.88
     },
     {
      "tipo": "mo",
@@ -3952,7 +4005,8 @@
    ],
    "longDesc": "Cable de programación línea LON",
    "old_id": "2.9.4.3 · 3d3tt22.04.03",
-   "cant_original": 1
+   "cant_original": 1,
+   "bi_modifier": -7
   },
   {
    "id": "08.004",
@@ -3962,7 +4016,7 @@
    "desc": "Cuadro de pasillo 4 LED con electrónica",
    "cant": 3,
    "mo": 22.88,
-   "mat": 230.63,
+   "mat": 201.74,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -3971,7 +4025,7 @@
      "desc": "Zettler Medicall 800 cuadro de pasillo 4 LED 138.4050S",
      "ud": "ud",
      "rend": 1,
-     "precio": 230.0
+     "precio": 201.25
     },
     {
      "tipo": "mat",
@@ -3979,7 +4033,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mo",
@@ -3992,7 +4046,8 @@
    ],
    "longDesc": "Cuadro de pasillo 4 LED con electrónica",
    "old_id": "2.9.4.4 · 3d3tt22.04.04",
-   "cant_original": 3
+   "cant_original": 3,
+   "bi_modifier": -7
   },
   {
    "id": "08.005",
@@ -4002,7 +4057,7 @@
    "desc": "Pulsador de llamada de tirón desde WC",
    "cant": 3,
    "mo": 15.25,
-   "mat": 115.63,
+   "mat": 101.11,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -4011,7 +4066,7 @@
      "desc": "Zettler Medicall 800 pulsador de tirón WC 127.8601S",
      "ud": "ud",
      "rend": 1,
-     "precio": 115.0
+     "precio": 100.62
     },
     {
      "tipo": "mat",
@@ -4019,7 +4074,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mo",
@@ -4032,7 +4087,8 @@
    ],
    "longDesc": "Pulsador de llamada de tirón desde WC",
    "old_id": "2.9.4.5 · 3d3tt22.04.05",
-   "cant_original": 3
+   "cant_original": 3,
+   "bi_modifier": -7
   },
   {
    "id": "08.006",
@@ -4042,7 +4098,7 @@
    "desc": "Dispositivo empotrable de presencia y anulación",
    "cant": 3,
    "mo": 15.25,
-   "mat": 100.63,
+   "mat": 87.99,
    "mat_lineal": 0.0,
    "descompuesto": [
     {
@@ -4051,7 +4107,7 @@
      "desc": "Zettler Medicall 800 presencia y anulación 127.8110S",
      "ud": "ud",
      "rend": 1,
-     "precio": 100.0
+     "precio": 87.5
     },
     {
      "tipo": "mat",
@@ -4059,7 +4115,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 1,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mo",
@@ -4072,7 +4128,8 @@
    ],
    "longDesc": "Dispositivo empotrable de presencia y anulación",
    "old_id": "2.9.4.6 · 3d3tt22.04.06",
-   "cant_original": 3
+   "cant_original": 3,
+   "bi_modifier": -7
   },
   {
    "id": "08.007",
@@ -4082,8 +4139,8 @@
    "desc": "Fuente de alimentación 230 Vca/27 Vcc 9 A VDE 0834",
    "cant": 3,
    "mo": 113.0,
-   "mat": 570.4,
-   "mat_lineal": 75.4,
+   "mat": 495.35,
+   "mat_lineal": 61.6,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4091,7 +4148,7 @@
      "desc": "Zettler fuente de alimentación 230 Vca/27 Vcc 9 A 015.070",
      "ud": "ud",
      "rend": 1,
-     "precio": 490.0
+     "precio": 428.75
     },
     {
      "tipo": "mat",
@@ -4107,7 +4164,7 @@
      "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 20,
-     "precio": 2.29
+     "precio": 1.6
     },
     {
      "tipo": "mat",
@@ -4137,7 +4194,8 @@
    "longDesc": "Fuente de alimentación Zettler ref. 015.070, 230 Vca/27 Vcc 9 A, SELV clase III, con filtro EN 61000-3-2 y alojamiento para baterías (VDE 0834), incluso circuito de alimentación desde el cuadro secundario de planta; instalada.",
    "old_id": "2.9.4.7 · 3d3tt22.04.07",
    "cant_original": 3,
-   "motivo": "Se presupuesta la medición: una fuente de 9 A por aseo (3), con su circuito desde el cuadro de planta. Propuesta de mejora, a criterio de la DF: cada dispositivo Medicall consume unos pocos mA, así que una fuente bastaría para los 3 aseos."
+   "motivo": "Se presupuesta la medición: una fuente de 9 A por aseo (3), con su circuito desde el cuadro de planta. Propuesta de mejora, a criterio de la DF: cada dispositivo Medicall consume unos pocos mA, así que una fuente bastaría para los 3 aseos.",
+   "bi_modifier": -7
   },
   {
    "id": "08.008",
@@ -4170,7 +4228,8 @@
    "longDesc": "Batería recargable sin mantenimiento 12 V 12 Ah de plomo-ácido AGM Upower BATT-1212-U (equivalente a la Power Sonic PS-12120 de la medición), para cumplimiento de VDE 0834, instalada en la fuente de alimentación (2 en serie por fuente).",
    "old_id": "2.9.4.8 · 3d3tt22.04.08",
    "cant_original": 3,
-   "motivo": "La fuente trabaja a 27 Vcc: necesita dos baterías de 12 V en serie (24 V). Se miden 2 por fuente (6) en lugar de 1 por aseo (3)."
+   "motivo": "La fuente trabaja a 27 Vcc: necesita dos baterías de 12 V en serie (24 V). Se miden 2 por fuente (6) en lugar de 1 por aseo (3).",
+   "bi_modifier": -7
   },
   {
    "id": "08.009",
@@ -4180,8 +4239,8 @@
    "desc": "Distribución para llamadas normales (red completa del edificio)",
    "cant": 1,
    "mo": 556.0,
-   "mat": 631.6,
-   "mat_lineal": 615.3,
+   "mat": 520.7,
+   "mat_lineal": 505.8,
    "descompuesto": [
     {
      "tipo": "mat",
@@ -4189,7 +4248,7 @@
      "desc": "Cable LAPP Unitronic J-H(St)H 4x2x0,8 libre de halógenos",
      "ud": "m",
      "rend": 120,
-     "precio": 1.92
+     "precio": 1.87
     },
     {
      "tipo": "mat",
@@ -4205,7 +4264,7 @@
      "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
      "ud": "m",
      "rend": 150,
-     "precio": 2.29
+     "precio": 1.6
     },
     {
      "tipo": "mat",
@@ -4213,7 +4272,7 @@
      "desc": "Caja universal enlazable Solera 6625",
      "ud": "ud",
      "rend": 10,
-     "precio": 0.63
+     "precio": 0.49
     },
     {
      "tipo": "mat",
@@ -4243,7 +4302,8 @@
    "longDesc": "Canalización y cableado de distribución para llamadas normales sin intercomunicación, en tubo flexible reforzado libre de halógenos, cajas de paso y derivación empotradas, manguera apantallada J-H(St)H 4x2x0,8 y cable de bus apantallado libre de halógenos 2x2x0,8 (en lugar del J-H(St)H 2x2x0,6 de la medición: misma función y conductor de más sección); verificado e instalado.",
    "old_id": "2.9.4.9 · 3d3tt22.04.09",
    "cant_original": 1,
-   "motivo": "Partida a tanto alzado (1 ud) sin medición. Se presupuesta con una estimación propia: 120 m de J-H(St)H 4x2x0,8, 60 m de cable apantallado 2x2, 150 m de tubo y 10 cajas de registro. Si los planos dan más recorrido, hay que revisarla."
+   "motivo": "Partida a tanto alzado (1 ud) sin medición. Se presupuesta con una estimación propia: 120 m de J-H(St)H 4x2x0,8, 60 m de cable apantallado 2x2, 150 m de tubo y 10 cajas de registro. Si los planos dan más recorrido, hay que revisarla.",
+   "bi_modifier": -7
   },
   {
    "id": "10.001",
@@ -4414,7 +4474,7 @@
    "desc": "Grapa para pica KLK KU-1616",
    "ud": "ud",
    "cant": 2,
-   "precio": 3.12,
+   "precio": 2.5,
    "pvp": 3.12,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/003951/1",
@@ -4430,7 +4490,7 @@
    "desc": "Caja de puente de seccionamiento Famatel 3092",
    "ud": "ud",
    "cant": 2,
-   "precio": 35.57,
+   "precio": 28.46,
    "pvp": 35.57,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/118325/1",
@@ -4446,7 +4506,7 @@
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x100 EZ",
    "ud": "m",
    "cant": 82,
-   "precio": 49.39,
+   "precio": 29.63,
    "pvp": 49.39,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683560/1",
@@ -4465,7 +4525,7 @@
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x200 EZ",
    "ud": "m",
    "cant": 125,
-   "precio": 64.27,
+   "precio": 38.56,
    "pvp": 64.27,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683562/1",
@@ -4484,7 +4544,7 @@
    "desc": "Bandeja de rejilla PEMSA Rejiband RAPIDE 100x300 EZ",
    "ud": "m",
    "cant": 206,
-   "precio": 84.3,
+   "precio": 50.58,
    "pvp": 84.3,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/683563/1",
@@ -4503,7 +4563,7 @@
    "desc": "Soporte de suspensión central PEMSA para Rejiband",
    "ud": "ud",
    "cant": 144.9,
-   "precio": 2.97,
+   "precio": 1.78,
    "pvp": 2.97,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/144974/1",
@@ -4532,7 +4592,7 @@
    "desc": "Suspensión Omega S-PLUS GS PEMSA 63022304 para Rejiband de 300 mm",
    "ud": "ud",
    "cant": 144.2,
-   "precio": 20.12,
+   "precio": 12.07,
    "pvp": 20.12,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/285046/1",
@@ -4564,7 +4624,7 @@
    "desc": "Tubo corrugado libre de halógenos Ø25 750 N (rollo 75 m)",
    "ud": "m",
    "cant": 2539,
-   "precio": 2.29,
+   "precio": 1.6,
    "pvp": 2.29,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/652845/1",
@@ -4580,7 +4640,7 @@
    "desc": "Caja universal enlazable Solera 6625",
    "ud": "ud",
    "cant": 167,
-   "precio": 0.63,
+   "precio": 0.49,
    "pvp": 0.63,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/046520/1",
@@ -4596,7 +4656,7 @@
    "desc": "Carátula RJ45 1 módulo keystone NEW UNICA antracita Schneider NU946054",
    "ud": "ud",
    "cant": 146,
-   "precio": 11.38,
+   "precio": 8.82,
    "pvp": 11.38,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648368/1",
@@ -4634,7 +4694,7 @@
    "desc": "Marco NEW UNICA 1 elemento antracita",
    "ud": "ud",
    "cant": 147,
-   "precio": 5.7,
+   "precio": 4.42,
    "pvp": 5.7,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/718678/1",
@@ -4666,7 +4726,7 @@
    "desc": "Carátula R-TV/SAT NEW UNICA antracita",
    "ud": "ud",
    "cant": 1,
-   "precio": 5.96,
+   "precio": 4.62,
    "pvp": 5.96,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/648365/1",
@@ -4714,7 +4774,7 @@
    "desc": "Cable LAPP Unitronic J-H(St)H 4x2x0,8 libre de halógenos",
    "ud": "m",
    "cant": 120,
-   "precio": 1.92,
+   "precio": 1.87,
    "pvp": 1.92,
    "tipo": "mat",
    "url": "https://www.letronic.de/en/products/lapp/unitronic-j-hsth/j-hsthbd-4x2x08",
@@ -4797,7 +4857,7 @@
    "desc": "Masilla ignífuga OBO FBA-SP 310 ml para sellado de pasos",
    "ud": "ud",
    "cant": 1.0,
-   "precio": 83.78,
+   "precio": 67.02,
    "pvp": 83.78,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/329946/1",
@@ -4825,7 +4885,7 @@
    "desc": "Cable de fibra OS2 24 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032551",
    "ud": "m",
    "cant": 20,
-   "precio": 5.53,
+   "precio": 4.7,
    "pvp": 5.53,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653510/1",
@@ -4844,7 +4904,7 @@
    "desc": "Cable de fibra OM4 8 fibras interior/exterior libre de halógenos con armadura de vidrio Legrand 032544",
    "ud": "m",
    "cant": 34,
-   "precio": 7.03,
+   "precio": 5.62,
    "pvp": 7.03,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/653504/1",
@@ -5187,7 +5247,7 @@
    "desc": "Armario rack de suelo 19\" 42U 800x1000 Gaestopas VS1801042 (puerta delantera de cristal, trasera ciega)",
    "ud": "ud",
    "cant": 2,
-   "precio": 1234.83,
+   "precio": 987.86,
    "pvp": 1234.83,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/680456/1",
@@ -5260,7 +5320,7 @@
    "desc": "Cinta velcro negra Televés 200101 (2 rollos de 8 m)",
    "ud": "ud",
    "cant": 18.75,
-   "precio": 13,
+   "precio": 12.19,
    "pvp": 13,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/705360/1",
@@ -5304,7 +5364,7 @@
    "desc": "Bandeja fija 19\" de 4 puntos Gaestopas BF10VS para armario VS de 1000 mm",
    "ud": "ud",
    "cant": 2,
-   "precio": 48.15,
+   "precio": 38.52,
    "pvp": 48.15,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/721101/1",
@@ -5323,7 +5383,7 @@
    "desc": "Kit de unión de racks Gaestopas GCR4",
    "ud": "ud",
    "cant": 1,
-   "precio": 15.4,
+   "precio": 12.32,
    "pvp": 15.4,
    "tipo": "mat",
    "url": "https://www.clientes.grupoelektra.es/catalogo/producto/726597/1",
@@ -5367,7 +5427,7 @@
    "desc": "Switch Cisco Catalyst C1300-48MGP-4X",
    "ud": "ud",
    "cant": 1,
-   "precio": 2329.5,
+   "precio": 2248.76,
    "pvp": 2431.09,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/conmutador-cisco-catalyst-c1300-48mgp-4x-gestionado-l2-l3-48-puertos-gigabit-poe",
@@ -5389,7 +5449,7 @@
    "desc": "Switch Cisco Catalyst C1300-12XS",
    "ud": "ud",
    "cant": 1,
-   "precio": 1231.02,
+   "precio": 1200.24,
    "pvp": 1231.02,
    "tipo": "mat",
    "url": "https://www.senetic.es/product/C1300-12XS",
@@ -5405,7 +5465,7 @@
    "desc": "Módulo Cisco SFP-10G-SR",
    "ud": "ud",
    "cant": 5,
-   "precio": 152.44,
+   "precio": 141.01,
    "pvp": 152.44,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/convertidor-de-red-cisco-sfp-10g-sr-10gbps-300-m-fibra-optica-lc-mmf",
@@ -5487,7 +5547,7 @@
    "desc": "SAI Salicru SLC-3000-TWIN RT3 (3 kVA / 3 kW, rack 2U)",
    "ud": "ud",
    "cant": 2,
-   "precio": 966.12,
+   "precio": 915.07,
    "pvp": 966.12,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/salicru-slc-3000-twin-rt3-sai-doble-conversion-3000va-3000w",
@@ -5531,7 +5591,7 @@
    "desc": "Tarjeta SNMP Salicru GX5 CS141MINI (663AA002207)",
    "ud": "ud",
    "cant": 2,
-   "precio": 255.68,
+   "precio": 236.5,
    "pvp": 255.68,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/salicru-snmp-card-gx5-cs141mini",
@@ -5547,7 +5607,7 @@
    "desc": "Ajax Hub 2 (4G) negro",
    "ud": "ud",
    "cant": 1,
-   "precio": 298.33,
+   "precio": 261.04,
    "pvp": 298.33,
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/36487-ajax-aj-hub2-4g-b-central-de-alarma-profesional-grado-2-comunicacion.html",
@@ -5563,7 +5623,7 @@
    "desc": "Ajax KeyPad Plus negro",
    "ud": "ud",
    "cant": 1,
-   "precio": 112.88,
+   "precio": 98.77,
    "pvp": 112.88,
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/22735-ajax-aj-keypadplus-b-teclado-independiente-con-lector-rfid-grado-2.html",
@@ -5579,7 +5639,7 @@
    "desc": "Ajax DoorProtect Plus negro",
    "ud": "ud",
    "cant": 22,
-   "precio": 56.44,
+   "precio": 49.38,
    "pvp": 56.44,
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/detectores/36443-ajax-aj-doorprotectplus-b-contacto-magnetico-puerta-ventana-grado-2-detector.html",
@@ -5595,7 +5655,7 @@
    "desc": "Ajax MotionProtect negro",
    "ud": "ud",
    "cant": 21,
-   "precio": 61.28,
+   "precio": 53.62,
    "pvp": 61.28,
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/detectores/36448-ajax-aj-motionprotect-b-detector-pir-grado-2-inalambrico-868-mhz-jeweller.html",
@@ -5611,7 +5671,7 @@
    "desc": "Ajax SpaceControl negro",
    "ud": "ud",
    "cant": 4,
-   "precio": 30.64,
+   "precio": 26.81,
    "pvp": 30.64,
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/2921-ajax-aj-spacecontrol-b-mando-a-distancia-grado-2-inalambrico-868-mhz.html",
@@ -5627,7 +5687,7 @@
    "desc": "Ajax StreetSiren negra",
    "ud": "ud",
    "cant": 1,
-   "precio": 122.56,
+   "precio": 107.24,
    "pvp": 122.56,
    "tipo": "mat",
    "url": "https://www.orbitadigital.com/es/intrusion-alarmas/ajax/accesorios/6033-ajax-aj-streetsiren-b-sirena-para-exterior-certificado-grado-2.html",
@@ -6035,7 +6095,7 @@
    "desc": "Estación cliente PC Windows 11 Pro con gráfica de 4 salidas",
    "ud": "ud",
    "cant": 1,
-   "precio": 1090.98,
+   "precio": 1063.71,
    "pvp": 1090.98,
    "tipo": "mat",
    "url": "https://www.pccomponentes.com/pccom-work-intel-core-i7-12700-32gb-1tb-ssd-v2-windows-11-pro",
@@ -6118,7 +6178,7 @@
    "desc": "Antena UHF Ekselans EK BLUE (LTE2, filtro 5G)",
    "ud": "ud",
    "cant": 1,
-   "precio": 61.32,
+   "precio": 58.25,
    "pvp": 61.32,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/antena-tdt-uhf-470-694mhz-conector-f-17db-lte2-5g-blue-in-de-ekselans-ek013027.html",
@@ -6137,7 +6197,7 @@
    "desc": "Antena combinada FM + DAB Ekselans 012003 (sustituye a las antenas FM y DAB separadas)",
    "ud": "ud",
    "cant": 1,
-   "precio": 54.5,
+   "precio": 51.77,
    "pvp": 54.5,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/antena-fm-dab-combinada-x2-conectores-f-1db-de-ekselans-ek012003.html",
@@ -6172,7 +6232,7 @@
    "desc": "Herraje empotrable Televés 3029 para torre 180",
    "ud": "ud",
    "cant": 1,
-   "precio": 35.27,
+   "precio": 34.39,
    "pvp": 35.27,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/herraje-base-torre-180-especial-ict.html",
@@ -6188,7 +6248,7 @@
    "desc": "Tramo intermedio 3 m torre 180 Televés 3031",
    "ud": "ud",
    "cant": 1,
-   "precio": 199.74,
+   "precio": 194.75,
    "pvp": 199.74,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/tramo-intermedio-torre-180-rpr-3-metros.html",
@@ -6204,7 +6264,7 @@
    "desc": "Tramo superior 3 m torre 180 Televés 3032",
    "ud": "ud",
    "cant": 1,
-   "precio": 199.74,
+   "precio": 194.75,
    "pvp": 199.74,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/tramo-superior-torre-180-rpr-3-metros.html",
@@ -6220,7 +6280,7 @@
    "desc": "Base fija atornillable torre 180 Televés 3038",
    "ud": "ud",
    "cant": 1,
-   "precio": 42.77,
+   "precio": 41.7,
    "pvp": 42.77,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/base-especial-ict-180-televes-3038.html",
@@ -6236,7 +6296,7 @@
    "desc": "Amplificador Televés T12 FM/DAB 509012",
    "ud": "ud",
    "cant": 1,
-   "precio": 60.28,
+   "precio": 57.27,
    "pvp": 60.28,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/amplificador-monocanal-fm-dab-para-t03-t12.html",
@@ -6255,7 +6315,7 @@
    "desc": "Amplificador monocanal Televés T12 UHF 509812",
    "ud": "ud",
    "cant": 10,
-   "precio": 80.71,
+   "precio": 76.67,
    "pvp": 80.71,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/amplificador-monocanal-tdt-para-t03-t12-selectivo-tel509812.html",
@@ -6271,7 +6331,7 @@
    "desc": "Fuente de alimentación Televés T12 60 W 549812",
    "ud": "ud",
    "cant": 1,
-   "precio": 81.46,
+   "precio": 77.39,
    "pvp": 81.46,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/fuente-de-alimentacion-conmutada-t12.html",
@@ -6287,7 +6347,7 @@
    "desc": "Cofre mural Televés 5069 para 1 fuente y 14 módulos T12",
    "ud": "ud",
    "cant": 1,
-   "precio": 108.17,
+   "precio": 102.76,
    "pvp": 108.17,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/cofre-para-cabeceras-t03-t05-14-modulos-alimentacion.html",
@@ -6303,7 +6363,7 @@
    "desc": "Multiswitch Ekselans MS QCF 916 (9 entradas, 16 salidas)",
    "ud": "ud",
    "cant": 1,
-   "precio": 279,
+   "precio": 265.05,
    "pvp": 279,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/multiswitch-estrella-final-de-cascada-9ex16s-sat-terr-21db-con-fa-incluida-de-ek-ek090046.html",
@@ -6319,7 +6379,7 @@
    "desc": "Fuente Ekselans FA 2600P 12 V 2600 mA",
    "ud": "ud",
    "cant": 1,
-   "precio": 43.9,
+   "precio": 37.31,
    "pvp": 43.9,
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/071010-fa-2600p-fuente-de-alim-12-vdc-2600-ma-67080",
@@ -6335,7 +6395,7 @@
    "desc": "Chasis rack Ekselans CHR TR",
    "ud": "ud",
    "cant": 1,
-   "precio": 154,
+   "precio": 130.9,
    "pvp": 154,
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/080006-chr-tr-chasis-para-rack-6-unidades-67375",
@@ -6351,7 +6411,7 @@
    "desc": "Fuente modular Ekselans FA 524 KEY",
    "ud": "ud",
    "cant": 1,
-   "precio": 534,
+   "precio": 453.9,
    "pvp": 534,
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/082045-fa-524-key-fuente-alim-modular-5v24a-cm-key-67400",
@@ -6367,7 +6427,7 @@
    "desc": "Transmodulador Ekselans CM 8TC-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 2887,
+   "precio": 2453.95,
    "pvp": 2887,
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/082293-cm-8tc-ip-transmodulador-2-in-4-tuners-por-entrada-o-1-in-8-tuners-loop-tt2c-salida-ip-67393",
@@ -6383,7 +6443,7 @@
    "desc": "Transmodulador Ekselans CM 8SH-IP",
    "ud": "ud",
    "cant": 1,
-   "precio": 2775,
+   "precio": 2358.75,
    "pvp": 2775,
    "tipo": "mat",
    "url": "https://b2b.maximmiranda.com/shop/082262-cm-8sh-ip-transmodulador-8-tuners-s2-salida-ip-67388",
@@ -6418,7 +6478,7 @@
    "desc": "Antena parabólica offset 82 cm Ekselans ODS 82-1 (021047)",
    "ud": "ud",
    "cant": 1,
-   "precio": 81.9,
+   "precio": 77.81,
    "pvp": 81.9,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/antena-parabolica-82cm-tipo-offset-38-52db-ods-82-1-embalaje-individual-de-ek-ek021047.html",
@@ -6466,7 +6526,7 @@
    "desc": "Derivador de planta Televés 519344, 4 salidas",
    "ud": "ud",
    "cant": 6,
-   "precio": 7.13,
+   "precio": 6.77,
    "pvp": 7.13,
    "tipo": "mat",
    "url": "https://www.tdtprofesional.com/es/derivador-5-2400mhz-4d-20db-planta-6-a-8-tel519344.html",
@@ -6482,7 +6542,7 @@
    "desc": "Zettler Medicall 800 display de supervisión 138.3101S",
    "ud": "ud",
    "cant": 1,
-   "precio": 680.0,
+   "precio": 595.0,
    "pvp": 680.0,
    "tipo": "mat",
    "url": "",
@@ -6495,7 +6555,7 @@
    "desc": "Zettler Medicall 800 caja de programación LON 700.021",
    "ud": "ud",
    "cant": 1,
-   "precio": 125.0,
+   "precio": 109.38,
    "pvp": 125.0,
    "tipo": "mat",
    "url": "",
@@ -6508,7 +6568,7 @@
    "desc": "Zettler Medicall 800 cable de programación LON 700.022",
    "ud": "ud",
    "cant": 1,
-   "precio": 65.0,
+   "precio": 56.88,
    "pvp": 65.0,
    "tipo": "mat",
    "url": "",
@@ -6521,7 +6581,7 @@
    "desc": "Zettler Medicall 800 cuadro de pasillo 4 LED 138.4050S",
    "ud": "ud",
    "cant": 3,
-   "precio": 230.0,
+   "precio": 201.25,
    "pvp": 230.0,
    "tipo": "mat",
    "url": "",
@@ -6534,7 +6594,7 @@
    "desc": "Zettler Medicall 800 pulsador de tirón WC 127.8601S",
    "ud": "ud",
    "cant": 3,
-   "precio": 115.0,
+   "precio": 100.62,
    "pvp": 115.0,
    "tipo": "mat",
    "url": "",
@@ -6547,7 +6607,7 @@
    "desc": "Zettler Medicall 800 presencia y anulación 127.8110S",
    "ud": "ud",
    "cant": 3,
-   "precio": 100.0,
+   "precio": 87.5,
    "pvp": 100.0,
    "tipo": "mat",
    "url": "",
@@ -6560,7 +6620,7 @@
    "desc": "Zettler fuente de alimentación 230 Vca/27 Vcc 9 A 015.070",
    "ud": "ud",
    "cant": 3,
-   "precio": 490.0,
+   "precio": 428.75,
    "pvp": 490.0,
    "tipo": "mat",
    "url": "",
@@ -6726,11 +6786,11 @@
  "notasMateriales": [
   {
    "titulo": "Riesgo de precio de Dahua",
-   "texto": "Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 13.000 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar."
+   "texto": "Todos los equipos Dahua salen con el mismo descuento de un 35 % sobre su precio habitual, que puede ser una promoción. Si vuelven a su precio, el coste sube del orden de 33.700 € entre los dos edificios, y la volatilidad del 3 % solo cubre unos 10.700 €. Por eso la oferta limita su precio a la validez (ver «Validez» en la ficha del cliente). Confirma el precio con el distribuidor antes de firmar."
   },
   {
    "titulo": "Precios a confirmar al comprar",
-   "texto": "Varilla roscada M10 de 1 m: Obramat la vende a unos 0,59 € sin IVA según su buscador (su ficha no se deja leer automáticamente); se presupuesta a 1,00 € para cubrir calidad DIN 975 y roturas. Llamada de aseos Zettler Medicall 800: no tiene precio público; sus precios son estimados (sin descuento). Pídelos a Johnson Controls o a su distribuidor. También son estimaciones propias: pequeño material, combustible y aparcamiento, portes. Armario Aiten de 800x800: vendedor externo en PcComponentes; confirmar existencias para todas las unidades y que la DF lo aprueba."
+   "texto": "Varilla roscada M10 de 1 m: Obramat la vende a unos 0,59 € sin IVA según su buscador (su ficha no se deja leer automáticamente); se presupuesta a 1,00 € para cubrir calidad DIN 975 y roturas. Llamada de aseos Zettler Medicall 800: no tiene precio público; sus precios son estimados. Pídelos a Johnson Controls o a su distribuidor. También son estimaciones propias: pequeño material, combustible y aparcamiento, portes. Armario Aiten de 800x800: vendedor externo en PcComponentes; confirmar existencias para todas las unidades y que la DF lo aprueba."
   },
   {
    "titulo": "Keystone en las tomas de X5",
@@ -6738,7 +6798,7 @@
   },
   {
    "titulo": "Precios",
-   "texto": "Precio de cada material = precio del proveedor comprobado en su enlace el 09/12/2026, sin IVA y sin descuentos (columna «Precio web»); donde hay un proveedor más barato, su oferta y su enlace van en la columna «Oferta». Si el precio de hoy era más bajo que el del presupuesto anterior, se mantiene el del presupuesto (no se baja la oferta). Si tu distribuidor te hace descuento sobre tarifa (es habitual en bandeja, tubo, cable y racks), el material te saldrá más barato. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
+   "texto": "Precio de cada material = precio del proveedor comprobado en su enlace el 09/12/2026 (columna «Precio web»), sin IVA, con un descuento de instalador de punto medio mientras no se confirma el real con el distribuidor: 40 % en la bandeja de rejilla y sus soportes, 30 % en el tubo y la mitad del descuento habitual en el resto (del 2,5 % al 22,5 %). Donde hay un proveedor más barato, su oferta y su enlace van en la columna «Oferta». Ningún precio baja del primer presupuesto. A todo el material se le suma un 3 % de volatilidad (subidas de precio entre la oferta y la compra), ajustable con su control."
   },
   {
    "titulo": "Envases y cortes mínimos",
