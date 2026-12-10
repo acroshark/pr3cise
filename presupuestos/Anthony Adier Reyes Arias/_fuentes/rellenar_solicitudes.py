@@ -106,7 +106,7 @@ def rellenar(bid):
     reparto = cap10 / base_reparto if base_reparto else 0.0
     pct = f"{reparto * 100:.2f}".replace('.', ',') + ' %'
     for it in partidas:
-        it['_pvr'] = r2(it['_pv'] * (1 + reparto))
+        it['_pvr'] = r2(it['_pv_exacto'] * (1 + reparto))   # igual que la ficha del cliente de la web y del Excel
 
     # Partidas sin fila en la hoja: se anotan en la fila de la partida anterior con código
     anotaciones = {}
