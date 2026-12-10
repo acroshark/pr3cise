@@ -315,6 +315,9 @@ function bloqueNotas(lista, titulo, icono, tono) {
 
 // --- FUNCIONES DE RENDERIZADO ---
 
+// Capítulo que solo se ve en el desglose técnico (medios auxiliares); en la ficha del cliente se reparte
+const CAP_SOLO_DESGLOSE = '10';
+
 function renderCliente() {
     if (dataCoste.length === 0) {
         contentArea.innerHTML = `<div class="text-center py-12 text-gray-400"><p>${window.t('nodata.client')}</p></div>`;
@@ -324,6 +327,15 @@ function renderCliente() {
     let totalCEM = 0;
     let totalVenta = 0;  // suma de importeVenta (ya incluye GG+BI por partida)
     let html = `<div class="space-y-6">`;
+
+    // 10/12/2026 - Los medios auxiliares (capítulo 10: furgonetas, combustible y portes) no se
+    // enseñan al cliente: su importe se reparte en el precio de las demás partidas, como en la hoja
+    // de la constructora. Siguen a la vista en el desglose técnico. El total no cambia.
+    const ventaPartida = it => (costeMaterialPartida(it) + (it.mo || 0)) * (1 + GG + ((beneficioIndustrialPercent + (it.bi_modifier || 0)) / 100)) * (it.cant || 0);
+    const visiblesCli = dataCoste.filter(it => it.tipo !== 'titulo' && !it.subtitulo && !it.eliminado && !it.oculto);
+    const ventaOculta = visiblesCli.filter(it => it.cap === CAP_SOLO_DESGLOSE).reduce((s, it) => s + ventaPartida(it), 0);
+    const ventaResto = visiblesCli.filter(it => it.cap !== CAP_SOLO_DESGLOSE).reduce((s, it) => s + ventaPartida(it), 0);
+    const factorReparto = ventaResto > 0 ? 1 + ventaOculta / ventaResto : 1;
 
     // Ficha del cliente (si existe en info)
     if (window.budgetData && window.budgetData.info && window.budgetData.info.cliente) {
@@ -373,12 +385,13 @@ function renderCliente() {
 
     const sortedChapters = Object.keys(capitulos).sort();
     for (const capId of sortedChapters) {
+        if (capId === CAP_SOLO_DESGLOSE) continue;
         const chapterName = capName(capId);
         const items = dataCoste.filter(item => item.cap === capId && item.tipo !== 'titulo' && !item.subtitulo && !item.eliminado && !item.oculto).map(item => {
             const costeMaterial = costeMaterialPartida(item);
             const pCoste = costeMaterial + (item.mo || 0);
             const itemBI = beneficioIndustrialPercent + (item.bi_modifier || 0);
-            const pVenta = pCoste * (1 + GG + (itemBI / 100));
+            const pVenta = pCoste * (1 + GG + (itemBI / 100)) * factorReparto;
             const importeVenta = pVenta * (item.cant || 0);
             return { ...item, pVenta, importeVenta, pCoste };
         });

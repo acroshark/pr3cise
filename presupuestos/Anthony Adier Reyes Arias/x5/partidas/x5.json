@@ -7340,7 +7340,7 @@
   },
   {
    "titulo": "Partidas añadidas",
-   "texto": "2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas. Tampoco figuran los medios auxiliares del capítulo 10 (furgonetas, combustible y portes), que van marcados igual."
+   "texto": "2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas."
   },
   {
    "titulo": "No incluido en el total (opcional)",
@@ -7467,7 +7467,7 @@
   "Qué incluye. Suministro, instalación, conexionado, configuración y puesta en marcha de todas las partidas de la solicitud de oferta de la constructora, con su medición revisada, más las partidas que faltaban para que la instalación funcione.",
   "Mediciones revisadas. Se han corregido 12 mediciones y 22 modelos de la hoja de la constructora (marcados con * y con la medición original al lado). El motivo de cada cambio está en el Desglose técnico y en la hoja «Revisión de mediciones» del Excel, lista para copiar en la columna «Comentarios» de la solicitud.",
   "Cómo trasladarlo a la solicitud de la constructora. En su hoja solo se pueden rellenar el precio y los comentarios; las cantidades están bloqueadas. Usa el precio unitario de cada partida de este presupuesto y, donde la medición esté mal, indícalo en «Comentarios». Las partidas añadidas no tienen fila: ofrécelas como omisiones detectadas o repártelas en los precios unitarios.",
-  "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas. Tampoco figuran los medios auxiliares del capítulo 10 (furgonetas, combustible y portes), que van marcados igual.",
+  "Partidas añadidas. 2 partidas que no figuran en la solicitud y son necesarias (marcadas «Partida añadida»): Conexión de equipo exterior: latiguillo de exterior con conector IP67; Adaptador OS2 monomodo LC dúplex con aletas.",
   "No incluido en el total (opcional). Switches de acceso adicionales Cisco C1300-48MGP-4X (17 ud); Repetidor de señal Ajax ReX 2 (3 ud). Están en el desglose en rojo, con su precio, por si la constructora las pide.",
   "Partidas suprimidas. Soporte de rack 19\" Cisco RCKMNT-CMPCT-1K=; Chasis rack Ekselans CHR TR; Fuente modular Ekselans FA 524 KEY. No se cobran: están duplicadas o no hacen falta con el equipo que se oferta (el motivo está en cada partida).",
   "Exclusiones. Ayudas de albañilería (rozas, taladros y recibidos, salvo los pasos de forjado de la fibra), canalizaciones no medidas, obra civil y tubo del garaje, alimentación eléctrica hasta racks y SAI, suministro de televisores, cuotas mensuales (CRA de alarmas, SIM de datos, línea de internet), licencias de mantenimiento de software y mantenimiento posterior.",

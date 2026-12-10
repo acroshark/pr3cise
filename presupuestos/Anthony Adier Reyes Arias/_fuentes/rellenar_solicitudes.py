@@ -173,8 +173,6 @@ def rellenar(bid):
 
     # Nota general en la primera partida
     general = ("Precios unitarios sin IVA (inversión del sujeto pasivo, art. 84.Uno.2.º f LIVA). "
-               f"Incluyen el transporte, las furgonetas de obra y los portes, que no tienen fila en esta hoja ({euros(cap10)}), "
-               f"repartidos con un {pct} en todas las partidas. "
                "Donde la medición real no coincide con la de esta hoja, se indica en «Comentarios». "
                "Donde se oferta otra marca o modelo, se indica en «Comentarios»; el motivo de cada cambio está en el documento de justificación adjunto.")
     actual = ws.cell(primera, 8).value

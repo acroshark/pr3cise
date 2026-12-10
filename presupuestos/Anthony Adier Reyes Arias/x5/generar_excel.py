@@ -293,7 +293,22 @@ if grupos_bi:
     caps_bi = sorted({it['cap'] for it in activas if it.get('bi_modifier')})
     m0 = next(iter(grupos_bi))
     ws_tec.write(row + 2, 1, f"BI del {(BI * 100 + m0):g} % (margen total del {(GG + BI) * 100 + m0:g} %) en los capítulos {', '.join(caps_bi[:-1])} y {caps_bi[-1]}; el resto, con el BI de arriba.", F(font_size=8, italic=True, color='#566573'))
-row += 4
+# Medios auxiliares (capítulo 10): solo en este desglose. En la ficha del cliente se reparten en el
+# precio de las demás partidas con este porcentaje (el total no cambia).
+CAP_SOLO_DESGLOSE = '10'
+aux = [it for it in activas if it.get('cap') == CAP_SOLO_DESGLOSE and it['id'] in celdas]
+num_aux = '+'.join(f"{celdas[it['id']]['total']}*{fmar(it)}" for it in aux) or '0'
+ws_tec.merge_range(row + 3, 1, row + 3, 5, "Reparto de los medios auxiliares (capítulo 10) en los precios de la ficha del cliente", F(font_size=8, italic=True, color='#566573'))
+ws_tec.write_formula(row + 3, 6, f"=({num_aux})/(G{row + 2}-({num_aux}))", F(font_size=9, bold=True, num_format='0.00%', align='right'))
+REP = f"{DT}!$G${row + 4}"
+
+
+def fcli(it):
+    """Factor de venta en la ficha del cliente: el de la partida más el reparto de los medios auxiliares."""
+    return f"{fmar(it)}*(1+{REP})"
+
+
+row += 5
 
 if apartadas:
     ws_tec.write(row, 1, "PARTIDAS OPCIONALES O SUPRIMIDAS (NO SUMAN EN EL TOTAL)", F(bold=True, font_size=11, color='#C0392B'))
@@ -449,13 +464,13 @@ ws_cli.merge_range(rc, 1, rc, 3, "  FICHA TÉCNICA DEL PRESUPUESTO  ", st_nav); 
 
 for cap in CAPS:
     items = [p for p in activas if p.get('cap') == cap and p['id'] in celdas]
-    if not items:
+    if not items or cap == CAP_SOLO_DESGLOSE:
         continue
     ws_cli.merge_range(rc, 1, rc, 2, f"{cap}. {capitulos[cap]}", st_cap_bar)
     refs = ",".join(f"{DT}!{celdas[p['id']]['total']}" for p in items)
     por_factor = {}
     for p in items:
-        por_factor.setdefault(fmar(p), []).append(f"{DT}!{celdas[p['id']]['total']}")
+        por_factor.setdefault(fcli(p), []).append(f"{DT}!{celdas[p['id']]['total']}")
     ws_cli.write_formula(rc, 3, "=" + "+".join(f"SUM({','.join(r)})*{fac}" for fac, r in por_factor.items()), st_cap_tot)
     rc += 2
     for it in items:
@@ -463,13 +478,13 @@ for cap in CAPS:
         roja = it.get('nueva') and not it.get('oculto')
         t = f"{it['id']} — {it.get('titulo') or it.get('desc', '')}" + (' *' if it.get('cambio_modelo') else '') + ('  [añadida · obligatoria]' if roja else '')
         ws_cli.merge_range(rc, 1, rc, 2, t, F(bold=True, font_size=10, bg_color='white', top=1, left=1, border_color='#E5E8E8', font_color='#B91C1C' if roja else '#2C3E50', text_wrap=True, valign='top'))
-        ws_cli.write_formula(rc, 3, f"={DT}!{c['total']}*{fmar(it)}", F(bold=True, font_size=10, bg_color='white', top=1, right=1, border_color='#E5E8E8', num_format='#,##0.00 €', align='right', font_color='#2C3E50'))
+        ws_cli.write_formula(rc, 3, f"={DT}!{c['total']}*{fcli(it)}", F(bold=True, font_size=10, bg_color='white', top=1, right=1, border_color='#E5E8E8', num_format='#,##0.00 €', align='right', font_color='#2C3E50'))
         ws_cli.set_row(rc, alto(t, 55, 13, 16)); rc += 1
         fmt_mid = F(bg_color='white', left=1, border_color='#E5E8E8', font_size=9, font_color='#7F8C8D', italic=True)
         ws_cli.merge_range(rc, 1, rc, 2, "", fmt_mid)
         # FIXED usa los separadores del idioma de Excel (TEXT con «#,##0.00» sale mal en un Excel en español)
         cant_ref = f"{DT}!{c['cant']}"
-        ws_cli.write_formula(rc, 1, f"=FIXED({cant_ref},IF({cant_ref}=INT({cant_ref}),0,2))&\" {it.get('ud', '')} x \"&FIXED({DT}!{c['unit']}*{fmar(it)},2)&\" €\"", fmt_mid)
+        ws_cli.write_formula(rc, 1, f"=FIXED({cant_ref},IF({cant_ref}=INT({cant_ref}),0,2))&\" {it.get('ud', '')} x \"&FIXED({DT}!{c['unit']}*{fcli(it)},2)&\" €\"", fmt_mid)
         ws_cli.write(rc, 3, "", F(bg_color='white', right=1, border_color='#E5E8E8')); rc += 1
         texto = it.get('longDesc') or it.get('desc', '')
         if it.get('cant_original') is not None and it.get('cant_original') != it.get('cant'):
@@ -536,7 +551,7 @@ num = F(font_size=8, valign='top', border=1, border_color='#EAEDED', num_format=
 rr = 5
 for it in partidas:
     cambia = (it.get('cant_original') is not None and it.get('cant_original') != it.get('cant'))
-    if not (it.get('motivo') or cambia or it.get('nueva') or it.get('oculto')):
+    if not (it.get('motivo') or cambia or it.get('nueva') or it.get('oculto')) or it.get('cap') == CAP_SOLO_DESGLOSE:
         continue
     ws_rev.write(rr, 1, it['id'], cel)
     ws_rev.write(rr, 2, it.get('old_id', '— (nueva)'), cel)
